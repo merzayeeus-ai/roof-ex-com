@@ -1390,6 +1390,18 @@ function serviceLocation(location) {
   const state = location?.state.trim();
   return city && state ? `${city}, ${state}` : void 0;
 }
+var LOGO_URL = `${SITE_URL}/android-chrome-512x512.png`;
+function buildFieldNotesLogoNode(logoId) {
+  return {
+    "@type": "ImageObject",
+    "@id": logoId,
+    url: LOGO_URL,
+    contentUrl: LOGO_URL,
+    width: 512,
+    height: 512,
+    encodingFormat: "image/png"
+  };
+}
 function buildFieldNotesBusinessNode(logoId) {
   return {
     "@type": ["Organization", "RoofingContractor", "LocalBusiness"],
@@ -1397,7 +1409,7 @@ function buildFieldNotesBusinessNode(logoId) {
     name: "ROOF EXPRESS",
     legalName: PUBLIC_SITE_CONFIG.siteName,
     url: `${SITE_URL}/`,
-    telephone: PUBLIC_SITE_CONFIG.phoneFormatted,
+    telephone: TEL_PHONE,
     email: PUBLIC_SITE_CONFIG.email,
     description: PUBLIC_SITE_CONFIG.defaultDescription,
     foundingDate: "2017",
@@ -1697,7 +1709,6 @@ var HUB_PAGE_ID = `${HUB_URL}#webpage`;
 var HUB_BREADCRUMB_ID = `${HUB_URL}#breadcrumb`;
 var HUB_IMAGE_ID = `${HUB_URL}#primaryimage`;
 var HUB_POSTS_ID = `${HUB_URL}#posts`;
-var LOGO_URL = `${SITE_URL2}/images/logo.webp`;
 var HERO_URL = `${SITE_URL2}/images/field-notes-hero.webp`;
 function ref2(id) {
   return { "@id": id };
@@ -1705,15 +1716,7 @@ function ref2(id) {
 function organizationNodes() {
   return [
     buildFieldNotesBusinessNode(LOGO_ID),
-    {
-      "@type": "ImageObject",
-      "@id": LOGO_ID,
-      url: LOGO_URL,
-      contentUrl: LOGO_URL,
-      width: 384,
-      height: 107,
-      encodingFormat: "image/webp"
-    },
+    buildFieldNotesLogoNode(LOGO_ID),
     {
       "@type": "WebSite",
       "@id": WEBSITE_ID,
