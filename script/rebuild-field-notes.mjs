@@ -1,3 +1,4 @@
+// field-notes-build-shell:v1 {"html":"<!DOCTYPE html>\n<html class=\"scroll-smooth\" lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=5\" />\n\n    <title>Bay Area Roofing Contractor — Free Estimates | ROOF EXPRESS</title>\n    <meta name=\"description\" content=\"Bay Area's Diamond Certified roofing contractor. Roof repair, replacement, flat roofing, gutters & skylights. Eligible systems may include up to 50-year manufacturer/material coverage plus a separate 25-year ROOF EXPRESS workmanship warranty for qualifying new installations.\" />\n    <link rel=\"canonical\" href=\"https://roof-ex.com\" />\n    <link rel=\"alternate\" type=\"application/rss+xml\" title=\"ROOF EXPRESS Field Notes\" href=\"https://roof-ex.com/feed.xml\" />\n    <meta name=\"robots\" content=\"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1\" />\n    <meta name=\"author\" content=\"ROOF EXPRESS\" />\n    <meta name=\"geo.region\" content=\"US-CA\" />\n    <meta name=\"geo.placename\" content=\"San Francisco\" />\n    <meta name=\"geo.position\" content=\"37.7749;-122.4194\" />\n    <meta name=\"ICBM\" content=\"37.7749, -122.4194\" />\n\n    <meta property=\"og:type\" content=\"website\" />\n    <meta property=\"og:title\" content=\"Bay Area Roofing Contractor — Free Estimates | ROOF EXPRESS\" />\n    <meta property=\"og:description\" content=\"Bay Area's Diamond Certified roofing contractor. Roof repair, replacement, flat roofing, gutters & skylights. Eligible systems may include up to 50-year manufacturer/material coverage plus a separate 25-year ROOF EXPRESS workmanship warranty for qualifying new installations.\" />\n    <meta property=\"og:url\" content=\"https://roof-ex.com/\" />\n    <meta property=\"og:image\" content=\"https://roof-ex.com/opengraph.jpg\" />\n    <meta property=\"og:image:width\" content=\"1200\" />\n    <meta property=\"og:image:height\" content=\"630\" />\n    <meta property=\"og:image:type\" content=\"image/jpeg\" />\n    <meta property=\"og:site_name\" content=\"ROOF EXPRESS\" />\n\n    <meta name=\"twitter:card\" content=\"summary_large_image\" />\n    <meta name=\"twitter:site\" content=\"@roofexpressinc\" />\n    <meta name=\"twitter:title\" content=\"Bay Area Roofing Contractor — Free Estimates | ROOF EXPRESS\" />\n    <meta name=\"twitter:description\" content=\"Bay Area's Diamond Certified roofing contractor. Roof repair, replacement, flat roofing, gutters & skylights. Eligible systems may include up to 50-year manufacturer/material coverage plus a separate 25-year ROOF EXPRESS workmanship warranty for qualifying new installations.\" />\n    <meta name=\"twitter:image\" content=\"https://roof-ex.com/opengraph.jpg\" />\n\n    <link rel=\"icon\" href=\"/favicon.ico\" sizes=\"16x16 32x32 48x48\" />\n    <link rel=\"icon\" type=\"image/png\" sizes=\"48x48\" href=\"/favicon-48x48.png\" />\n    <link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"/favicon-192x192.png\" />\n    <link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/apple-touch-icon.png\" />\n    <link rel=\"manifest\" href=\"/site.webmanifest\" />\n    <meta name=\"theme-color\" content=\"#134064\" />\n    <link rel=\"preconnect\" href=\"https://img1.wsimg.com\" crossorigin />\n    <link rel=\"dns-prefetch\" href=\"https://img1.wsimg.com\" />\n    <link rel=\"preload\" href=\"/fonts/inter-latin.woff2\" as=\"font\" type=\"font/woff2\" crossorigin />\n    <link rel=\"preload\" href=\"/fonts/montserrat-latin.woff2\" as=\"font\" type=\"font/woff2\" crossorigin />\n    <style>@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Inter';font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Montserrat';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/montserrat-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Montserrat';font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/montserrat-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>\n    <link rel=\"preload\" as=\"image\" type=\"image/webp\" href=\"/images/hero-mobile.webp\" fetchpriority=\"high\" media=\"(max-width: 768px)\" />\n    <link rel=\"preload\" as=\"image\" type=\"image/webp\" href=\"/images/hero.webp\" fetchpriority=\"high\" media=\"(min-width: 769px)\" />\n    <link rel=\"stylesheet\" href=\"/fa-all.min.css\" media=\"print\" onload=\"this.media='all'\" />\n    <noscript><link rel=\"stylesheet\" href=\"/fa-all.min.css\"></noscript>\n    <style>\n      body{margin:0;font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}\n      h1,h2,h3,h4,h5,h6{font-family:'Montserrat',system-ui,sans-serif;font-weight:700}\n      #root{min-height:100vh}\n      .font-sans{font-family:'Inter',system-ui,sans-serif}\n      .font-display{font-family:'Montserrat',system-ui,sans-serif}\n      .cv-auto{content-visibility:auto;contain-intrinsic-size:auto 600px}\n    </style>\n    <style>vite-error-overlay { display: none !important; visibility: hidden !important; opacity: 0 !important; pointer-events: none !important; width: 0 !important; height: 0 !important; overflow: hidden !important; position: fixed !important; top: -9999px !important; left: -9999px !important; }</style>\n    <script type=\"module\" crossorigin src=\"/assets/index-DCMxn2Jq.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-daank3YI.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n    <script>\n      (function() {\n        var origDefine = customElements.define.bind(customElements);\n        customElements.define = function(name, constructor, options) {\n          if (name === 'vite-error-overlay') {\n            var NoopOverlay = class extends HTMLElement { constructor() { super(); } };\n            return origDefine.call(customElements, name, NoopOverlay, options);\n          }\n          return origDefine.call(customElements, name, constructor, options);\n        };\n        window.addEventListener('error', function(e) {\n          if (e.message === 'Script error.' || e.message === '' || !e.filename) {\n            e.preventDefault();\n            e.stopImmediatePropagation();\n            return false;\n          }\n        }, true);\n        window.addEventListener('unhandledrejection', function(e) {\n          if (e.reason && (e.reason.message === 'Script error.' || e.reason.message === '')) {\n            e.preventDefault();\n            e.stopImmediatePropagation();\n          }\n        }, true);\n        var observer = new MutationObserver(function(mutations) {\n          mutations.forEach(function(m) {\n            m.addedNodes.forEach(function(node) {\n              if (node.tagName && node.tagName.toLowerCase() === 'vite-error-overlay') {\n                node.remove();\n              }\n            });\n          });\n        });\n        observer.observe(document.documentElement, { childList: true, subtree: true });\n      })();\n    </script>\n    <script src=\"https://static.elfsight.com/platform/platform.js\" async></script>\n  </body>\n</html>","entryScript":"/assets/index-DCMxn2Jq.js","sharedChunks":["footer-dWbS8lnP.js","layout-DDrHNXQB.js","page-bottom-Cy30Tb__.js","use-seo-Cmbu73p3.js","utils-CEgor8V4.js"]}
 var __defProp = Object.defineProperty;
 var __getOwnPropNames = Object.getOwnPropertyNames;
 var __esm = (fn, res) => function __init() {
@@ -521,7 +522,7 @@ async function list(resource, token, fetcher) {
 function tagLabel(tag) {
   return typeof tag.display_value === "string" ? tag.display_value : typeof tag.displayValue === "string" ? tag.displayValue : typeof tag.name === "string" ? tag.name : "";
 }
-function citySlug2(city) {
+function citySlug(city) {
   const normalized = normalizeGalleryCity(city);
   if (!normalized) return void 0;
   for (const slug of Object.keys(cityZips)) {
@@ -829,7 +830,7 @@ async function syncTaggedJobPhotos(options = {}) {
   nextCache.sort((a, b) => a.id.localeCompare(b.id));
   const result2 = {};
   for (const photo of publicPhotos) {
-    const slug = photo.city === BAY_AREA2 ? void 0 : citySlug2(photo.city);
+    const slug = photo.city === BAY_AREA2 ? void 0 : citySlug(photo.city);
     if (!slug) continue;
     (result2[slug] ??= []).push(cityPhoto(photo));
   }
@@ -885,7 +886,7 @@ async function backfillTaggedJobPhotoMetadata(options = {}) {
   const photos = parseTaggedJobPhotos(payload);
   const result2 = {};
   for (const photo of photos) {
-    const slug = photo.city === BAY_AREA2 ? void 0 : citySlug2(photo.city);
+    const slug = photo.city === BAY_AREA2 ? void 0 : citySlug(photo.city);
     if (slug) (result2[slug] ??= []).push(cityPhoto(photo));
   }
   const snapshotChanged = await atomicWrite(snapshotPath, JSON.stringify(photos));
@@ -1046,7 +1047,10 @@ var REGISTERED_TRADEMARK = {
   statement: "ROOF EXPRESS is a registered U.S. service mark for roofing installation and roofing repair. U.S. Reg. No. 8,520,304."
 };
 var PUBLIC_SITE_CONFIG = {
-  siteName: "Roof Express",
+  /** Owner, November 30, 2026: the name is always written in capitals. */
+  siteName: "ROOF EXPRESS",
+  /** Owner, November 30, 2026: the legal name used in structured data. */
+  legalName: "ROOF EXPRESS",
   siteUrl: "https://roof-ex.com",
   phone: "(650) 666-5554",
   phoneFormatted: "(650) 666-5554",
@@ -1061,16 +1065,9 @@ var PUBLIC_SITE_CONFIG = {
     zip: "94127",
     full: "58 West Portal Ave, San Francisco, CA 94127"
   },
-  paloAltoOffice: {
-    street: "3790 El Camino Real",
-    city: "Palo Alto",
-    state: "CA",
-    zip: "94306",
-    full: "3790 El Camino Real, Palo Alto, CA 94306"
-  },
+  /** Owner, November 30, 2026: this San Francisco address is the only office. */
   officeGeo: {
-    sf: { latitude: 37.7399, longitude: -122.4666 },
-    paloAlto: { latitude: 37.4142, longitude: -122.1259 }
+    sf: { latitude: 37.7399, longitude: -122.4666 }
   },
   hours: {
     weekdays: "8:00 AM \u2013 5:00 PM",
@@ -1162,6 +1159,22 @@ function getFieldNoteTitle(description) {
   const firstLine = description.split(/[\n.!?]/)[0].trim();
   const title = firstLine.length > 8 && firstLine.length <= 80 ? firstLine : description.split(/\s+/).slice(0, 8).join(" ");
   return title || "Field Note";
+}
+var PAGE_TITLE_MAX = 65;
+var PAGE_TITLE_BRAND = " | ROOF EXPRESS";
+function fieldNotePageTitle(title) {
+  const own = title.replace(/\s*[|–—-]\s*roof express\S*(?:\s+\S+){0,2}\s*$/i, "").replace(/\s+/g, " ").trim() || title.trim();
+  if (own.length + PAGE_TITLE_BRAND.length <= PAGE_TITLE_MAX) return `${own}${PAGE_TITLE_BRAND}`;
+  if (own.length <= PAGE_TITLE_MAX) return own;
+  const words = own.split(" ");
+  let cut = "";
+  for (const word of words) {
+    const next = cut ? `${cut} ${word}` : word;
+    if (next.length > PAGE_TITLE_MAX) break;
+    cut = next;
+  }
+  cut = cut.replace(/\s*\([^)]*$/, "").replace(/\s+(?:—|–|-|&|in|the|and|or|for|of|to|a|an|with|from|by)$/i, "").replace(/[\s:;,–—-]+$/, "");
+  return cut || own.slice(0, PAGE_TITLE_MAX);
 }
 function getFieldNoteExcerpt(description, maxLength = 160) {
   const clean = description.replace(/\n+/g, " ").trim();
@@ -1407,7 +1420,7 @@ function buildFieldNotesBusinessNode(logoId) {
     "@type": ["Organization", "RoofingContractor", "LocalBusiness"],
     "@id": FIELD_NOTES_BUSINESS_ID,
     name: "ROOF EXPRESS",
-    legalName: PUBLIC_SITE_CONFIG.siteName,
+    legalName: PUBLIC_SITE_CONFIG.legalName,
     url: `${SITE_URL}/`,
     telephone: TEL_PHONE,
     email: PUBLIC_SITE_CONFIG.email,
@@ -2300,7 +2313,7 @@ function renderFieldNoteHtml(baseHtml, post, allPosts) {
     ${renderRelated(post, allPosts)}
     <div class="mt-12 text-center"><a href="${FIELD_NOTES_PATH}" class="inline-flex items-center gap-2 text-sm font-bold text-brandOrange hover:underline">\u2190 Back to all Field Notes</a></div>
   </article></div>`;
-  let html = setFieldNoteHead(baseHtml, `${title} | ROOF EXPRESS`, excerpt, canonical, image, "article", post);
+  let html = setFieldNoteHead(baseHtml, fieldNotePageTitle(title), excerpt, canonical, image, "article", post);
   html = html.replace("</head>", `<script id="field-notes-schema" type="application/ld+json">${safeJson(buildFieldNoteSchema(post))}</script>
 </head>`);
   html = html.replace(/<div id="root">/, `<div id="root">${articleHtml}${bootstrapTag({ post: publicPostForBootstrap(post), posts: summariesFor(allPosts) })}`);
@@ -2424,9 +2437,167 @@ function validateFieldNoteArchive(value) {
 }
 
 // script/refresh-field-notes-published.ts
+init_tagged_job_photos();
+
+// shared/published-field-notes.ts
 init_companycam_photo_seo();
 init_tagged_job_photos();
 var SITE_URL4 = "https://roof-ex.com";
+var FIELD_NOTES_HUB_ROUTE = "/blog/field-notes";
+function serializePublishedJson(value) {
+  return `${JSON.stringify(value, null, 2)}
+`;
+}
+function fieldNoteDate(value) {
+  if (typeof value === "number" || /^\d+(?:\.\d+)?$/.test(String(value))) {
+    const numeric = Number(value);
+    return new Date(numeric < 1e11 ? numeric * 1e3 : numeric);
+  }
+  return new Date(value);
+}
+function escapePublishedHtml(value) {
+  return value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+function escapeXml2(value) {
+  return value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;");
+}
+function cityDisplayName(slug) {
+  return slug.split("-").map((word) => word.charAt(0).toUpperCase() + word.slice(1)).join(" ");
+}
+function buildCityProjectsMap(posts, citySlugs) {
+  const slugByCityName = /* @__PURE__ */ new Map();
+  for (const slug of citySlugs) slugByCityName.set(cityDisplayName(slug).toLowerCase(), slug);
+  const map = {};
+  for (const post of posts) {
+    const slug = slugByCityName.get(post.city.trim().toLowerCase());
+    if (!slug) continue;
+    const entries = map[slug] ?? (map[slug] = []);
+    if (entries.length >= 6) continue;
+    const firstSentenceEnd = post.description.search(/[\n.!?]/);
+    const remainder = firstSentenceEnd > 0 ? post.description.slice(firstSentenceEnd + 1).replace(/^[\s|·—–-]+/, "").trim() : "";
+    entries.push({
+      slug: post.slug,
+      title: (post.title || getFieldNoteTitle(post.description)).replace(/[\s|·—–-]+$/g, "").trim(),
+      dateLabel: fieldNoteDate(post.createdAt).toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "America/Los_Angeles" }),
+      date: fieldNoteDate(post.createdAt).toISOString().slice(0, 10),
+      excerpt: post.excerpt || getFieldNoteExcerpt(remainder.length > 40 ? remainder : post.description, 180),
+      img: post.localImage,
+      city: post.city
+    });
+  }
+  return map;
+}
+function renderCityProjectsSection(cityNameHtml, entries) {
+  return `<h2>Recent ROOF EXPRESS Roofing Projects in ${cityNameHtml}</h2><p>Real, documented jobs our crews completed in ${cityNameHtml} \u2014 each links to a full write-up with photos, the project date, and what we found on the roof:</p><ul>${entries.slice(0, 5).map((entry) => `<li><a href="/blog/field-notes/${entry.slug}">${escapePublishedHtml(entry.title)}</a> (${entry.dateLabel}) \u2014 ${escapePublishedHtml(entry.excerpt)}</li>`).join("")}</ul><p>Browse all <a href="/blog/field-notes">Field Notes from our crew</a> for more documented projects across the Bay Area.</p>`;
+}
+var CITY_PROJECTS_SECTION_PATTERN = /<h2>Recent ROOF EXPRESS Roofing Projects in ([^<]+)<\/h2>[\s\S]*?<p>Browse all <a href="\/blog\/field-notes">Field Notes from our crew<\/a> for more documented projects across the Bay Area\.<\/p>/;
+var CITY_GALLERY_START = "<!-- companycam-city-gallery:start -->";
+var CITY_GALLERY_END = "<!-- companycam-city-gallery:end -->";
+var CITY_GALLERY_PATTERN = /<!-- companycam-city-gallery:start -->[\s\S]*?<!-- companycam-city-gallery:end -->/;
+var REPRESENTATIVE_GALLERY_PATTERN = /<!-- companycam-gallery:start -->[\s\S]*?<!-- companycam-gallery:end -->/;
+function renderCompanyCamFigure(photo) {
+  const seo = photo.photoSeo ?? getCompanyCamPhotoSeo(photo);
+  const details = seo.description && seo.description !== seo.caption ? `<details><summary>Photo details</summary><p>${escapePublishedHtml(seo.description)}</p></details>` : "";
+  return `<figure><img src="${escapePublishedHtml(photo.src)}" alt="${escapePublishedHtml(seo.alt)}" title="${escapePublishedHtml(seo.title)}" loading="lazy" width="800" /><figcaption>${escapePublishedHtml(seo.caption)}</figcaption>${details}</figure>`;
+}
+function renderCityGallerySection(photos) {
+  const content = photos.length ? `<h2>Real Roofing Job Photos</h2><p>Tagged CompanyCam photos from ROOF EXPRESS projects across the Bay Area.</p>${photos.map(renderCompanyCamFigure).join("")}` : "";
+  return `${CITY_GALLERY_START}${content}${CITY_GALLERY_END}`;
+}
+function toPublishedGalleryPhotos(photos) {
+  return photos.map((photo) => ({
+    src: photo.thumbnail,
+    alt: photo.photoSeo?.alt ?? photo.description ?? "ROOF EXPRESS roofing work documented with CompanyCam",
+    caption: photo.photoSeo?.caption ?? "Tagged roofing project photo \u2014 ROOF EXPRESS",
+    city: photo.city,
+    tags: photo.tags,
+    title: photo.photoSeo?.title,
+    photoSeo: photo.photoSeo
+  }));
+}
+function renderRepresentativeGallery(photos, filter, limit) {
+  const selected = filterTaggedJobPhotos(
+    photos.map((photo, index) => ({
+      id: String(index),
+      thumbnail: photo.src,
+      fullSize: photo.src,
+      createdAt: 0,
+      tags: [...photo.tags ?? []],
+      city: photo.city ?? "Bay Area",
+      description: photo.alt
+    })),
+    filter
+  ).slice(0, limit);
+  if (!selected.length) return "";
+  const selectedPaths = new Set(selected.map((photo) => photo.thumbnail));
+  const figures = photos.filter((photo) => selectedPaths.has(photo.src)).slice(0, limit).map(renderCompanyCamFigure).join("");
+  return `<!-- companycam-gallery:start --><section aria-label="ROOF EXPRESS project photos"><h2>Recent Roofing Project Photos</h2><p>Tagged CompanyCam photos from ROOF EXPRESS projects across the Bay Area.</p>${figures}</section><!-- companycam-gallery:end -->`;
+}
+function renderFieldNoteSitemapEntry(post) {
+  const photoSeo = getCompanyCamPhotoSeo(post, "field-note");
+  const image = post.localImage ? `
+    <image:image>
+      <image:loc>${escapeXml2(`${SITE_URL4}${post.localImage}`)}</image:loc>
+      <image:title>${escapeXml2(photoSeo.title)}</image:title>
+      <image:caption>${escapeXml2(photoSeo.caption)}</image:caption>
+    </image:image>` : "";
+  return `  <url>
+    <loc>${SITE_URL4}${FIELD_NOTES_HUB_ROUTE}/${encodeURIComponent(post.slug)}</loc>
+    <lastmod>${fieldNoteDate(post.updatedAt).toISOString().slice(0, 10)}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>${image}
+  </url>`;
+}
+function fieldNotesHubLastmod(pageLastmod, posts) {
+  const latest = posts.reduce((current, post) => Math.max(current, fieldNoteDate(post.updatedAt).getTime()), 0);
+  const latestPost = latest > 0 ? new Date(latest).toISOString().slice(0, 10) : void 0;
+  const page = pageLastmod && /^\d{4}-\d{2}-\d{2}$/.test(pageLastmod) ? pageLastmod : void 0;
+  if (page && latestPost) return page > latestPost ? page : latestPost;
+  return page ?? latestPost ?? (/* @__PURE__ */ new Date(0)).toISOString().slice(0, 10);
+}
+function finishFieldNotesPage(rendered, shell, page) {
+  let html = rendered;
+  html = html.replace(/<style>vite-error-overlay\s*\{[^<]*<\/style>\s*/g, "");
+  html = html.replace(/<script>\s*\(function\(\)\s*\{\s*var origDefine[\s\S]*?<\/script>\s*/g, "");
+  html = html.replace(/<link\s+rel="preload"\s+as="image"[^>]*hero[-\w]*\.webp[^>]*>\s*/g, "");
+  const cssMatch = html.match(/<link\s+rel="stylesheet"\s+crossorigin\s+href="(\/assets\/index-[^"]+\.css)">/);
+  if (cssMatch) {
+    const cssHref = cssMatch[1];
+    html = html.replace(cssMatch[0], () => `<link rel="preload" href="${cssHref}" as="style" onload="this.onload=null;this.rel='stylesheet'" crossorigin><noscript><link rel="stylesheet" crossorigin href="${cssHref}"></noscript>`);
+  }
+  const lcpImage = page.route === FIELD_NOTES_HUB_ROUTE ? "/images/field-notes-hero.webp" : page.localImage && page.localImage.startsWith("/") && !/companycam/i.test(page.localImage) ? page.localImage : null;
+  if (lcpImage && !html.includes(`href="${lcpImage}"`)) {
+    html = html.replace("</head>", () => `<link rel="preload" as="image" type="image/webp" href="${lcpImage}" fetchpriority="high" />
+</head>`);
+  }
+  if (shell.entryScript && !html.includes('rel="modulepreload"')) {
+    html = html.replace("</head>", () => `<link rel="modulepreload" href="${shell.entryScript}" />
+</head>`);
+  }
+  const sharedPreloads = shell.sharedChunks.map((name) => `<link rel="modulepreload" href="/assets/${name}" />`).filter((tag) => !html.includes(tag)).join("\n");
+  if (sharedPreloads) {
+    html = html.replace("</head>", () => `${sharedPreloads}
+</head>`);
+  }
+  return html;
+}
+var BUILD_SHELL_MARKER = "// field-notes-build-shell:v1 ";
+function decodeFieldNotesBuildShell(bundleSource) {
+  const start = bundleSource.startsWith(BUILD_SHELL_MARKER) ? 0 : bundleSource.indexOf(`
+${BUILD_SHELL_MARKER}`) + 1;
+  if (!bundleSource.startsWith(BUILD_SHELL_MARKER, start)) return void 0;
+  const end = bundleSource.indexOf("\n", start);
+  const line = bundleSource.slice(start + BUILD_SHELL_MARKER.length, end === -1 ? void 0 : end);
+  try {
+    const value = JSON.parse(line);
+    if (typeof value.html !== "string" || !value.html.includes('<div id="root">') || !(value.entryScript === null || typeof value.entryScript === "string") || !Array.isArray(value.sharedChunks) || !value.sharedChunks.every((name) => typeof name === "string")) return void 0;
+    return { html: value.html, entryScript: value.entryScript, sharedChunks: value.sharedChunks };
+  } catch {
+    return void 0;
+  }
+}
+
+// script/refresh-field-notes-published.ts
 async function exists(filePath) {
   try {
     await stat(filePath);
@@ -2446,46 +2617,6 @@ async function writeIfChanged(filePath, contents) {
   await writeFile2(staged, contents);
   await rename2(staged, filePath);
   return true;
-}
-function citySlug(city) {
-  const expected = city.trim().toLowerCase();
-  return Object.keys(cityZips).find(
-    (slug) => slug.split("-").map((word) => `${word[0]?.toUpperCase() ?? ""}${word.slice(1)}`).join(" ").toLowerCase() === expected
-  );
-}
-function dateValue2(value) {
-  if (typeof value === "number" || /^\d+(?:\.\d+)?$/.test(String(value))) {
-    const number = Number(value);
-    return new Date(number < 1e11 ? number * 1e3 : number);
-  }
-  return new Date(value);
-}
-function cityProjects(posts) {
-  const result2 = {};
-  for (const post of posts) {
-    const slug = citySlug(post.city);
-    if (!slug) continue;
-    const entries = result2[slug] ?? (result2[slug] = []);
-    if (entries.length >= 6) continue;
-    const firstSentence = post.description.search(/[\n.!?]/);
-    const remainder = firstSentence > 0 ? post.description.slice(firstSentence + 1).trim() : post.description;
-    entries.push({
-      slug: post.slug,
-      title: (post.title || getFieldNoteTitle(post.description)).replace(/[\s|·—–-]+$/g, "").trim(),
-      dateLabel: dateValue2(post.createdAt).toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "America/Los_Angeles" }),
-      date: dateValue2(post.createdAt).toISOString().slice(0, 10),
-      excerpt: post.excerpt || getFieldNoteExcerpt(remainder.length > 40 ? remainder : post.description, 180),
-      img: post.localImage,
-      city: post.city
-    });
-  }
-  return result2;
-}
-function xmlEscape(value) {
-  return value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;");
-}
-function htmlEscape(value) {
-  return value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 }
 var SERVICE_GALLERY_ROUTES = {
   "residential": "Asphalt Shingle Roofing",
@@ -2507,75 +2638,70 @@ var CITY_SERVICE_GALLERY_TAGS = {
   "skylight-installation": "Skylights",
   "asphalt-shingle": "Asphalt Shingle Roofing"
 };
-function galleryFigure(photo) {
-  const seo = photo.photoSeo ?? getCompanyCamPhotoSeo(photo);
-  const details = seo.description && seo.description !== seo.caption ? `<details><summary>Photo details</summary><p>${htmlEscape(seo.description)}</p></details>` : "";
-  return `<figure><img src="${htmlEscape(photo.src)}" alt="${htmlEscape(seo.alt)}" title="${htmlEscape(seo.title)}" loading="lazy" width="800" /><figcaption>${htmlEscape(seo.caption)}</figcaption>${details}</figure>`;
-}
-function representativeGalleryMarkup(photos, filter, limit) {
-  const filtered = filterTaggedJobPhotos(photos.map((photo, index) => ({
-    id: photo.id ?? String(index),
-    thumbnail: photo.src,
-    fullSize: photo.src,
-    createdAt: 0,
-    tags: [...photo.tags ?? []],
-    city: photo.city ?? "Bay Area",
-    description: photo.alt
-  })), filter).slice(0, limit);
-  const paths = new Set(filtered.map((photo) => photo.thumbnail));
-  const figures = photos.filter((photo) => paths.has(photo.src)).slice(0, limit).map(galleryFigure).join("");
-  return figures ? `<!-- companycam-gallery:start --><section aria-label="ROOF EXPRESS project photos"><h2>Recent Roofing Project Photos</h2><p>Tagged CompanyCam photos from ROOF EXPRESS projects across the Bay Area.</p>${figures}</section><!-- companycam-gallery:end -->` : "";
+function cityDisplayName2(slug) {
+  return slug.split("-").map((word) => `${word[0]?.toUpperCase() ?? ""}${word.slice(1)}`).join(" ");
 }
 function reconcileRepresentativeGallery(current, replacement) {
-  const bounded = /<!-- companycam-gallery:start -->[\s\S]*?<!-- companycam-gallery:end -->/;
-  if (bounded.test(current)) return current.replace(bounded, replacement);
+  if (REPRESENTATIVE_GALLERY_PATTERN.test(current)) return current.replace(REPRESENTATIVE_GALLERY_PATTERN, () => replacement);
   if (!replacement) return current;
-  return current.replace(/(<\/div>\s*<script[^>]*type="module")/, `${replacement}$1`);
+  return current.replace(/(<\/div>\s*<script[^>]*type="module")/, (tail) => `${replacement}${tail}`);
 }
-function cityProjectsMarkup(city, entries) {
-  return `<h2>Recent ROOF EXPRESS Roofing Projects in ${htmlEscape(city)}</h2><p>Real, documented jobs our crews completed in ${htmlEscape(city)} \u2014 each links to a full write-up with photos, the project date, and what we found on the roof:</p><ul>${entries.slice(0, 5).map((entry) => `<li><a href="/blog/field-notes/${encodeURIComponent(entry.slug)}">${htmlEscape(entry.title)}</a> (${htmlEscape(entry.dateLabel)}) \u2014 ${htmlEscape(entry.excerpt)}</li>`).join("")}</ul><p>Browse all <a href="/blog/field-notes">Field Notes from our crew</a> for more documented projects across the Bay Area.</p>`;
-}
-function fieldNoteSitemapEntries(posts) {
-  const latest = posts.reduce(
-    (current, post) => Math.max(current, dateValue2(post.updatedAt).getTime()),
-    0
-  );
-  const hub = `  <url>
-    <loc>${SITE_URL4}/blog/field-notes</loc>
-    <lastmod>${new Date(latest).toISOString().slice(0, 10)}</lastmod>
+var HUB_SITEMAP_ENTRY = /<url>\s*<loc>https:\/\/roof-ex\.com\/blog\/field-notes<\/loc>[\s\S]*?<\/url>/;
+var POST_SITEMAP_ENTRIES = /\s*<url>\s*<loc>https:\/\/roof-ex\.com\/blog\/field-notes\/[^<]*<\/loc>[\s\S]*?<\/url>/g;
+function refreshedSitemap(current, posts) {
+  let body = current.replace(POST_SITEMAP_ENTRIES, "").replace(/\s*<\/urlset>\s*$/, "</urlset>");
+  if (!body.includes("</urlset>")) throw new Error("Published sitemap.xml is invalid");
+  const entries = posts.map(renderFieldNoteSitemapEntry);
+  const hub = body.match(HUB_SITEMAP_ENTRY)?.[0];
+  if (hub) {
+    const pageLastmod = hub.match(/<lastmod>([^<]*)<\/lastmod>/)?.[1];
+    const lastmod = `<lastmod>${fieldNotesHubLastmod(pageLastmod, posts)}</lastmod>`;
+    body = body.replace(HUB_SITEMAP_ENTRY, () => /<lastmod>[^<]*<\/lastmod>/.test(hub) ? hub.replace(/<lastmod>[^<]*<\/lastmod>/, lastmod) : hub.replace("</loc>", `</loc>
+    ${lastmod}`));
+  } else {
+    entries.unshift(`  <url>
+    <loc>https://roof-ex.com${FIELD_NOTES_HUB_ROUTE}</loc>
+    <lastmod>${fieldNotesHubLastmod(void 0, posts)}</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
-  </url>`;
-  return [hub, ...posts.map((post) => {
-    const photoSeo = getCompanyCamPhotoSeo(post, "field-note");
-    const image = post.localImage ? `
-    <image:image>
-      <image:loc>${xmlEscape(`${SITE_URL4}${post.localImage}`)}</image:loc>
-      <image:title>${xmlEscape(photoSeo.title)}</image:title>
-      <image:caption>${xmlEscape(photoSeo.caption)}</image:caption>
-    </image:image>` : "";
-    return `  <url>
-    <loc>${SITE_URL4}/blog/field-notes/${encodeURIComponent(post.slug)}</loc>
-    <lastmod>${dateValue2(post.updatedAt).toISOString().slice(0, 10)}</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>${image}
-  </url>`;
-  })].join("\n");
+  </url>`);
+  }
+  return body.replace("</urlset>", () => `
+${entries.join("\n")}
+</urlset>`);
 }
-async function refreshSitemap(staticRoot, posts) {
-  const sitemapPath = path2.join(staticRoot, "sitemap.xml");
-  const current = await readFile2(sitemapPath, "utf8");
-  const withoutFieldNotes = current.replace(
-    /\s*<url>\s*<loc>https:\/\/roof-ex\.com\/blog\/field-notes(?:\/[^<]*)?<\/loc>[\s\S]*?<\/url>/g,
-    ""
-  ).replace(/\s*<\/urlset>\s*$/, "</urlset>");
-  if (!withoutFieldNotes.includes("</urlset>")) throw new Error("Published sitemap.xml is invalid");
-  return writeIfChanged(
-    sitemapPath,
-    withoutFieldNotes.replace("</urlset>", `
-${fieldNoteSitemapEntries(posts)}
-</urlset>`)
-  );
+async function fieldNotesPageRenderer(staticRoot) {
+  let shell;
+  try {
+    shell = decodeFieldNotesBuildShell(await readFile2(path2.join(staticRoot, "script", "rebuild-field-notes.mjs"), "utf8"));
+  } catch (error) {
+    if (error.code !== "ENOENT") throw error;
+  }
+  if (shell) {
+    const scripts = [shell.entryScript?.replace(/^\//, ""), ...shell.sharedChunks.map((name) => `assets/${name}`)].filter((file) => Boolean(file));
+    for (const file of scripts) {
+      if (await exists(path2.join(staticRoot, file))) continue;
+      console.warn(`Field Notes build shell names ${file}, which this publication does not contain; using the home page as the shell instead.`);
+      shell = void 0;
+      break;
+    }
+  }
+  if (shell) {
+    const buildShell = shell;
+    return {
+      hub: (posts) => finishFieldNotesPage(renderFieldNotesHubHtml(buildShell.html, posts), buildShell, { route: FIELD_NOTES_HUB_ROUTE }),
+      article: (post, posts) => finishFieldNotesPage(
+        renderFieldNoteHtml(buildShell.html, post, posts),
+        buildShell,
+        { route: `${FIELD_NOTES_HUB_ROUTE}/${post.slug}`, localImage: post.localImage }
+      )
+    };
+  }
+  const homeHtml = await readFile2(path2.join(staticRoot, "index.html"), "utf8");
+  return {
+    hub: (posts) => renderFieldNotesHubHtml(homeHtml, posts),
+    article: (post, posts) => renderFieldNoteHtml(homeHtml, post, posts)
+  };
 }
 async function refreshPublishedFieldNotes(options) {
   const archive = validateFieldNoteArchive(options.archive);
@@ -2586,26 +2712,23 @@ async function refreshPublishedFieldNotes(options) {
   if (!await exists(basePath)) {
     throw new Error(`Published static site was not found at ${staticRoot}; Field Notes archive remains unchanged`);
   }
-  const baseHtml = await readFile2(basePath, "utf8");
+  const pages = await fieldNotesPageRenderer(staticRoot);
   const posts = sortFieldNotesNewestFirst(archive.posts);
   const orderedArchive = { ...archive, posts };
   let written = 0;
   const write = async (filePath, contents) => {
     if (await writeIfChanged(filePath, contents)) written += 1;
   };
-  await write(path2.join(staticRoot, "data", "field-notes.json"), `${JSON.stringify(orderedArchive, null, 2)}
-`);
-  await write(path2.join(staticRoot, "data", "field-notes", "index.json"), `${JSON.stringify({
+  await write(path2.join(staticRoot, "data", "field-notes.json"), serializePublishedJson(orderedArchive));
+  await write(path2.join(staticRoot, "data", "field-notes", "index.json"), serializePublishedJson({
     version: 1,
     posts: posts.map(toFieldNoteSummary)
-  }, null, 2)}
-`);
+  }));
   for (const post of posts) {
     const detailPath = path2.join(staticRoot, "data", "field-notes", `${post.slug}.json`);
-    await write(detailPath, `${JSON.stringify(post, null, 2)}
-`);
+    await write(detailPath, serializePublishedJson(post));
   }
-  await write(path2.join(staticRoot, "blog", "field-notes.html"), renderFieldNotesHubHtml(baseHtml, posts));
+  await write(path2.join(staticRoot, "blog", "field-notes.html"), pages.hub(posts));
   if (options.sourceMode) {
     for (const post of posts) {
       for (const image of [post.localImage, post.thumbnail]) {
@@ -2630,23 +2753,22 @@ async function refreshPublishedFieldNotes(options) {
   }
   for (const post of posts) {
     const articlePath = path2.join(staticRoot, "blog", "field-notes", `${post.slug}.html`);
-    await write(articlePath, renderFieldNoteHtml(baseHtml, post, posts));
+    await write(articlePath, pages.article(post, posts));
   }
   await write(path2.join(staticRoot, "feed.xml"), generateFieldNotesFeed(posts));
-  if (await refreshSitemap(staticRoot, posts)) written += 1;
+  const sitemapPath = path2.join(staticRoot, "sitemap.xml");
+  await write(sitemapPath, refreshedSitemap(await readFile2(sitemapPath, "utf8"), posts));
   written += await writeDiscoveryDocuments(staticRoot, posts);
-  const projectsJson = `${JSON.stringify(cityProjects(posts), null, 2)}
-`;
+  const cityProjects = buildCityProjectsMap(posts, Object.keys(cityZips));
+  const projectsJson = serializePublishedJson(cityProjects);
   await write(path2.join(staticRoot, "data", "city-projects.json"), projectsJson);
-  for (const [slug, entries] of Object.entries(cityProjects(posts))) {
+  for (const [slug, entries] of Object.entries(cityProjects)) {
     const cityPage = path2.join(staticRoot, `${slug}.html`);
     if (!await exists(cityPage)) continue;
     const current = await readFile2(cityPage, "utf8");
-    const city = entries[0]?.city;
-    if (!city) continue;
     const next = current.replace(
-      /<h2>Recent ROOF EXPRESS Roofing Projects in [^<]+<\/h2>[\s\S]*?<p>Browse all <a href="\/blog\/field-notes">Field Notes from our crew<\/a> for more documented projects across the Bay Area\.<\/p>/,
-      cityProjectsMarkup(city, entries)
+      CITY_PROJECTS_SECTION_PATTERN,
+      (_section, cityNameHtml) => renderCityProjectsSection(cityNameHtml, entries)
     );
     await write(cityPage, next);
   }
@@ -2654,6 +2776,12 @@ async function refreshPublishedFieldNotes(options) {
     await write(path2.join(root, "client", "public", "data", "city-projects.json"), projectsJson);
   }
   return { written };
+}
+async function refreshDiscoveryDocuments(staticRoot) {
+  const archivePath = path2.join(staticRoot, "data", "field-notes.json");
+  if (!await exists(archivePath) || !await exists(path2.join(staticRoot, "sitemap.xml"))) return 0;
+  const archive = validateFieldNoteArchive(JSON.parse(await readFile2(archivePath, "utf8")));
+  return writeDiscoveryDocuments(staticRoot, sortFieldNotesNewestFirst(archive.posts));
 }
 async function refreshPublishedGallerySsr(options) {
   const root = path2.resolve(options.projectRoot);
@@ -2666,31 +2794,17 @@ async function refreshPublishedGallerySsr(options) {
     const photos = options.cityProjectPhotos[slug] ?? [];
     const pagePath = path2.join(staticRoot, `${slug}.html`);
     if (!await exists(pagePath)) continue;
-    const figures = photos.map(galleryFigure).join("");
-    const replacement = photos.length ? `<!-- companycam-city-gallery:start --><h2>Real Roofing Job Photos</h2><p>Tagged CompanyCam photos from ROOF EXPRESS projects across the Bay Area.</p>${figures}<!-- companycam-city-gallery:end -->` : "";
+    const section = renderCityGallerySection(photos.map((photo) => ({ ...photo, city: cityDisplayName2(slug) })));
     const current = await readFile2(pagePath, "utf8");
-    const boundedGallery = /<!-- companycam-city-gallery:start -->[\s\S]*?<!-- companycam-city-gallery:end -->/;
     const legacyGallery = /<h2>Real Roofing Job Photos<\/h2><p>Tagged CompanyCam photos from ROOF EXPRESS projects across the Bay Area\.<\/p>(?:<figure>[\s\S]*?<\/figure>)*/;
-    const next = boundedGallery.test(current) ? current.replace(boundedGallery, replacement) : legacyGallery.test(current) ? current.replace(legacyGallery, replacement) : photos.length ? current.replace(/<h2>Roofing Services Available in /, `${replacement}<h2>Roofing Services Available in `) : current;
+    const next = CITY_GALLERY_PATTERN.test(current) ? current.replace(CITY_GALLERY_PATTERN, () => section) : legacyGallery.test(current) ? current.replace(legacyGallery, () => photos.length ? section : "") : photos.length ? current.replace(/<h2>(?:Roofing Services Available in |[^<]+ Building Code<\/h2>)/, (boundary) => `${section}${boundary}`) : current;
     if (next !== current && await writeIfChanged(pagePath, next)) written += 1;
   }
   const snapshotPath = options.sourceMode ? path2.join(root, "client", "public", "data", "job-photos.json") : path2.join(staticRoot, "data", "job-photos.json");
   let galleryPhotos = [];
   try {
     const raw = JSON.parse(await readFile2(snapshotPath, "utf8"));
-    const parsed = parseTaggedJobPhotos(raw);
-    galleryPhotos = parsed.map((photo) => {
-      return {
-        id: photo.id,
-        src: photo.thumbnail,
-        alt: photo.photoSeo?.alt ?? photo.description ?? "ROOF EXPRESS roofing work documented with CompanyCam",
-        caption: photo.photoSeo?.caption ?? "Tagged roofing project photo \u2014 ROOF EXPRESS",
-        city: photo.city,
-        tags: photo.tags,
-        title: photo.photoSeo?.title,
-        photoSeo: photo.photoSeo
-      };
-    });
+    galleryPhotos = toPublishedGalleryPhotos(parseTaggedJobPhotos(raw));
   } catch {
   }
   const representativeRoutes = [
@@ -2698,7 +2812,7 @@ async function refreshPublishedGallerySsr(options) {
     ...Object.entries(SERVICE_GALLERY_ROUTES).map(([file, tag]) => ({ file: `${file}.html`, tag, limit: 6 }))
   ];
   for (const slug of Object.keys(cityZips)) {
-    const city = slug.split("-").map((word) => `${word[0]?.toUpperCase() ?? ""}${word.slice(1)}`).join(" ");
+    const city = cityDisplayName2(slug);
     for (const [service, tag] of Object.entries(CITY_SERVICE_GALLERY_TAGS)) {
       representativeRoutes.push({ file: path2.join(slug, `${service}.html`), city, tag, limit: 6 });
     }
@@ -2707,10 +2821,11 @@ async function refreshPublishedGallerySsr(options) {
     const pagePath = path2.join(staticRoot, route.file);
     if (!await exists(pagePath)) continue;
     const current = await readFile2(pagePath, "utf8");
-    const replacement = representativeGalleryMarkup(galleryPhotos, { city: route.city, tag: route.tag }, route.limit);
+    const replacement = renderRepresentativeGallery(galleryPhotos, { city: route.city, tag: route.tag }, route.limit);
     const next = reconcileRepresentativeGallery(current, replacement);
     if (next !== current && await writeIfChanged(pagePath, next)) written += 1;
   }
+  if (written > 0) written += await refreshDiscoveryDocuments(staticRoot);
   if (options.sourceMode) {
     const assets = new Set(Object.values(options.cityProjectPhotos).flat().map((photo) => photo.src));
     for (const asset of assets) {
@@ -3245,8 +3360,7 @@ async function syncFieldNotes(options = {}) {
       ids.add(post.id);
       slugsSeen.add(post.slug);
       assertLocalImage(post);
-      const detail = `${JSON.stringify(post, null, 2)}
-`;
+      const detail = serializePublishedJson(post);
       let existing;
       try {
         existing = await readFile3(path3.join(paths.detailsDir, `${post.slug}.json`), "utf8");
@@ -3261,8 +3375,7 @@ async function syncFieldNotes(options = {}) {
       version: 1,
       posts: posts.map(toFieldNoteSummary)
     };
-    const indexContents = `${JSON.stringify(index, null, 2)}
-`;
+    const indexContents = serializePublishedJson(index);
     let indexNeedsWrite = postsChanged || !previousManifest;
     if (!indexNeedsWrite) {
       try {
@@ -3273,8 +3386,7 @@ async function syncFieldNotes(options = {}) {
       }
     }
     if (manifestNeedsWrite) {
-      await writeFile3(path3.join(stage, "field-notes.json"), `${JSON.stringify(manifest, null, 2)}
-`);
+      await writeFile3(path3.join(stage, "field-notes.json"), serializePublishedJson(manifest));
     }
     if (indexNeedsWrite) await writeFile3(path3.join(stage, "index.json"), indexContents);
     await mkdir2(paths.imagesDir, { recursive: true });

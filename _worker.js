@@ -486,16 +486,9 @@ async function handleCompanyCamTags(request, assets) {
 }
 async function handleReviews() {
   const reviews = {
-    google: {
-      platform: "Google",
-      rating: 5,
-      totalReviews: 110,
-      url: "https://www.google.com/maps?cid=13257844389379386946",
-      reviews: []
-    },
-    yelp: { platform: "Yelp", rating: 4.9, totalReviews: 226, url: "https://www.yelp.com/biz/roof-express-san-francisco", reviews: [] },
-    diamondCertified: { platform: "Diamond Certified", rating: 4.6, totalReviews: 91, url: "https://www.diamondcertified.org/report/roof-express/", reviews: [] },
-    lastUpdated: "2026-09-12"
+    google: { platform: "Google", url: "https://www.google.com/maps?cid=13257844389379386946" },
+    yelp: { platform: "Yelp", url: "https://www.yelp.com/biz/roof-express-san-francisco" },
+    diamondCertified: { platform: "Diamond Certified", url: "https://www.diamondcertified.org/report/roof-express/" }
   };
   return new Response(JSON.stringify(reviews), {
     headers: {
@@ -566,7 +559,7 @@ var worker = {
           post = posts.find((item) => item.id === identifier || item.slug === identifier);
         }
         if (!post) {
-          return new Response('<!doctype html><html lang="en"><meta charset="utf-8"><meta name="robots" content="noindex"><title>Field Note not found | Roof Express</title><h1>Field Note not found</h1><p><a href="/blog/field-notes">Browse published Field Notes</a></p></html>', {
+          return new Response('<!doctype html><html lang="en"><meta charset="utf-8"><meta name="robots" content="noindex"><title>Field Note not found | ROOF EXPRESS</title><h1>Field Note not found</h1><p><a href="/blog/field-notes">Browse published Field Notes</a></p></html>', {
             status: 404,
             headers: { "Content-Type": "text/html; charset=utf-8", "X-Robots-Tag": "noindex" }
           });
