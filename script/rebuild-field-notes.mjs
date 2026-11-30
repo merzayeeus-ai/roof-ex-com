@@ -188,6 +188,9 @@ var init_companycam_photo_seo = __esm({
 });
 
 // shared/photo-privacy.ts
+function getWithheldPhotoIds() {
+  return [...WITHHELD_PHOTOS];
+}
 function getPublicPhotoPrivacyRule(photoId) {
   const withheld = WITHHELD_PHOTOS.has(photoId);
   return LOCATION_STAMP_PHOTOS.has(photoId) ? { revision: 1, cropBottom: 0.2, withheld } : { revision: 0, cropBottom: 0, withheld };
@@ -434,6 +437,7 @@ var generate_city_job_photos_exports = {};
 __export(generate_city_job_photos_exports, {
   backfillTaggedJobPhotoMetadata: () => backfillTaggedJobPhotoMetadata,
   generateCityJobPhotos: () => generateCityJobPhotos,
+  removeWithheldPhotoFiles: () => removeWithheldPhotoFiles,
   syncTaggedJobPhotos: () => syncTaggedJobPhotos
 });
 import { createHash as createHash2 } from "crypto";
@@ -441,6 +445,7 @@ import { fileURLToPath as fileURLToPath2 } from "url";
 import {
   access,
   mkdir as mkdir3,
+  readdir as readdir2,
   readFile as readFile4,
   rename as rename4,
   rm as rm2,
@@ -830,6 +835,7 @@ async function syncTaggedJobPhotos(options = {}) {
   }
   const nextSnapshot = JSON.stringify(publicPhotos);
   await atomicWrite(snapshotPath, nextSnapshot);
+  await removeWithheldPhotoFiles(outputDir);
   if (manifestPath) await atomicWrite(manifestPath, generatedCitySource(result2));
   await atomicWrite(cachePath, JSON.stringify(nextCache));
   const nextById = new Map(publicPhotos.map((photo) => [photo.id, photo]));
@@ -849,6 +855,23 @@ async function syncTaggedJobPhotos(options = {}) {
     unchanged,
     cityProjectPhotos: result2
   };
+}
+async function removeWithheldPhotoFiles(imageDir) {
+  const withheld = getWithheldPhotoIds();
+  if (withheld.length === 0) return [];
+  let names;
+  try {
+    names = await readdir2(imageDir);
+  } catch {
+    return [];
+  }
+  const removed = [];
+  for (const name of names) {
+    if (!withheld.some((id) => name.startsWith(`tagged-${id}-`))) continue;
+    await rm2(path4.join(imageDir, name), { force: true });
+    removed.push(name);
+  }
+  return removed;
 }
 async function backfillTaggedJobPhotoMetadata(options = {}) {
   const projectRoot = path4.resolve(options.projectRoot ?? process.cwd());
