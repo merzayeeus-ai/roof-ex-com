@@ -37,7 +37,7 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
-      <image:caption>Customer Reviews — 5-Star Rated Roofer | ROOF EXPRESS</image:caption>
+      <image:caption>Customer Reviews | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -102,7 +102,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes</loc>
-    <lastmod>2026-09-12</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -142,7 +142,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/privacy</loc>
-    <lastmod>2026-09-12</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image>
@@ -152,7 +152,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/terms</loc>
-    <lastmod>2026-09-12</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image>
@@ -357,7 +357,7 @@
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/foster-city-aerial.webp</image:loc>
-      <image:caption>Foster City Roofing Contractor — Best Rated | ROOF EXPRESS</image:caption>
+      <image:caption>Foster City Roofing Contractor | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -1182,7 +1182,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/gutter-sizing-slope-guide</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -1302,7 +1302,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/roof-replacement-cost-san-francisco</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -3277,7 +3277,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/atherton-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Atherton | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Atherton, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3287,7 +3287,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/atherton-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Atherton | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Atherton, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3297,7 +3297,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/atherton-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Atherton | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Atherton, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3307,7 +3307,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/atherton-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Atherton | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Atherton, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3317,7 +3317,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/atherton-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Atherton | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Atherton, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3327,7 +3327,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/atherton-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Atherton | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Atherton, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3337,7 +3337,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/atherton-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Atherton | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Atherton, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3347,7 +3347,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/atherton-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Atherton | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Atherton, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3357,7 +3357,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/belmont-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Belmont, CA — Same-Day Fixes | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Belmont, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3367,7 +3367,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/belmont-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Belmont | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Belmont, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3377,7 +3377,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/belmont-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Belmont | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Belmont, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3387,7 +3387,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/belmont-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Belmont | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Belmont, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3397,7 +3397,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/belmont-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Belmont | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Belmont, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3407,7 +3407,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/belmont-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Belmont | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Belmont, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3417,7 +3417,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/belmont-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Belmont | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Belmont, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3427,7 +3427,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/belmont-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Belmont | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Belmont, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3437,7 +3437,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/brisbane-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Brisbane | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Brisbane, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3447,7 +3447,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/brisbane-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Brisbane | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Brisbane, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3457,7 +3457,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/brisbane-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Brisbane | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Brisbane, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3467,7 +3467,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/brisbane-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Brisbane | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Brisbane, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3477,7 +3477,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/brisbane-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Brisbane | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Brisbane, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3487,7 +3487,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/brisbane-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Brisbane | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Brisbane, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3497,7 +3497,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/brisbane-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Brisbane | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Brisbane, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3507,7 +3507,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/brisbane-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Brisbane | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Brisbane, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3517,7 +3517,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/burlingame-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Burlingame | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Burlingame, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3527,7 +3527,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/burlingame-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Burlingame | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Burlingame, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3537,7 +3537,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/burlingame-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Burlingame | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Burlingame, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3547,7 +3547,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/burlingame-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Burlingame | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Burlingame, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3557,7 +3557,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/burlingame-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Burlingame | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Burlingame, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3567,7 +3567,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/burlingame-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Burlingame | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Burlingame, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3577,7 +3577,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/burlingame-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Burlingame | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Burlingame, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3587,7 +3587,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/burlingame-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Burlingame | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Burlingame, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3597,7 +3597,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/campbell-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Campbell | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Campbell, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3607,7 +3607,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/campbell-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Campbell | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Campbell, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3617,7 +3617,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/campbell-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Campbell | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Campbell, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3627,7 +3627,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/campbell-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Campbell | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Campbell, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3637,7 +3637,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/campbell-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Campbell | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Campbell, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3647,7 +3647,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/campbell-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Campbell | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Campbell, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3657,7 +3657,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/campbell-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Campbell | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Campbell, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3667,7 +3667,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/campbell-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Campbell | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Campbell, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3677,7 +3677,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/colma-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Colma, CA — Same-Day Fixes | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Colma, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3687,7 +3687,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/colma-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Colma | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Colma, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3697,7 +3697,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/colma-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Colma | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Colma, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3707,7 +3707,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/colma-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Colma, CA — Licensed | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Colma, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3717,7 +3717,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/colma-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Colma, CA — Seamless | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Colma, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3727,7 +3727,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/colma-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Colma | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Colma, CA — TPO &amp; Torch-Down | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3737,7 +3737,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/colma-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Colma | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Colma, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3747,7 +3747,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/colma-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Colma | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Colma, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3757,7 +3757,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/concord-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Concord, CA — Same-Day Fixes | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Concord, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3767,7 +3767,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/concord-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Concord | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Concord, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3777,7 +3777,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/concord-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Concord | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Concord, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3787,7 +3787,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/concord-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Concord | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Concord, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3797,7 +3797,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/concord-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Concord | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Concord, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3807,7 +3807,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/concord-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Concord | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Concord, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3817,7 +3817,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/concord-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Concord | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Concord, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3827,7 +3827,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/concord-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Concord | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Concord, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3837,7 +3837,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/daly-city-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Daly City | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Daly City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3847,7 +3847,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/daly-city-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Daly City | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Daly City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3857,7 +3857,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/daly-city-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Daly City | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Daly City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3867,7 +3867,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/daly-city-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Daly City | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Daly City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3877,7 +3877,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/daly-city-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Daly City | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Daly City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3887,7 +3887,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/daly-city-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Daly City | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Daly City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3897,7 +3897,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/daly-city-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Daly City | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Daly City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3907,7 +3907,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/daly-city-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Daly City | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Daly City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3917,7 +3917,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/foster-city-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Foster City | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Foster City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3927,7 +3927,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/foster-city-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Foster City | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Foster City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3937,7 +3937,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/foster-city-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Foster City | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Foster City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3947,7 +3947,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/foster-city-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Foster City | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Foster City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3957,7 +3957,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/foster-city-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Foster City | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Foster City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3967,7 +3967,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/foster-city-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Foster City | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Foster City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3977,7 +3977,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/foster-city-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Foster City | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Foster City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3987,7 +3987,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/foster-city-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Foster City | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Foster City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -3997,7 +3997,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/half-moon-bay-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Half Moon Bay | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Half Moon Bay, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4007,7 +4007,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/half-moon-bay-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Half Moon Bay | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Half Moon Bay, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4017,7 +4017,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/half-moon-bay-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Half Moon Bay | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Half Moon Bay, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4027,7 +4027,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/half-moon-bay-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Half Moon Bay | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Half Moon Bay, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4037,7 +4037,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/half-moon-bay-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Half Moon Bay | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Half Moon Bay, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4047,7 +4047,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/half-moon-bay-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Half Moon Bay | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Half Moon Bay, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4057,7 +4057,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/half-moon-bay-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Half Moon Bay | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Half Moon Bay, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4067,7 +4067,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/half-moon-bay-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Half Moon Bay | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Half Moon Bay, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4077,7 +4077,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/menlo-park-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Menlo Park | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Menlo Park, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4087,7 +4087,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/menlo-park-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Menlo Park | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Menlo Park, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4097,7 +4097,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/menlo-park-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Menlo Park | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Menlo Park, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4107,7 +4107,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/menlo-park-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Menlo Park | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Menlo Park, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4117,7 +4117,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/menlo-park-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Menlo Park | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Menlo Park, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4127,7 +4127,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/menlo-park-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Menlo Park | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Menlo Park, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4137,7 +4137,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/menlo-park-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Menlo Park | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Menlo Park, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4147,7 +4147,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/menlo-park-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Menlo Park | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Menlo Park, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4157,7 +4157,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/millbrae-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Millbrae | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Millbrae, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4167,7 +4167,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/millbrae-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Millbrae | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Millbrae, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4177,7 +4177,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/millbrae-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Millbrae | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Millbrae, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4187,7 +4187,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/millbrae-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Millbrae | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Millbrae, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4197,7 +4197,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/millbrae-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Millbrae | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Millbrae, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4207,7 +4207,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/millbrae-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Millbrae | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Millbrae, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4217,7 +4217,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/millbrae-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Millbrae | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Millbrae, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4227,7 +4227,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/millbrae-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Millbrae | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Millbrae, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4237,7 +4237,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/pacifica-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Pacifica | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Pacifica, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4247,7 +4247,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/pacifica-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Pacifica | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Pacifica, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4257,7 +4257,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/pacifica-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Pacifica | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Pacifica, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4267,7 +4267,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/pacifica-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Pacifica | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Pacifica, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4277,7 +4277,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/pacifica-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Pacifica | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Pacifica, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4287,7 +4287,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/pacifica-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Pacifica | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Pacifica, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4297,7 +4297,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/pacifica-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Pacifica | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Pacifica, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4307,7 +4307,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/pacifica-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Pacifica | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Pacifica, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4317,7 +4317,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/portola-valley-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Portola Valley | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Portola Valley, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4327,7 +4327,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/portola-valley-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Portola Valley | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Portola Valley, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4337,7 +4337,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/portola-valley-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Portola Valley | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Portola Valley, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4347,7 +4347,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/portola-valley-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Portola Valley | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Portola Valley, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4357,7 +4357,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/portola-valley-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Portola Valley | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Portola Valley, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4367,7 +4367,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/portola-valley-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Portola Valley | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Portola Valley, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4377,7 +4377,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/portola-valley-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Portola Valley | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Portola Valley, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4387,7 +4387,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/portola-valley-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Portola Valley | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Portola Valley, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4397,7 +4397,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/redwood-city-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Redwood City | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Redwood City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4407,7 +4407,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/redwood-city-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Redwood City | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Redwood City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4417,7 +4417,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/redwood-city-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Redwood City | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Redwood City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4427,7 +4427,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/redwood-city-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Redwood City | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Redwood City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4437,7 +4437,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/redwood-city-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Redwood City | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Redwood City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4447,7 +4447,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/redwood-city-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Redwood City | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Redwood City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4457,7 +4457,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/redwood-city-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Redwood City | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Redwood City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4467,7 +4467,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/redwood-city-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Redwood City | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Redwood City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4477,7 +4477,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-bruno-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near San Bruno | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in San Bruno, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4487,7 +4487,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-bruno-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near San Bruno | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in San Bruno, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4497,7 +4497,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-bruno-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near San Bruno | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in San Bruno, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4507,7 +4507,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-bruno-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near San Bruno | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in San Bruno, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4517,7 +4517,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-bruno-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near San Bruno | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in San Bruno, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4527,7 +4527,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-bruno-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near San Bruno | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in San Bruno, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4537,7 +4537,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-bruno-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near San Bruno | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in San Bruno, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4547,7 +4547,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-bruno-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near San Bruno | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in San Bruno, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4557,7 +4557,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-carlos-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near San Carlos | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in San Carlos, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4567,7 +4567,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-carlos-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near San Carlos | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in San Carlos, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4577,7 +4577,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-carlos-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near San Carlos | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in San Carlos, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4587,7 +4587,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-carlos-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near San Carlos | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in San Carlos, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4597,7 +4597,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-carlos-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near San Carlos | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in San Carlos, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4607,7 +4607,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-carlos-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near San Carlos | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in San Carlos, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4617,7 +4617,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-carlos-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near San Carlos | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in San Carlos, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4627,7 +4627,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-carlos-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near San Carlos | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in San Carlos, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4637,7 +4637,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-mateo-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near San Mateo | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in San Mateo, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4647,7 +4647,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-mateo-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near San Mateo | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in San Mateo, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4657,7 +4657,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-mateo-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near San Mateo | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in San Mateo, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4667,7 +4667,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-mateo-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near San Mateo | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in San Mateo, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4677,7 +4677,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-mateo-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near San Mateo | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in San Mateo, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4687,7 +4687,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-mateo-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near San Mateo | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in San Mateo, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4697,7 +4697,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-mateo-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near San Mateo | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in San Mateo, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4707,7 +4707,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-mateo-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near San Mateo | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in San Mateo, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4717,7 +4717,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/south-san-francisco-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near South San Francisco | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in South San Francisco, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4727,7 +4727,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/south-san-francisco-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near South San Francisco | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in South San Francisco, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4737,7 +4737,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/south-san-francisco-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near South San Francisco | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in South San Francisco | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4747,7 +4747,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/south-san-francisco-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near South San Francisco | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in South San Francisco, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4757,7 +4757,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/south-san-francisco-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near South San Francisco | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in South San Francisco, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4767,7 +4767,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/south-san-francisco-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near South San Francisco | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in South San Francisco, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4777,7 +4777,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/south-san-francisco-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near South San Francisc | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in South San Francisco | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4787,7 +4787,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/south-san-francisco-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near South San Franci | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing, South San Francisco | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4797,7 +4797,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/woodside-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Woodside | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Woodside, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4807,7 +4807,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/woodside-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Woodside | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Woodside, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4817,7 +4817,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/woodside-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Woodside | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Woodside, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4827,7 +4827,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/woodside-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Woodside | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Woodside, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4837,7 +4837,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/woodside-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Woodside | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Woodside, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4847,7 +4847,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/woodside-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Woodside | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Woodside, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4857,7 +4857,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/woodside-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Woodside | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Woodside, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4867,7 +4867,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/woodside-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Woodside | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Woodside, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4877,7 +4877,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/cupertino-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Cupertino | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Cupertino, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4887,7 +4887,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/cupertino-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Cupertino | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Cupertino, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4897,7 +4897,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/cupertino-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Cupertino | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Cupertino, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4907,7 +4907,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/cupertino-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Cupertino | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Cupertino, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4917,7 +4917,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/cupertino-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Cupertino | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Cupertino, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4927,7 +4927,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/cupertino-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Cupertino | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Cupertino, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4937,7 +4937,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/cupertino-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Cupertino | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Cupertino, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4947,7 +4947,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/cupertino-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Cupertino | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Cupertino, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4957,7 +4957,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/los-altos-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Los Altos | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Los Altos, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4967,7 +4967,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/los-altos-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Los Altos | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Los Altos, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4977,7 +4977,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/los-altos-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Los Altos | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Los Altos, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4987,7 +4987,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/los-altos-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Los Altos | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Los Altos, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -4997,7 +4997,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/los-altos-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Los Altos | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Los Altos, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5007,7 +5007,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/los-altos-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Los Altos | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Los Altos, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5017,7 +5017,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/los-altos-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Los Altos | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Los Altos, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5027,7 +5027,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/los-altos-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Los Altos | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Los Altos, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5037,7 +5037,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/los-altos-hills-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Los Altos Hills | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Los Altos Hills, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5047,7 +5047,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/los-altos-hills-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Los Altos Hills | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Los Altos Hills, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5057,7 +5057,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/los-altos-hills-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Los Altos Hills | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Los Altos Hills, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5067,7 +5067,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/los-altos-hills-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Los Altos Hills | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Los Altos Hills, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5077,7 +5077,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/los-altos-hills-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Los Altos Hills | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Los Altos Hills, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5087,7 +5087,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/los-altos-hills-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Los Altos Hills | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Los Altos Hills, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5097,7 +5097,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/los-altos-hills-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Los Altos Hills | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Los Altos Hills, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5107,7 +5107,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/los-altos-hills-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Los Altos Hills | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Los Altos Hills | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5117,7 +5117,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/los-gatos-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Los Gatos | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Los Gatos, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5127,7 +5127,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/los-gatos-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Los Gatos | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Los Gatos, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5137,7 +5137,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/los-gatos-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Los Gatos | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Los Gatos, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5147,7 +5147,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/los-gatos-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Los Gatos | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Los Gatos, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5157,7 +5157,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/los-gatos-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Los Gatos | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Los Gatos, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5167,7 +5167,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/los-gatos-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Los Gatos | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Los Gatos, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5177,7 +5177,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/los-gatos-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Los Gatos | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Los Gatos, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5187,7 +5187,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/los-gatos-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Los Gatos | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Los Gatos, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5197,7 +5197,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/milpitas-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Milpitas | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Milpitas, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5207,7 +5207,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/milpitas-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Milpitas | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Milpitas, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5217,7 +5217,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/milpitas-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Milpitas | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Milpitas, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5227,7 +5227,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/milpitas-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Milpitas | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Milpitas, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5237,7 +5237,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/milpitas-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Milpitas | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Milpitas, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5247,7 +5247,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/milpitas-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Milpitas | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Milpitas, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5257,7 +5257,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/milpitas-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Milpitas | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Milpitas, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5267,7 +5267,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/milpitas-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Milpitas | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Milpitas, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5277,7 +5277,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/mountain-view-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Mountain View | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Mountain View, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5287,7 +5287,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/mountain-view-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Mountain View | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Mountain View, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5297,7 +5297,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/mountain-view-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Mountain View | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Mountain View, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5307,7 +5307,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/mountain-view-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Mountain View | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Mountain View, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5317,7 +5317,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/mountain-view-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Mountain View | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Mountain View, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5327,7 +5327,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/mountain-view-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Mountain View | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Mountain View, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5337,7 +5337,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/mountain-view-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Mountain View | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Mountain View, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5347,7 +5347,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/mountain-view-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Mountain View | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Mountain View, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5357,7 +5357,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/palo-alto-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Palo Alto | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Palo Alto, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5367,7 +5367,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/palo-alto-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Palo Alto | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Palo Alto, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5377,7 +5377,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/palo-alto-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Palo Alto | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Palo Alto, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5387,7 +5387,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/palo-alto-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Palo Alto | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Palo Alto, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5397,7 +5397,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/palo-alto-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Palo Alto | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Palo Alto, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5407,7 +5407,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/palo-alto-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Palo Alto | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Palo Alto, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5417,7 +5417,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/palo-alto-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Palo Alto | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Palo Alto, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5427,7 +5427,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/palo-alto-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Palo Alto | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Palo Alto, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5437,7 +5437,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-jose-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near San Jose | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in San Jose, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5447,7 +5447,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-jose-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near San Jose | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in San Jose, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5457,7 +5457,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-jose-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near San Jose | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in San Jose, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5467,7 +5467,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-jose-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near San Jose | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in San Jose, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5477,7 +5477,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-jose-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near San Jose | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in San Jose, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5487,7 +5487,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-jose-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near San Jose | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in San Jose, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5497,7 +5497,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-jose-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near San Jose | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in San Jose, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5507,7 +5507,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-jose-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near San Jose | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in San Jose, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5517,7 +5517,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/santa-clara-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Santa Clara | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Santa Clara, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5527,7 +5527,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/santa-clara-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Santa Clara | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Santa Clara, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5537,7 +5537,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/santa-clara-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Santa Clara | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Santa Clara, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5547,7 +5547,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/santa-clara-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Santa Clara | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Santa Clara, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5557,7 +5557,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/santa-clara-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Santa Clara | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Santa Clara, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5567,7 +5567,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/santa-clara-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Santa Clara | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Santa Clara, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5577,7 +5577,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/santa-clara-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Santa Clara | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Santa Clara, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5587,7 +5587,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/santa-clara-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Santa Clara | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Santa Clara, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5597,7 +5597,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/saratoga-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Saratoga | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Saratoga, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5607,7 +5607,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/saratoga-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Saratoga | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Saratoga, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5617,7 +5617,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/saratoga-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Saratoga | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Saratoga, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5627,7 +5627,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/saratoga-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Saratoga | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Saratoga, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5637,7 +5637,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/saratoga-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Saratoga | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Saratoga, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5647,7 +5647,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/saratoga-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Saratoga | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Saratoga, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5657,7 +5657,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/saratoga-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Saratoga | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Saratoga, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5667,7 +5667,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/saratoga-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Saratoga | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Saratoga, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5677,7 +5677,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/sunnyvale-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Sunnyvale | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Sunnyvale, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5687,7 +5687,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/sunnyvale-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Sunnyvale | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Sunnyvale, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5697,7 +5697,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/sunnyvale-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Sunnyvale | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Sunnyvale, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5707,7 +5707,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/sunnyvale-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Sunnyvale | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Sunnyvale, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5717,7 +5717,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/sunnyvale-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Sunnyvale | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Sunnyvale, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5727,7 +5727,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/sunnyvale-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Sunnyvale | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Sunnyvale, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5737,7 +5737,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/sunnyvale-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Sunnyvale | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Sunnyvale, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5747,7 +5747,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/sunnyvale-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Sunnyvale | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Sunnyvale, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5757,7 +5757,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/alameda-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Alameda, CA — Same-Day Fixes | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Alameda, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5767,7 +5767,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/alameda-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Alameda | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Alameda, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5777,7 +5777,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/alameda-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Alameda | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Alameda, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5787,7 +5787,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/alameda-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Alameda | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Alameda, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5797,7 +5797,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/alameda-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Alameda | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Alameda, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5807,7 +5807,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/alameda-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Alameda | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Alameda, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5817,7 +5817,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/alameda-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Alameda | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Alameda, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5827,7 +5827,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/alameda-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Alameda | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Alameda, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5837,7 +5837,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/berkeley-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Berkeley | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Berkeley, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5847,7 +5847,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/berkeley-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Berkeley | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Berkeley, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5857,7 +5857,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/berkeley-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Berkeley | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Berkeley, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5867,7 +5867,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/berkeley-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Berkeley | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Berkeley, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5877,7 +5877,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/berkeley-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Berkeley | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Berkeley, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5887,7 +5887,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/berkeley-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Berkeley | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Berkeley, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5897,7 +5897,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/berkeley-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Berkeley | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Berkeley, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5907,7 +5907,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/berkeley-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Berkeley | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Berkeley, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5917,7 +5917,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/dublin-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Dublin, CA — Same-Day Fixes | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Dublin, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5927,7 +5927,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/dublin-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Dublin | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Dublin, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5937,7 +5937,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/dublin-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Dublin | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Dublin, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5947,7 +5947,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/dublin-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Dublin, CA — Licensed | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Dublin, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5957,7 +5957,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/dublin-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Dublin, CA — Seamless | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Dublin, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5967,7 +5967,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/dublin-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Dublin | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Dublin, CA — TPO &amp; Torch-Down | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5977,7 +5977,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/dublin-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Dublin | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Dublin, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5987,7 +5987,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/dublin-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Dublin | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Dublin, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -5997,7 +5997,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/fremont-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Fremont, CA — Same-Day Fixes | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Fremont, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6007,7 +6007,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/fremont-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Fremont | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Fremont, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6017,7 +6017,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/fremont-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Fremont | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Fremont, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6027,7 +6027,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/fremont-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Fremont | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Fremont, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6037,7 +6037,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/fremont-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Fremont | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Fremont, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6047,7 +6047,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/fremont-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Fremont | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Fremont, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6057,7 +6057,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/fremont-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Fremont | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Fremont, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6067,7 +6067,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/fremont-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Fremont | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Fremont, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6077,7 +6077,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/hayward-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Hayward, CA — Same-Day Fixes | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Hayward, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6087,7 +6087,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/hayward-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Hayward | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Hayward, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6097,7 +6097,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/hayward-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Hayward | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Hayward, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6107,7 +6107,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/hayward-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Hayward | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Hayward, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6117,7 +6117,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/hayward-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Hayward | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Hayward, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6127,7 +6127,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/hayward-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Hayward | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Hayward, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6137,7 +6137,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/hayward-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Hayward | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Hayward, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6147,7 +6147,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/hayward-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Hayward | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Hayward, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6157,7 +6157,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/livermore-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Livermore | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Livermore, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6167,7 +6167,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/livermore-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Livermore | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Livermore, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6177,7 +6177,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/livermore-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Livermore | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Livermore, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6187,7 +6187,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/livermore-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Livermore | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Livermore, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6197,7 +6197,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/livermore-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Livermore | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Livermore, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6207,7 +6207,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/livermore-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Livermore | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Livermore, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6217,7 +6217,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/livermore-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Livermore | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Livermore, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6227,7 +6227,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/livermore-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Livermore | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Livermore, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6237,7 +6237,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/newark-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Newark, CA — Same-Day Fixes | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Newark, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6247,7 +6247,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/newark-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Newark | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Newark, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6257,7 +6257,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/newark-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Newark | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Newark, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6267,7 +6267,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/newark-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Newark, CA — Licensed | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Newark, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6277,7 +6277,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/newark-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Newark, CA — Seamless | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Newark, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6287,7 +6287,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/newark-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Newark | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Newark, CA — TPO &amp; Torch-Down | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6297,7 +6297,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/newark-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Newark | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Newark, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6307,7 +6307,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/newark-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Newark | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Newark, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6317,7 +6317,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/oakland-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Oakland, CA — Same-Day Fixes | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Oakland, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6327,7 +6327,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/oakland-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Oakland | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Oakland, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6337,7 +6337,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/oakland-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Oakland | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Oakland, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6347,7 +6347,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/oakland-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Oakland | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Oakland, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6357,7 +6357,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/oakland-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Oakland | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Oakland, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6367,7 +6367,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/oakland-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Oakland | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Oakland, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6377,7 +6377,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/oakland-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Oakland | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Oakland, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6387,7 +6387,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/oakland-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Oakland | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Oakland, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6397,7 +6397,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/piedmont-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Piedmont | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Piedmont, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6407,7 +6407,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/piedmont-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Piedmont | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Piedmont, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6417,7 +6417,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/piedmont-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Piedmont | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Piedmont, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6427,7 +6427,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/piedmont-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Piedmont | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Piedmont, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6437,7 +6437,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/piedmont-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Piedmont | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Piedmont, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6447,7 +6447,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/piedmont-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Piedmont | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Piedmont, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6457,7 +6457,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/piedmont-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Piedmont | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Piedmont, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6467,7 +6467,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/piedmont-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Piedmont | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Piedmont, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6477,7 +6477,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/pleasanton-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Pleasanton | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Pleasanton, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6487,7 +6487,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/pleasanton-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Pleasanton | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Pleasanton, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6497,7 +6497,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/pleasanton-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Pleasanton | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Pleasanton, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6507,7 +6507,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/pleasanton-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Pleasanton | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Pleasanton, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6517,7 +6517,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/pleasanton-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Pleasanton | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Pleasanton, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6527,7 +6527,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/pleasanton-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Pleasanton | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Pleasanton, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6537,7 +6537,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/pleasanton-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Pleasanton | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Pleasanton, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6547,7 +6547,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/pleasanton-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Pleasanton | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Pleasanton, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6557,7 +6557,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/richmond-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Richmond | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Richmond, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6567,7 +6567,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/richmond-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Richmond | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Richmond, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6577,7 +6577,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/richmond-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Richmond | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Richmond, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6587,7 +6587,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/richmond-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Richmond | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Richmond, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6597,7 +6597,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/richmond-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Richmond | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Richmond, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6607,7 +6607,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/richmond-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Richmond | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Richmond, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6617,7 +6617,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/richmond-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Richmond | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Richmond, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6627,7 +6627,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/richmond-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Richmond | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Richmond, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6637,7 +6637,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-leandro-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near San Leandro | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in San Leandro, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6647,7 +6647,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-leandro-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near San Leandro | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in San Leandro, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6657,7 +6657,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-leandro-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near San Leandro | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in San Leandro, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6667,7 +6667,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-leandro-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near San Leandro | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in San Leandro, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6677,7 +6677,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-leandro-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near San Leandro | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in San Leandro, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6687,7 +6687,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-leandro-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near San Leandro | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in San Leandro, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6697,7 +6697,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-leandro-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near San Leandro | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in San Leandro, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6707,7 +6707,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-leandro-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near San Leandro | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in San Leandro, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6717,7 +6717,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/union-city-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Union City | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Union City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6727,7 +6727,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/union-city-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Union City | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Union City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6737,7 +6737,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/union-city-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Union City | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Union City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6747,7 +6747,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/union-city-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Union City | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Union City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6757,7 +6757,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/union-city-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Union City | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Union City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6767,7 +6767,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/union-city-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Union City | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Union City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6777,7 +6777,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/union-city-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Union City | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Union City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6787,7 +6787,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/union-city-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Union City | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Union City, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6797,7 +6797,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-francisco-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near San Francisco | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in San Francisco, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6807,7 +6807,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-francisco-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near San Francisco | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in San Francisco, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6817,7 +6817,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-francisco-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near San Francisco | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in San Francisco, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6827,7 +6827,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-francisco-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near San Francisco | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in San Francisco, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6837,7 +6837,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-francisco-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near San Francisco | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in San Francisco, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6847,7 +6847,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-francisco-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near San Francisco | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in San Francisco, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6857,7 +6857,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-francisco-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near San Francisco | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in San Francisco, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6867,7 +6867,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-francisco-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near San Francisco | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in San Francisco, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6877,7 +6877,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/mill-valley-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Mill Valley | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Mill Valley, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6887,7 +6887,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/mill-valley-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Mill Valley | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Mill Valley, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6897,7 +6897,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/mill-valley-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Mill Valley | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Mill Valley, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6907,7 +6907,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/mill-valley-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Mill Valley | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Mill Valley, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6917,7 +6917,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/mill-valley-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Mill Valley | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Mill Valley, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6927,7 +6927,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/mill-valley-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Mill Valley | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Mill Valley, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6937,7 +6937,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/mill-valley-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Mill Valley | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Mill Valley, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6947,7 +6947,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/mill-valley-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Mill Valley | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Mill Valley, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6957,7 +6957,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/sausalito-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Sausalito | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Sausalito, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6967,7 +6967,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/sausalito-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Sausalito | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Sausalito, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6977,7 +6977,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/sausalito-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Sausalito | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Sausalito, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6987,7 +6987,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/sausalito-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Sausalito | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Sausalito, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -6997,7 +6997,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/sausalito-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Sausalito | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Sausalito, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7007,7 +7007,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/sausalito-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Sausalito | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Sausalito, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7017,7 +7017,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/sausalito-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Sausalito | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Sausalito, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7027,7 +7027,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/sausalito-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Sausalito | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Sausalito, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7037,7 +7037,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/tiburon-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Tiburon, CA — Same-Day Fixes | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Tiburon, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7047,7 +7047,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/tiburon-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Tiburon | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Tiburon, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7057,7 +7057,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/tiburon-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Tiburon | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Tiburon, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7067,7 +7067,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/tiburon-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Tiburon | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Tiburon, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7077,7 +7077,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/tiburon-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Tiburon | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Tiburon, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7087,7 +7087,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/tiburon-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Tiburon | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Tiburon, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7097,7 +7097,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/tiburon-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Tiburon | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Tiburon, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7107,7 +7107,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/tiburon-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Tiburon | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Tiburon, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7117,7 +7117,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/walnut-creek-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Walnut Creek | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Walnut Creek, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7127,7 +7127,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/walnut-creek-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Walnut Creek | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Walnut Creek, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7137,7 +7137,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/walnut-creek-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Walnut Creek | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Walnut Creek, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7147,7 +7147,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/walnut-creek-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Walnut Creek | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Walnut Creek, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7157,7 +7157,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/walnut-creek-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Walnut Creek | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Walnut Creek, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7167,7 +7167,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/walnut-creek-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Walnut Creek | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Walnut Creek, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7177,7 +7177,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/walnut-creek-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Walnut Creek | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Walnut Creek, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7187,7 +7187,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/walnut-creek-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Walnut Creek | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Walnut Creek, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7197,7 +7197,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/orinda-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Orinda, CA — Same-Day Fixes | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Orinda, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7207,7 +7207,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/orinda-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Orinda | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Orinda, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7217,7 +7217,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/orinda-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Orinda | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Orinda, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7227,7 +7227,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/orinda-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Orinda, CA — Licensed | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Orinda, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7237,7 +7237,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/orinda-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Orinda, CA — Seamless | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Orinda, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7247,7 +7247,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/orinda-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Orinda | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Orinda, CA — TPO &amp; Torch-Down | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7257,7 +7257,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/orinda-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Orinda | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Orinda, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7267,7 +7267,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/orinda-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Orinda | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Orinda, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7277,7 +7277,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/lafayette-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Lafayette | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Lafayette, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7287,7 +7287,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/lafayette-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Lafayette | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Lafayette, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7297,7 +7297,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/lafayette-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Lafayette | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Lafayette, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7307,7 +7307,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/lafayette-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Lafayette | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Lafayette, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7317,7 +7317,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/lafayette-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Lafayette | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Lafayette, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7327,7 +7327,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/lafayette-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Lafayette | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Lafayette, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7337,7 +7337,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/lafayette-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Lafayette | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Lafayette, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7347,7 +7347,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/lafayette-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Lafayette | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Lafayette, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7357,7 +7357,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-ramon-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near San Ramon | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in San Ramon, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7367,7 +7367,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-ramon-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near San Ramon | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in San Ramon, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7377,7 +7377,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-ramon-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near San Ramon | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in San Ramon, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7387,7 +7387,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-ramon-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near San Ramon | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in San Ramon, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7397,7 +7397,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-ramon-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near San Ramon | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in San Ramon, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7407,7 +7407,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-ramon-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near San Ramon | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in San Ramon, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7417,7 +7417,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-ramon-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near San Ramon | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in San Ramon, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7427,7 +7427,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-ramon-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near San Ramon | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in San Ramon, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7437,7 +7437,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/danville-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Danville | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Danville, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7447,7 +7447,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/danville-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Danville | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Danville, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7457,7 +7457,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/danville-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Danville | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Danville, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7467,7 +7467,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/danville-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Danville | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Danville, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7477,7 +7477,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/danville-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Danville | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Danville, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7487,7 +7487,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/danville-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Danville | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Danville, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7497,7 +7497,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/danville-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Danville | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Danville, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7507,7 +7507,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/danville-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Danville | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Danville, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7517,7 +7517,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-rafael-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near San Rafael | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in San Rafael, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7527,7 +7527,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-rafael-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near San Rafael | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in San Rafael, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7537,7 +7537,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-rafael-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near San Rafael | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in San Rafael, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7547,7 +7547,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-rafael-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near San Rafael | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in San Rafael, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7557,7 +7557,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-rafael-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near San Rafael | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in San Rafael, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7567,7 +7567,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-rafael-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near San Rafael | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in San Rafael, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7577,7 +7577,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-rafael-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near San Rafael | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in San Rafael, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7587,7 +7587,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-rafael-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near San Rafael | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in San Rafael, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7597,7 +7597,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/novato-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Novato, CA — Same-Day Fixes | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Novato, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7607,7 +7607,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/novato-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Novato | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Novato, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7617,7 +7617,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/novato-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Novato | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Novato, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7627,7 +7627,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/novato-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Novato, CA — Licensed | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Novato, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7637,7 +7637,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/novato-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Novato, CA — Seamless | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Novato, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7647,7 +7647,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/novato-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Novato | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Novato, CA — TPO &amp; Torch-Down | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7657,7 +7657,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/novato-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Novato | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Novato, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7667,7 +7667,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/novato-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Novato | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Novato, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7677,7 +7677,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/corte-madera-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Corte Madera | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Corte Madera, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7687,7 +7687,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/corte-madera-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Corte Madera | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Corte Madera, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7697,7 +7697,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/corte-madera-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Corte Madera | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Corte Madera, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7707,7 +7707,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/corte-madera-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Corte Madera | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Corte Madera, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7717,7 +7717,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/corte-madera-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Corte Madera | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Corte Madera, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7727,7 +7727,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/corte-madera-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Corte Madera | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Corte Madera, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7737,7 +7737,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/corte-madera-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Corte Madera | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Corte Madera, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7747,7 +7747,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/corte-madera-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Corte Madera | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Corte Madera, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7757,7 +7757,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/larkspur-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Larkspur | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Larkspur, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7767,7 +7767,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/larkspur-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Larkspur | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Larkspur, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7777,7 +7777,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/larkspur-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Larkspur | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Larkspur, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7787,7 +7787,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/larkspur-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Larkspur | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Larkspur, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7797,7 +7797,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/larkspur-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Larkspur | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Larkspur, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7807,7 +7807,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/larkspur-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Larkspur | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Larkspur, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7817,7 +7817,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/larkspur-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Larkspur | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Larkspur, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7827,7 +7827,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/larkspur-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Larkspur | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Larkspur, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7837,7 +7837,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/fairfax-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Fairfax, CA — Same-Day Fixes | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Fairfax, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7847,7 +7847,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/fairfax-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Fairfax | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Fairfax, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7857,7 +7857,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/fairfax-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Fairfax | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Fairfax, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7867,7 +7867,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/fairfax-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Fairfax | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Fairfax, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7877,7 +7877,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/fairfax-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Fairfax | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Fairfax, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7887,7 +7887,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/fairfax-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Fairfax | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Fairfax, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7897,7 +7897,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/fairfax-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Fairfax | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Fairfax, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7907,7 +7907,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/fairfax-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Fairfax | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Fairfax, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7917,7 +7917,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-anselmo-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near San Anselmo | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in San Anselmo, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7927,7 +7927,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-anselmo-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near San Anselmo | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in San Anselmo, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7937,7 +7937,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-anselmo-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near San Anselmo | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in San Anselmo, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7947,7 +7947,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-anselmo-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near San Anselmo | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in San Anselmo, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7957,7 +7957,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-anselmo-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near San Anselmo | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in San Anselmo, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7967,7 +7967,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-anselmo-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near San Anselmo | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in San Anselmo, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7977,7 +7977,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-anselmo-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near San Anselmo | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in San Anselmo, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7987,7 +7987,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/san-anselmo-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near San Anselmo | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in San Anselmo, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -7997,7 +7997,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/belvedere-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Belvedere | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Belvedere, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8007,7 +8007,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/belvedere-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Belvedere | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Belvedere, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8017,7 +8017,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/belvedere-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Belvedere | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Belvedere, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8027,7 +8027,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/belvedere-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Belvedere | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Belvedere, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8037,7 +8037,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/belvedere-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Belvedere | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Belvedere, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8047,7 +8047,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/belvedere-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Belvedere | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Belvedere, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8057,7 +8057,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/belvedere-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Belvedere | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Belvedere, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8067,7 +8067,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/belvedere-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Belvedere | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Belvedere, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8077,7 +8077,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/kentfield-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Kentfield | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Kentfield, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8087,7 +8087,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/kentfield-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Kentfield | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Kentfield, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8097,7 +8097,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/kentfield-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Kentfield | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Kentfield, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8107,7 +8107,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/kentfield-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Kentfield | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Kentfield, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8117,7 +8117,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/kentfield-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Kentfield | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Kentfield, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8127,7 +8127,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/kentfield-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Kentfield | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Kentfield, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8137,7 +8137,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/kentfield-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Kentfield | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Kentfield, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8147,7 +8147,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/kentfield-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Kentfield | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Kentfield, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8157,7 +8157,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/east-palo-alto-hero.webp</image:loc>
-      <image:caption>Roof Repair Near East Palo Alto | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in East Palo Alto, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8167,7 +8167,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/east-palo-alto-hero.webp</image:loc>
-      <image:caption>Roof Replacement Near East Palo Alto | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in East Palo Alto, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8177,7 +8177,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/east-palo-alto-hero.webp</image:loc>
-      <image:caption>Residential Roofing Near East Palo Alto | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in East Palo Alto, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8187,7 +8187,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/east-palo-alto-hero.webp</image:loc>
-      <image:caption>Commercial Roofing Near East Palo Alto | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in East Palo Alto, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8197,7 +8197,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/east-palo-alto-hero.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near East Palo Alto | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in East Palo Alto, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8207,7 +8207,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/east-palo-alto-hero.webp</image:loc>
-      <image:caption>Flat Roofing Near East Palo Alto | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in East Palo Alto, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8217,7 +8217,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/east-palo-alto-hero.webp</image:loc>
-      <image:caption>Skylight Installation Near East Palo Alto | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in East Palo Alto, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8227,7 +8227,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/east-palo-alto-hero.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near East Palo Alto | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in East Palo Alto, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8237,7 +8237,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/hillsborough-aerial.webp</image:loc>
-      <image:caption>Roof Repair Near Hillsborough | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Hillsborough, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8247,7 +8247,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/hillsborough-aerial.webp</image:loc>
-      <image:caption>Roof Replacement Near Hillsborough | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Hillsborough, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8257,7 +8257,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/hillsborough-aerial.webp</image:loc>
-      <image:caption>Residential Roofing Near Hillsborough | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Hillsborough, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8267,7 +8267,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/hillsborough-aerial.webp</image:loc>
-      <image:caption>Commercial Roofing Near Hillsborough | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Hillsborough, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8277,7 +8277,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/hillsborough-aerial.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Hillsborough | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Hillsborough, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8287,7 +8287,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/hillsborough-aerial.webp</image:loc>
-      <image:caption>Flat Roofing Near Hillsborough | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Hillsborough, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8297,7 +8297,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/hillsborough-aerial.webp</image:loc>
-      <image:caption>Skylight Installation Near Hillsborough | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Hillsborough, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8307,7 +8307,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/hillsborough-aerial.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Hillsborough | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Hillsborough, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8317,7 +8317,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/pescadero-hero.webp</image:loc>
-      <image:caption>Roof Repair Near Pescadero | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Repair in Pescadero, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8327,7 +8327,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/pescadero-hero.webp</image:loc>
-      <image:caption>Roof Replacement Near Pescadero | ROOF EXPRESS</image:caption>
+      <image:caption>Roof Replacement in Pescadero, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8337,7 +8337,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/pescadero-hero.webp</image:loc>
-      <image:caption>Residential Roofing Near Pescadero | ROOF EXPRESS</image:caption>
+      <image:caption>Residential Roofing in Pescadero, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8347,7 +8347,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/pescadero-hero.webp</image:loc>
-      <image:caption>Commercial Roofing Near Pescadero | ROOF EXPRESS</image:caption>
+      <image:caption>Commercial Roofing in Pescadero, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8357,7 +8357,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/pescadero-hero.webp</image:loc>
-      <image:caption>Gutters &amp; Drainage Near Pescadero | ROOF EXPRESS</image:caption>
+      <image:caption>Gutters &amp; Drainage in Pescadero, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8367,7 +8367,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/pescadero-hero.webp</image:loc>
-      <image:caption>Flat Roofing Near Pescadero | ROOF EXPRESS</image:caption>
+      <image:caption>Flat Roofing in Pescadero, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8377,7 +8377,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/pescadero-hero.webp</image:loc>
-      <image:caption>Skylight Installation Near Pescadero | ROOF EXPRESS</image:caption>
+      <image:caption>Skylight Installation in Pescadero, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
@@ -8387,7 +8387,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://roof-ex.com/images/pescadero-hero.webp</image:loc>
-      <image:caption>Asphalt Shingle Roofing Near Pescadero | ROOF EXPRESS</image:caption>
+      <image:caption>Asphalt Shingle Roofing in Pescadero, CA | ROOF EXPRESS</image:caption>
     </image:image>
   </url>
   <url>
