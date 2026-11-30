@@ -189,9 +189,10 @@ var init_companycam_photo_seo = __esm({
 
 // shared/photo-privacy.ts
 function getPublicPhotoPrivacyRule(photoId) {
-  return LOCATION_STAMP_PHOTOS.has(photoId) ? { revision: 1, cropBottom: 0.2 } : { revision: 0, cropBottom: 0 };
+  const withheld = WITHHELD_PHOTOS.has(photoId);
+  return LOCATION_STAMP_PHOTOS.has(photoId) ? { revision: 1, cropBottom: 0.2, withheld } : { revision: 0, cropBottom: 0, withheld };
 }
-var LOCATION_STAMP_PHOTOS;
+var LOCATION_STAMP_PHOTOS, WITHHELD_PHOTOS;
 var init_photo_privacy = __esm({
   "shared/photo-privacy.ts"() {
     "use strict";
@@ -211,6 +212,9 @@ var init_photo_privacy = __esm({
       "3460805873",
       "3506074506",
       "3560277053"
+    ]);
+    WITHHELD_PHOTOS = /* @__PURE__ */ new Set([
+      "2950165117"
     ]);
   }
 });
@@ -288,8 +292,10 @@ function parseTaggedJobPhotos(payload) {
     const city = requiredString(value, "city", index);
     const normalizedCity = city === BAY_AREA ? BAY_AREA : normalizeGalleryCity(city);
     if (!normalizedCity) invalidPhoto(index, "city must be a known city or Bay Area");
-    if (!tags.some((tag) => Boolean(normalizeGalleryTag(tag)))) {
-      invalidPhoto(index, "at least one public service tag is required");
+    const hasServiceTag = tags.some((tag) => Boolean(normalizeGalleryTag(tag)));
+    const hasOwnCityTag = normalizedCity !== BAY_AREA && tags.includes(normalizedCity);
+    if (!hasServiceTag && !hasOwnCityTag) {
+      invalidPhoto(index, "a public service tag or the photo's own city tag is required");
     }
     validatePhotoSeo(value.photoSeo, index);
     const photoSeo = getCompanyCamPhotoSeo({ city: normalizedCity, tags });
@@ -762,6 +768,20 @@ async function syncTaggedJobPhotos(options = {}) {
       publicTagsById.set(id, photoTags);
     }
   }
+  const cityOnlyIds = [...byId.keys()].filter((id) => !servicePhotoIds.has(id));
+  const wikiPhotoIds = /* @__PURE__ */ new Set();
+  if (cityOnlyIds.length > 0) {
+    for (const tag of tags.filter((item) => tagLabel(item).trim().toLowerCase() === "wiki")) {
+      const photos = await list(
+        `photos?tag_ids[]=${encodeURIComponent(String(tag.id))}`,
+        token,
+        fetcher
+      );
+      for (const photo of photos) {
+        if (photo.id !== void 0 && photo.id !== null) wikiPhotoIds.add(String(photo.id));
+      }
+    }
+  }
   const cachePayload = await readJson(cachePath, []);
   const cache = Array.isArray(cachePayload) ? cachePayload.filter((item) => isRecord2(item) && typeof item.id === "string" && typeof item.sourceKey === "string" && typeof item.asset === "string") : [];
   const cacheById = new Map(cache.map((item) => [item.id, item]));
@@ -776,11 +796,12 @@ async function syncTaggedJobPhotos(options = {}) {
     }
   }
   for (const [id, photo] of byId) {
-    if (!servicePhotoIds.has(id)) continue;
+    if (getPublicPhotoPrivacyRule(id).withheld) continue;
     const tagsForPhoto = [...publicTagsById.get(id) ?? []].filter((tag) => Boolean(normalizeGalleryTag(tag) ?? normalizeGalleryCity(tag))).sort((a, b) => a.localeCompare(b));
     if (tagsForPhoto.length === 0) continue;
     const cityTags = [...publicTagsById.get(id) ?? []].map(normalizeGalleryCity).filter((city2) => Boolean(city2));
     const uniqueCityTags = [...new Set(cityTags)];
+    if (!servicePhotoIds.has(id) && (uniqueCityTags.length !== 1 || wikiPhotoIds.has(id))) continue;
     const embeddedProjectCity = resolveProjectCity(photo.project);
     const project = !embeddedProjectCity && uniqueCityTags.length === 0 ? await fetchProject(photo, token, fetcher) : void 0;
     const actualProjectCity = embeddedProjectCity ?? resolveProjectCity(project);

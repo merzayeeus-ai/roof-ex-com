@@ -300,8 +300,10 @@ function parseTaggedJobPhotos(payload) {
     const city = requiredString(value, "city", index);
     const normalizedCity = city === BAY_AREA ? BAY_AREA : normalizeGalleryCity(city);
     if (!normalizedCity) invalidPhoto(index, "city must be a known city or Bay Area");
-    if (!tags.some((tag) => Boolean(normalizeGalleryTag(tag)))) {
-      invalidPhoto(index, "at least one public service tag is required");
+    const hasServiceTag = tags.some((tag) => Boolean(normalizeGalleryTag(tag)));
+    const hasOwnCityTag = normalizedCity !== BAY_AREA && tags.includes(normalizedCity);
+    if (!hasServiceTag && !hasOwnCityTag) {
+      invalidPhoto(index, "a public service tag or the photo's own city tag is required");
     }
     validatePhotoSeo(value.photoSeo, index);
     const photoSeo = getCompanyCamPhotoSeo({ city: normalizedCity, tags });
