@@ -1,4 +1,4 @@
-// field-notes-build-shell:v1 {"html":"<!DOCTYPE html>\n<html class=\"scroll-smooth\" lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=5\" />\n\n    <title>Bay Area Roofing Contractor — Free Estimates | ROOF EXPRESS</title>\n    <meta name=\"description\" content=\"Bay Area's Diamond Certified roofing contractor. Roof repair, replacement, flat roofing, gutters & skylights. Eligible systems may include up to 50-year manufacturer/material coverage plus a separate 25-year ROOF EXPRESS workmanship warranty for qualifying new installations.\" />\n    <link rel=\"canonical\" href=\"https://roof-ex.com\" />\n    <link rel=\"alternate\" type=\"application/rss+xml\" title=\"ROOF EXPRESS Field Notes\" href=\"https://roof-ex.com/feed.xml\" />\n    <meta name=\"robots\" content=\"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1\" />\n    <meta name=\"author\" content=\"ROOF EXPRESS\" />\n    <meta name=\"geo.region\" content=\"US-CA\" />\n    <meta name=\"geo.placename\" content=\"San Francisco\" />\n    <meta name=\"geo.position\" content=\"37.7749;-122.4194\" />\n    <meta name=\"ICBM\" content=\"37.7749, -122.4194\" />\n\n    <meta property=\"og:type\" content=\"website\" />\n    <meta property=\"og:title\" content=\"Bay Area Roofing Contractor — Free Estimates | ROOF EXPRESS\" />\n    <meta property=\"og:description\" content=\"Bay Area's Diamond Certified roofing contractor. Roof repair, replacement, flat roofing, gutters & skylights. Eligible systems may include up to 50-year manufacturer/material coverage plus a separate 25-year ROOF EXPRESS workmanship warranty for qualifying new installations.\" />\n    <meta property=\"og:url\" content=\"https://roof-ex.com/\" />\n    <meta property=\"og:image\" content=\"https://roof-ex.com/opengraph.jpg\" />\n    <meta property=\"og:image:width\" content=\"1200\" />\n    <meta property=\"og:image:height\" content=\"630\" />\n    <meta property=\"og:image:type\" content=\"image/jpeg\" />\n    <meta property=\"og:site_name\" content=\"ROOF EXPRESS\" />\n\n    <meta name=\"twitter:card\" content=\"summary_large_image\" />\n    <meta name=\"twitter:site\" content=\"@roofexpressinc\" />\n    <meta name=\"twitter:title\" content=\"Bay Area Roofing Contractor — Free Estimates | ROOF EXPRESS\" />\n    <meta name=\"twitter:description\" content=\"Bay Area's Diamond Certified roofing contractor. Roof repair, replacement, flat roofing, gutters & skylights. Eligible systems may include up to 50-year manufacturer/material coverage plus a separate 25-year ROOF EXPRESS workmanship warranty for qualifying new installations.\" />\n    <meta name=\"twitter:image\" content=\"https://roof-ex.com/opengraph.jpg\" />\n\n    <link rel=\"icon\" href=\"/favicon.ico\" sizes=\"16x16 32x32 48x48\" />\n    <link rel=\"icon\" type=\"image/png\" sizes=\"48x48\" href=\"/favicon-48x48.png\" />\n    <link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"/favicon-192x192.png\" />\n    <link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/apple-touch-icon.png\" />\n    <link rel=\"manifest\" href=\"/site.webmanifest\" />\n    <meta name=\"theme-color\" content=\"#134064\" />\n    <link rel=\"preconnect\" href=\"https://img1.wsimg.com\" crossorigin />\n    <link rel=\"dns-prefetch\" href=\"https://img1.wsimg.com\" />\n    <link rel=\"preload\" href=\"/fonts/inter-latin.woff2\" as=\"font\" type=\"font/woff2\" crossorigin />\n    <link rel=\"preload\" href=\"/fonts/montserrat-latin.woff2\" as=\"font\" type=\"font/woff2\" crossorigin />\n    <style>@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Inter';font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Montserrat';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/montserrat-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Montserrat';font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/montserrat-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>\n    <link rel=\"preload\" as=\"image\" type=\"image/webp\" href=\"/images/hero-mobile.webp\" fetchpriority=\"high\" media=\"(max-width: 768px)\" />\n    <link rel=\"preload\" as=\"image\" type=\"image/webp\" href=\"/images/hero.webp\" fetchpriority=\"high\" media=\"(min-width: 769px)\" />\n    <!-- Loaded before the first paint: the saved page shows its icons at once, and a late icon stylesheet would move the text beside them. -->\n    <link rel=\"stylesheet\" href=\"/fa-all.min.css\" />\n    <style>\n      body{margin:0;font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}\n      h1,h2,h3,h4,h5,h6{font-family:'Montserrat',system-ui,sans-serif;font-weight:700}\n      #root{min-height:100vh}\n      .font-sans{font-family:'Inter',system-ui,sans-serif}\n      .font-display{font-family:'Montserrat',system-ui,sans-serif}\n      .cv-auto{content-visibility:auto;contain-intrinsic-size:auto 600px}\n    </style>\n    <style>vite-error-overlay { display: none !important; visibility: hidden !important; opacity: 0 !important; pointer-events: none !important; width: 0 !important; height: 0 !important; overflow: hidden !important; position: fixed !important; top: -9999px !important; left: -9999px !important; }</style>\n    <script type=\"module\" crossorigin src=\"/assets/index-D5Ixl3Bf.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-daank3YI.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n    <script>\n      (function() {\n        var origDefine = customElements.define.bind(customElements);\n        customElements.define = function(name, constructor, options) {\n          if (name === 'vite-error-overlay') {\n            var NoopOverlay = class extends HTMLElement { constructor() { super(); } };\n            return origDefine.call(customElements, name, NoopOverlay, options);\n          }\n          return origDefine.call(customElements, name, constructor, options);\n        };\n        window.addEventListener('error', function(e) {\n          if (e.message === 'Script error.' || e.message === '' || !e.filename) {\n            e.preventDefault();\n            e.stopImmediatePropagation();\n            return false;\n          }\n        }, true);\n        window.addEventListener('unhandledrejection', function(e) {\n          if (e.reason && (e.reason.message === 'Script error.' || e.reason.message === '')) {\n            e.preventDefault();\n            e.stopImmediatePropagation();\n          }\n        }, true);\n        var observer = new MutationObserver(function(mutations) {\n          mutations.forEach(function(m) {\n            m.addedNodes.forEach(function(node) {\n              if (node.tagName && node.tagName.toLowerCase() === 'vite-error-overlay') {\n                node.remove();\n              }\n            });\n          });\n        });\n        observer.observe(document.documentElement, { childList: true, subtree: true });\n      })();\n    </script>\n    <script src=\"https://static.elfsight.com/platform/platform.js\" async></script>\n  </body>\n</html>","entryScript":"/assets/index-D5Ixl3Bf.js","sharedChunks":["footer-CcMuUQjr.js","layout-uXdeVUg6.js","page-bottom-DB6Mrtfk.js","use-seo-BL9DSddk.js","utils-CEgor8V4.js"]}
+// field-notes-build-shell:v1 {"html":"<!DOCTYPE html>\n<html class=\"scroll-smooth\" lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=5\" />\n\n    <title>Bay Area Roofing Contractor — Free Estimates | ROOF EXPRESS</title>\n    <meta name=\"description\" content=\"Bay Area's Diamond Certified roofing contractor. Roof repair, replacement, flat roofing, gutters & skylights. Eligible systems may include up to 50-year manufacturer/material coverage plus a separate 25-year ROOF EXPRESS workmanship warranty for qualifying new installations.\" />\n    <link rel=\"canonical\" href=\"https://roof-ex.com\" />\n    <link rel=\"alternate\" type=\"application/rss+xml\" title=\"ROOF EXPRESS Field Notes\" href=\"https://roof-ex.com/feed.xml\" />\n    <meta name=\"robots\" content=\"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1\" />\n    <meta name=\"author\" content=\"ROOF EXPRESS\" />\n    <meta name=\"geo.region\" content=\"US-CA\" />\n    <meta name=\"geo.placename\" content=\"San Francisco\" />\n    <meta name=\"geo.position\" content=\"37.7749;-122.4194\" />\n    <meta name=\"ICBM\" content=\"37.7749, -122.4194\" />\n\n    <meta property=\"og:type\" content=\"website\" />\n    <meta property=\"og:title\" content=\"Bay Area Roofing Contractor — Free Estimates | ROOF EXPRESS\" />\n    <meta property=\"og:description\" content=\"Bay Area's Diamond Certified roofing contractor. Roof repair, replacement, flat roofing, gutters & skylights. Eligible systems may include up to 50-year manufacturer/material coverage plus a separate 25-year ROOF EXPRESS workmanship warranty for qualifying new installations.\" />\n    <meta property=\"og:url\" content=\"https://roof-ex.com/\" />\n    <meta property=\"og:image\" content=\"https://roof-ex.com/opengraph.jpg\" />\n    <meta property=\"og:image:width\" content=\"1200\" />\n    <meta property=\"og:image:height\" content=\"630\" />\n    <meta property=\"og:image:type\" content=\"image/jpeg\" />\n    <meta property=\"og:site_name\" content=\"ROOF EXPRESS\" />\n\n    <meta name=\"twitter:card\" content=\"summary_large_image\" />\n    <meta name=\"twitter:site\" content=\"@roofexpressinc\" />\n    <meta name=\"twitter:title\" content=\"Bay Area Roofing Contractor — Free Estimates | ROOF EXPRESS\" />\n    <meta name=\"twitter:description\" content=\"Bay Area's Diamond Certified roofing contractor. Roof repair, replacement, flat roofing, gutters & skylights. Eligible systems may include up to 50-year manufacturer/material coverage plus a separate 25-year ROOF EXPRESS workmanship warranty for qualifying new installations.\" />\n    <meta name=\"twitter:image\" content=\"https://roof-ex.com/opengraph.jpg\" />\n\n    <link rel=\"icon\" href=\"/favicon.ico\" sizes=\"16x16 32x32 48x48\" />\n    <link rel=\"icon\" type=\"image/png\" sizes=\"48x48\" href=\"/favicon-48x48.png\" />\n    <link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"/favicon-192x192.png\" />\n    <link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/apple-touch-icon.png\" />\n    <link rel=\"manifest\" href=\"/site.webmanifest\" />\n    <meta name=\"theme-color\" content=\"#134064\" />\n    <link rel=\"preconnect\" href=\"https://img1.wsimg.com\" crossorigin />\n    <link rel=\"dns-prefetch\" href=\"https://img1.wsimg.com\" />\n    <link rel=\"preload\" href=\"/fonts/inter-latin.woff2\" as=\"font\" type=\"font/woff2\" crossorigin />\n    <link rel=\"preload\" href=\"/fonts/montserrat-latin.woff2\" as=\"font\" type=\"font/woff2\" crossorigin />\n    <style>@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Inter';font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Montserrat';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/montserrat-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Montserrat';font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/montserrat-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>\n    <link rel=\"preload\" as=\"image\" type=\"image/webp\" href=\"/images/hero-mobile.webp\" fetchpriority=\"high\" media=\"(max-width: 768px)\" />\n    <link rel=\"preload\" as=\"image\" type=\"image/webp\" href=\"/images/hero.webp\" fetchpriority=\"high\" media=\"(min-width: 769px)\" />\n    <!-- Loaded before the first paint: the saved page shows its icons at once, and a late icon stylesheet would move the text beside them. -->\n    <link rel=\"stylesheet\" href=\"/fa-all.min.css\" />\n    <style>\n      body{margin:0;font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}\n      h1,h2,h3,h4,h5,h6{font-family:'Montserrat',system-ui,sans-serif;font-weight:700}\n      #root{min-height:100vh}\n      .font-sans{font-family:'Inter',system-ui,sans-serif}\n      .font-display{font-family:'Montserrat',system-ui,sans-serif}\n      .cv-auto{content-visibility:auto;contain-intrinsic-size:auto 600px}\n    </style>\n    <style>vite-error-overlay { display: none !important; visibility: hidden !important; opacity: 0 !important; pointer-events: none !important; width: 0 !important; height: 0 !important; overflow: hidden !important; position: fixed !important; top: -9999px !important; left: -9999px !important; }</style>\n    <script type=\"module\" crossorigin src=\"/assets/index-BO1cnHO4.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-daank3YI.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n    <script>\n      (function() {\n        var origDefine = customElements.define.bind(customElements);\n        customElements.define = function(name, constructor, options) {\n          if (name === 'vite-error-overlay') {\n            var NoopOverlay = class extends HTMLElement { constructor() { super(); } };\n            return origDefine.call(customElements, name, NoopOverlay, options);\n          }\n          return origDefine.call(customElements, name, constructor, options);\n        };\n        window.addEventListener('error', function(e) {\n          if (e.message === 'Script error.' || e.message === '' || !e.filename) {\n            e.preventDefault();\n            e.stopImmediatePropagation();\n            return false;\n          }\n        }, true);\n        window.addEventListener('unhandledrejection', function(e) {\n          if (e.reason && (e.reason.message === 'Script error.' || e.reason.message === '')) {\n            e.preventDefault();\n            e.stopImmediatePropagation();\n          }\n        }, true);\n        var observer = new MutationObserver(function(mutations) {\n          mutations.forEach(function(m) {\n            m.addedNodes.forEach(function(node) {\n              if (node.tagName && node.tagName.toLowerCase() === 'vite-error-overlay') {\n                node.remove();\n              }\n            });\n          });\n        });\n        observer.observe(document.documentElement, { childList: true, subtree: true });\n      })();\n    </script>\n    <script src=\"https://static.elfsight.com/platform/platform.js\" async></script>\n  </body>\n</html>","entryScript":"/assets/index-BO1cnHO4.js","sharedChunks":["footer-C3a4byil.js","layout-mvx1NtvH.js","page-bottom-BXvbCT9I.js","use-seo-CkdBrhrh.js","utils-CEgor8V4.js"]}
 var __defProp = Object.defineProperty;
 var __getOwnPropNames = Object.getOwnPropertyNames;
 var __esm = (fn, res) => function __init() {
@@ -1178,6 +1178,405 @@ function toFieldNoteSummary(post) {
   return summary;
 }
 
+// shared/unconfirmed-claim-rules.ts
+var CONFIRMED_CERTIFICATIONS = [
+  "Diamond Certified",
+  "GAF Certified Plus",
+  "Owens Corning Preferred Contractor",
+  "CertainTeed ShingleMaster PRO",
+  "VELUX Certified Installer"
+];
+var UNCONFIRMED_CLAIM_LABELS = {
+  "star-rating": "a star rating",
+  "review-count": "a review count",
+  "top-rated": '"top-rated" or a similar ranking',
+  "unconfirmed-certification": "a certification the owner has not confirmed"
+};
+var RATING_SITES = String.raw`(?:Google|Yelp|Networx|Trust Analytica|Nextdoor|Angi|HomeAdvisor|Houzz|Facebook|Thumbtack)`;
+var FIGURE = String.raw`(?<![\d.,$#])[1-5](?:\.\d)?\+?`;
+var DECIMAL_FIGURE = String.raw`(?<![\d.,$#])[1-5]\.\d\+?`;
+var STAR_RATING_PATTERN = new RegExp([
+  String.raw`${FIGURE}[\s-]*(?:[★⭐]|stars?\b(?![\s-]+Certified\b))`,
+  String.raw`\b(?:five|four)[\s-]stars?\b`,
+  String.raw`(?:[★⭐]\uFE0F?\s*){3,}`,
+  String.raw`${DECIMAL_FIGURE}\s*(?:\/\s*5\b|out of (?:5|five)\b)`,
+  String.raw`${DECIMAL_FIGURE}[\s-]*(?:(?:on|from|at)\s+)?(?:${RATING_SITES}|rating|rated|average)\b`,
+  String.raw`\b(?:rated|rating of|rating:|average of)\s+(?:an?\s+)?${DECIMAL_FIGURE}(?![\d.,]*\d)`,
+  String.raw`\b${RATING_SITES}[\s-]*(?:ratings?|rated)\b`
+].join("|"), "i");
+var REVIEW_WORDS = String.raw`(?:verified|genuine|real|online|positive|glowing|great|excellent|happy|satisfied|customer|client|homeowner|local|public|perfect|top|and|${RATING_SITES}|five[\s-]star|5[\s-]star)`;
+var REVIEW_COUNT_PATTERN = new RegExp(
+  String.raw`(?:(?<![\d.,$#])\d[\d,]*\+?|\b(?:hundreds|thousands|dozens|scores|countless))\s+(?:of\s+)?(?:${REVIEW_WORDS}\s+){0,3}(?:reviews|testimonials|ratings)\b`,
+  "i"
+);
+var TOP_RATED_PATTERN = /\btop[\s-]rated\b|\b5[\s-]star[\s-]rated\b|\b(?:best|highest)[\s-]rated\b|#\s?1[\s-]rated\b/i;
+var MARK = String.raw`[®™]?`;
+var confirmedName = (name) => name.split(" ").map((word) => `${word}${MARK}`).join(String.raw`[\s-]+`);
+var CONFIRMED_NAMES = new RegExp(
+  [...CONFIRMED_CERTIFICATIONS].sort((a, b) => b.length - a.length).map(confirmedName).join("|"),
+  "gi"
+);
+var STAR_LEVEL = String.raw`[\s-]+\d(?:st|nd|rd|th)?[\s-]Star\b`;
+var CONFIRMED_ISSUERS = [...new Set(CONFIRMED_CERTIFICATIONS.map((name) => name.replace(/\s+(?:Certified|Preferred|ShingleMaster)\b.*$/, "")))];
+var CONFIRMED_SHORT_FORMS = new RegExp(String.raw`\b(?:${CONFIRMED_ISSUERS.join("|")})${MARK}[\s-]+certified\b${MARK}(?!${STAR_LEVEL})`, "gi");
+var STAR_LEVEL_AFTER = new RegExp(`^${STAR_LEVEL}`, "i");
+var CONFIRMED_WITHOUT_ISSUER = new RegExp(String.raw`\bShingleMaster${MARK}[\s-]+PRO\b${MARK}`, "gi");
+var NAMED_PROGRAMS = new RegExp(
+  String.raw`((?:[A-Z][\w&.'’]*[®™]?\s+){0,2})(?:[Mm]aster [Ee]lite|[Pp]resident['’]?s [Cc]lub|(?:SELECT\s+)?[Ss]hingle[Mm]aster|[Pp]latinum [Pp]referred|Preferred Contractor|[Cc]ertified [Pp]lus)\b${MARK}`,
+  "g"
+);
+var NAMED_CERTIFIED = /((?:(?:[A-Z][\w&.'’]*|\d-Star)[®™]?(?:\s+|-)){1,3})[Cc]ertified\b[®™]?/g;
+var NOT_AN_ISSUER = /* @__PURE__ */ new Set([
+  "a",
+  "an",
+  "the",
+  "as",
+  "our",
+  "we",
+  "your",
+  "is",
+  "are",
+  "be",
+  "being",
+  "and",
+  "or",
+  "by",
+  "with",
+  "for",
+  "from",
+  "of",
+  "all",
+  "every",
+  "only",
+  "new",
+  "why",
+  "choose",
+  "hire",
+  "hiring",
+  "get",
+  "ask",
+  "about",
+  "fully",
+  "factory",
+  "locally",
+  "highly",
+  "properly",
+  "professionally",
+  "nationally",
+  "licensed",
+  "insured",
+  "bonded",
+  "local",
+  "premium",
+  "professional",
+  "expert",
+  "trusted",
+  "experienced",
+  "skilled",
+  "trained",
+  "quality",
+  "top",
+  "best",
+  "state",
+  "california",
+  "city",
+  "county",
+  "bay",
+  "area",
+  "roof",
+  "express",
+  "roofing",
+  "roofer",
+  "roofers",
+  "contractor",
+  "contractors",
+  "installer",
+  "installers",
+  "team",
+  "crew",
+  "crews",
+  "company",
+  "industry",
+  "manufacturer",
+  "manufacturers",
+  "certified",
+  "ul",
+  "fm",
+  "crrc",
+  "icc",
+  "astm",
+  "title",
+  "class",
+  "wui",
+  "leed",
+  "cool",
+  "osha",
+  "epa"
+]);
+var PRODUCT_CERTIFIERS = /\bENERGY STAR\b[®™]?/gi;
+var isIssuerWord = (word) => !NOT_AN_ISSUER.has(word.replace(/[^\w]/g, "").toLowerCase());
+function sentences(text) {
+  return text.split(/\n+/).flatMap((block) => block.split(/(?<=[.!?…]["”')\]]?)\s+(?=["“'(\[]?[A-Z0-9])/)).map((sentence) => sentence.replace(/\s+/g, " ").trim()).filter(Boolean);
+}
+var everyMatch = (pattern, text) => [...text.matchAll(new RegExp(pattern.source, pattern.flags.includes("g") ? pattern.flags : `${pattern.flags}g`))];
+function unconfirmedCertifications(sentence) {
+  const blank = (match) => "\xB7".repeat(match.length);
+  const rest = sentence.replace(CONFIRMED_NAMES, blank).replace(CONFIRMED_WITHOUT_ISSUER, blank).replace(CONFIRMED_SHORT_FORMS, blank).replace(PRODUCT_CERTIFIERS, blank);
+  const nameStart = (match) => {
+    const words = [...match[1].matchAll(/[^\s-]+/g)];
+    let first = words.length;
+    while (first > 0 && isIssuerWord(words[first - 1][0])) first -= 1;
+    return first < words.length ? match.index + words[first].index : void 0;
+  };
+  const spans = [];
+  for (const match of rest.matchAll(NAMED_PROGRAMS)) {
+    spans.push([nameStart(match) ?? match.index + match[1].length, match.index + match[0].length]);
+  }
+  for (const match of rest.matchAll(NAMED_CERTIFIED)) {
+    if (!match[1].endsWith("-") && /certified[®™]?$/.test(match[0])) continue;
+    const start = nameStart(match);
+    if (start === void 0) continue;
+    const end = match.index + match[0].length;
+    const level = rest.slice(end).match(STAR_LEVEL_AFTER);
+    spans.push([start, end + (level ? level[0].length : 0)]);
+  }
+  spans.sort((a, b) => a[0] - b[0] || b[1] - a[1]);
+  const found = [];
+  let covered = -1;
+  for (const [start, end] of spans) {
+    if (end <= covered) continue;
+    covered = end;
+    found.push(sentence.slice(start, end).trim());
+  }
+  return found;
+}
+function findUnconfirmedClaims(text) {
+  const found = [];
+  for (const sentence of sentences(text)) {
+    const add = (rule, claim) => {
+      const clean = claim.replace(/\s+/g, " ").trim();
+      if (!found.some((entry) => entry.rule === rule && entry.claim === clean && entry.sentence === sentence)) {
+        found.push({ rule, claim: clean, sentence });
+      }
+    };
+    for (const match of everyMatch(STAR_RATING_PATTERN, sentence)) add("star-rating", match[0]);
+    for (const match of everyMatch(REVIEW_COUNT_PATTERN, sentence)) add("review-count", match[0]);
+    for (const match of everyMatch(TOP_RATED_PATTERN, sentence)) add("top-rated", match[0]);
+    for (const claim of unconfirmedCertifications(sentence)) add("unconfirmed-certification", claim);
+  }
+  return found;
+}
+
+// shared/financing-page-copy.ts
+var FINANCING_TERM_RANGE = "3 to 60 months";
+var FINANCING_MAX_AMOUNT = "$65,000";
+var FINANCING_RATES = {
+  badge: "Rates from 0% APR*",
+  range: "0%\u201335.9% APR",
+  disclosure: "*All financing is subject to credit approval and your terms may vary. Offers through Wisetack range from 0% to 35.9% APR based on the amount requested and your creditworthiness, so 0% APR is not available on every loan. Payment options are provided by Wisetack's lending partners."
+};
+var FINANCING_RATE_CONDITION = "Offers through Wisetack range from 0% to 35.9% APR, based on the amount you request and your creditworthiness. 0% APR is not available on every loan, and all financing is subject to credit approval.";
+var FINANCING_MENTIONS = {
+  /** /services: answer to "Can I finance my new roof?" */
+  servicesAnswer: `Yes. ROOF EXPRESS partners with Wisetack to offer financing up to $25,000 with $0 down and repayment terms of ${FINANCING_TERM_RANGE}. You can check your options with a soft credit pull that doesn't affect your credit score. ${FINANCING_RATE_CONDITION}`,
+  /** City page: the "Flexible Financing" card. */
+  cityCard: (cityName2) => `Financing through Wisetack with $0 down and terms of ${FINANCING_TERM_RANGE}, subject to credit approval, so you can protect your ${cityName2} home now and pay over time.`,
+  /** City page: last sentence of the "How much does a new roof cost" answer. */
+  cityCostAnswer: `We also offer financing through Wisetack with $0 down and terms of ${FINANCING_TERM_RANGE}, subject to credit approval.`,
+  /** ZIP page: the line under the price table. */
+  zipNote: `Financing available through Wisetack \u2014 $0 down, soft credit pull, terms of ${FINANCING_TERM_RANGE}.`,
+  /** ZIP page: answer to "What financing is available for roofing in {zip}?" */
+  zipAnswer: `We offer Wisetack financing with $0 down, soft credit pull (no credit-score impact), and terms of ${FINANCING_TERM_RANGE}. ${FINANCING_RATE_CONDITION}`,
+  /** City + service page: the financing benefit on roof replacement pages. */
+  replacementBenefit: {
+    title: "Financing Available",
+    description: `Financing through Wisetack \u2014 up to $25,000 with $0 down, terms of ${FINANCING_TERM_RANGE} and no prepayment penalties. Subject to credit approval.`
+  },
+  /** City cost article: the Wisetack sentences of its financing section. */
+  costArticleSentence: `Wisetack, the most common contractor financing partner, offers $0-down loans up to $25,000 over ${FINANCING_TERM_RANGE}, with a soft credit check that won't impact your score. ${FINANCING_RATE_CONDITION}`,
+  /** City cost article: the financing key takeaway. */
+  costArticleTakeaway: `Wisetack financing offers $0-down loans up to $25,000 over ${FINANCING_TERM_RANGE}, subject to credit approval`
+};
+var FINANCING_SEO = {
+  title: "Bay Area Roof Financing \u2014 $0 Down | ROOF EXPRESS",
+  description: `Roof financing for Bay Area homeowners through Wisetack: $0 down, up to ${FINANCING_MAX_AMOUNT}, terms of ${FINANCING_TERM_RANGE}, soft credit check. For roofs built by ROOF EXPRESS.`,
+  keywords: "Bay Area roof financing, roofing financing Bay Area, roof financing San Francisco, roof financing San Jose, roof financing Oakland, roof financing Palo Alto, $0 down roof financing Bay Area, Wisetack roofing Bay Area, roof payment plan Bay Area, monthly roof payments Bay Area, roof replacement financing Bay Area, roof repair financing Bay Area"
+};
+var FINANCING_HERO = {
+  eyebrow: "Financing",
+  heading: "Bay Area Roof Financing \u2014",
+  highlight: "$0 Down, Flexible Payments",
+  subtitle: `We've partnered with Wisetack to offer Bay Area homeowners flexible financing up to ${FINANCING_MAX_AMOUNT} for any roofing project. Get prequalified in seconds with no impact to your credit score.`,
+  note: "Soft credit pull \u2014 won't affect your credit score"
+};
+var FINANCING_COSTS = {
+  badge: "Investment Guide",
+  heading: "Bay Area Roofing Costs",
+  highlight: "& Investment",
+  /** The first paragraph carries one emphasised range, kept as three parts. */
+  lead: {
+    before: "The average roof replacement in the San Francisco Bay Area costs between ",
+    emphasis: "$15,000 and $35,000",
+    after: ", depending on materials, roof size, complexity, and accessibility. Premium architectural shingles and flat roof systems can push costs higher, especially on multi-story Victorian homes and commercial properties."
+  },
+  paragraphs: [
+    `With Wisetack financing through ROOF EXPRESS, you don't have to choose between protecting your home and protecting your bank account. Spread payments over ${FINANCING_TERM_RANGE} with zero prepayment penalties.`,
+    "Whether it's a $5,000 repair or a $25,000 full system replacement, financing lets you act now \u2014 before small issues become expensive disasters."
+  ],
+  tableTitle: "Typical Bay Area Costs",
+  rows: [
+    { label: "Roof Repair", range: "$1,500 \u2013 $5,000" },
+    { label: "Shingle Replacement", range: "$15,000 \u2013 $25,000" },
+    { label: "Flat Roof (TPO/Torch)", range: "$12,000 \u2013 $30,000" },
+    { label: "Skylight Installation", range: "$2,500 \u2013 $6,000" },
+    { label: "Gutters & Drainage", range: "$1,500 \u2013 $4,000" }
+  ]
+};
+var FINANCING_STEPS = {
+  badge: "How It Works",
+  heading: "Simple 3-Step",
+  highlight: "Process",
+  items: [
+    {
+      id: "prequalify",
+      title: "Prequalify Online",
+      text: "Fill out a quick form in 30 seconds. Wisetack performs a soft credit pull to show you personalized loan options \u2014 no commitment required."
+    },
+    {
+      id: "review",
+      title: "Review Options",
+      text: `Compare multiple loan offers with different terms, rates, and monthly payments. Choose the plan that fits your budget \u2014 from ${FINANCING_TERM_RANGE}.`
+    },
+    {
+      id: "get-roofing",
+      title: "Get Roofing",
+      text: "Once approved, we schedule your project immediately. Your roof gets installed, and you pay at a pace that works for you. It's that simple."
+    }
+  ]
+};
+var FINANCING_FAQ = {
+  badge: "Got Questions?",
+  heading: "Roof Financing",
+  highlight: "FAQ",
+  items: [
+    {
+      q: "Where is ROOF EXPRESS roof financing available?",
+      a: "It is available for roofing projects ROOF EXPRESS completes in its San Francisco Bay Area service area \u2014 64 cities including San Francisco, San Jose, Oakland, Palo Alto, Daly City and San Mateo. It applies to ROOF EXPRESS projects only."
+    },
+    {
+      q: "What credit score do I need to qualify?",
+      a: "Wisetack works with a wide range of credit profiles. There is no minimum credit score requirement to apply \u2014 prequalification uses a soft credit pull that won't affect your score. Final approval and rates depend on your full credit profile."
+    },
+    {
+      q: "What are the interest rates?",
+      a: `${FINANCING_RATE_CONDITION} You'll see your personalized options \u2014 including APR, term and monthly payment \u2014 before you commit to anything.`
+    },
+    {
+      q: "Are there prepayment penalties?",
+      a: "No. Wisetack financing has zero prepayment penalties. You can pay off your balance early at any time without any additional fees or charges."
+    },
+    {
+      q: "Is roofing financing tax deductible?",
+      a: "In some cases, home improvement financing may be tax deductible, especially if the work increases your home's value or improves energy efficiency. We recommend consulting with a tax professional for advice specific to your situation."
+    },
+    {
+      q: "Is there a down payment required?",
+      a: `No down payment is required with Wisetack financing. You can finance up to ${FINANCING_MAX_AMOUNT} for your roofing project with $0 down and start your project immediately.`
+    }
+  ]
+};
+var FINANCING_CTA = {
+  title: "Ready to finance your Bay Area roofing project?",
+  subtitle: `Get prequalified in 30 seconds with no impact to your credit. Up to ${FINANCING_MAX_AMOUNT} available.`
+};
+
+// shared/financing-claim-rules.ts
+var MONTHS_CONTEXT = /financ|wisetack|hearth|\bloans?\b|\blend|\bAPR\b|\binterest\b|\bpayments?\b|\bpay (?:over|off)\b|\bcredit\b|installments?|repay|(?<![-\w])(?<!\bwarranty\s)terms?\b/i;
+var YEARS_CONTEXT = /financ|wisetack|hearth|\bloans?\b|\blend|\bAPR\b|repay|installments?/i;
+var YEARS_NOT_A_LOAN = /warrant|coverage|lifespan|\blasts?\b|\blife\b|\bold\b|\bage\b|experience|since \d{4}/i;
+var OTHER_BORROWING = /\bPACE\b|property[- ]tax|home[- ]equity|\bHELOC\b|mortgage/i;
+var TOPIC = /financ|wisetack|hearth|\bloans?\b|\blend(?:ers?|ing)\b|\bAPR\b|\bpay(?:ment)? plans?\b|\bpay over time\b|\bmonthly payments?\b|installments?/i;
+var NOT_A_LOAN = /warrant|coverage|lifespan|\blasts?\b|\blife\b|\bold\b|\bage\b|experience|since \d{4}|inspect|maintenance|\bevery\b|\bago\b/i;
+var RATE_CONTEXT = /financ|wisetack|hearth|\bloans?\b|\blend|\bAPR\b|\binterest\b|\bpayments?\b|\bcredit\b|promotional/i;
+var RANGE = String.raw`(?:\s*-?\s*(?:to|through|–|—|-)\s*\d+)?`;
+var MONTHS = new RegExp(String.raw`(?<![\d$.,])\d+${RANGE}[\s-]*(?:months?|mos?)\b`, "gi");
+var YEARS = new RegExp(String.raw`(?<![\d$.,])\d+${RANGE}[\s-]*(?:years?|yrs?)\b`, "gi");
+var ZERO_PERCENT = /(?<![\d.,])0\s?%(?!\s*(?:to|through|–|—|-)\s*\d)(?!\s*APR is not (?:available|offered))/g;
+var NO_INTEREST = /\b(?:zero|no)[- ](?:percent[- ])?interest\b(?!\s+in\b)|\binterest[- ]free\b|\bzero[- ]percent\b|\bsame[- ]as[- ]cash\b/gi;
+var publishedRateRange = FINANCING_RATES.disclosure.match(/0% to [\d.]+% APR/)?.[0];
+if (!publishedRateRange) throw new Error("FINANCING_RATES.disclosure no longer states the published APR range");
+var squash = (text) => text.replace(/\s+/g, " ").trim();
+function hasRateConditions(text) {
+  const flat = squash(text);
+  if (flat.includes(FINANCING_RATES.disclosure)) return true;
+  return /subject to credit approval/i.test(flat) && flat.includes(publishedRateRange) && /not (?:available |offered )?on every loan/i.test(flat);
+}
+function sentences2(text) {
+  return text.split(/\n+/).flatMap((block) => block.split(/(?<=[.!?…]["”')\]]?)\s+(?=["“'(\[$]?[A-Z0-9])/)).map(squash).filter(Boolean);
+}
+function isFinancingTopic(text) {
+  return TOPIC.test(text) && !OTHER_BORROWING.test(text);
+}
+function textBlocks(text) {
+  return text.split(/\n+/).map((line) => {
+    const heading = line.match(/^\s{0,3}(#{1,6})\s+(.*)$/);
+    if (heading) return { kind: "heading", level: heading[1].length, text: heading[2] };
+    const item = line.match(/^\s*(?:[-*•]|\d+[.)])\s+(.*)$/);
+    return item ? { kind: "item", text: item[1] } : { kind: "text", text: line };
+  });
+}
+function findFinancingClaims(input, options = {}) {
+  const blocks = typeof input === "string" ? textBlocks(input) : input;
+  const found = [];
+  const headings = [];
+  let lead = "";
+  let listItems = [];
+  let previousBlock = "";
+  for (const block of blocks) {
+    const text = squash(block.text);
+    if (!text) continue;
+    if (block.kind === "heading") {
+      const level = block.level ?? 1;
+      headings.length = Math.min(headings.length, level);
+      headings[level] = text;
+    }
+    const around = options.financingContext === true || headings.some(isFinancingTopic) || (block.kind === "item" ? isFinancingTopic(lead) || listItems.slice(-3).some(isFinancingTopic) : isFinancingTopic(previousBlock));
+    if (block.kind === "item") listItems.push(text);
+    else {
+      lead = text;
+      listItems = [];
+    }
+    previousBlock = text;
+    let previousSentence = "";
+    for (const sentence of sentences2(text)) {
+      const ownLoan = !OTHER_BORROWING.test(sentence);
+      const borrowed = around || isFinancingTopic(previousSentence);
+      const borrowedLength = borrowed && !NOT_A_LOAN.test(sentence);
+      previousSentence = sentence;
+      if (ownLoan && (MONTHS_CONTEXT.test(sentence) || borrowedLength)) {
+        for (const match of sentence.matchAll(MONTHS)) {
+          if (squash(match[0]) !== FINANCING_TERM_RANGE) found.push({ rule: "loan-length", claim: match[0], sentence });
+        }
+      }
+      if (ownLoan && (YEARS_CONTEXT.test(sentence) && !YEARS_NOT_A_LOAN.test(sentence) || borrowedLength)) {
+        for (const match of sentence.matchAll(YEARS)) found.push({ rule: "loan-length", claim: match[0], sentence });
+      }
+      if (RATE_CONTEXT.test(sentence) || borrowed) {
+        for (const match of sentence.matchAll(ZERO_PERCENT)) found.push({ rule: "zero-percent", claim: match[0], sentence });
+      }
+      for (const match of sentence.matchAll(NO_INTEREST)) found.push({ rule: "zero-percent", claim: match[0], sentence });
+    }
+  }
+  return found;
+}
+var blocksText = (input) => typeof input === "string" ? input : input.map((block) => block.text).join("\n");
+function findFinancingProblems(input, options = {}) {
+  const claims = findFinancingClaims(input, options);
+  if (claims.length === 0) return claims;
+  const conditioned = hasRateConditions(options.conditions ?? blocksText(input));
+  return claims.filter((claim) => claim.rule === "loan-length" || !conditioned);
+}
+
 // script/discovery-documents.ts
 var excluded = /^(?:\/(?:thank-you|admin|404)(?:\/|$)|\/api(?:\/|$))/;
 function decode(value) {
@@ -1218,48 +1617,216 @@ function extractPublicPageText(html) {
 function markdownLabel(value) {
   return value.replace(/[\r\n]+/g, " ").replace(/([\\[\]])/g, "\\$1").trim();
 }
+var SITE = PUBLIC_SITE_CONFIG.siteUrl;
+var DISCOVERY_SUMMARY = "Roofing contractor serving the San Francisco Bay Area since 2017.";
+var ABOUT_PAGE_CERTIFICATIONS = [
+  "Diamond Certified",
+  "GAF Certified Plus",
+  "Owens Corning Preferred Contractor",
+  "CertainTeed ShingleMaster PRO"
+];
+var SERVICES_OFFERED = "roof installation and replacement, roof repair, residential roofing, commercial roofing, flat roofing, gutters, skylights, emergency roof repair";
+var KEY_LINK_GROUPS = [
+  { heading: "Main pages", links: [
+    { path: "/", label: "Home", description: "Company overview, services and how to request a quote." },
+    { path: "/about", label: "About", description: "Company history, team and current certifications." },
+    { path: "/reviews", label: "Reviews", description: "Links to customer reviews on independent review sites." },
+    { path: "/contact", label: "Contact", description: "Phone number, office address, hours and the quote request form." },
+    { path: "/financing", label: "Financing", description: "Roof financing through Wisetack for ROOF EXPRESS projects." },
+    { path: "/faq", label: "FAQ", description: "Answers to common questions about roofing work, permits and warranties." },
+    { path: "/gallery", label: "Gallery", description: "Photos of completed roofing projects." },
+    { path: "/service-areas", label: "Service areas", description: "Every city served, grouped by region." },
+    { path: "/city-roofing-guides", label: "City roofing guides", description: "A roofing and permit guide for each city served." },
+    { path: "/blog", label: "Blog", description: "Articles on roofing costs, materials and maintenance." },
+    { path: "/blog/field-notes", label: "Field Notes", description: "Job posts written from ROOF EXPRESS projects." }
+  ] },
+  { heading: "Services", links: [
+    { path: "/services", label: "Services", description: "All roofing services in one list." },
+    { path: "/residential", label: "Residential roofing", description: "Roof installation and replacement for homes." },
+    { path: "/commercial", label: "Commercial roofing", description: "Roofing for commercial buildings." },
+    { path: "/flat", label: "Flat roofing", description: "Flat and low-slope roof systems." },
+    { path: "/roof-repair", label: "Roof repair", description: "Leak repair and other roof repairs." },
+    { path: "/roof-replacement", label: "Roof replacement", description: "Full roof replacement and what the work involves." },
+    { path: "/gutters", label: "Gutters", description: "Gutter installation and repair." },
+    { path: "/skylights", label: "Skylights", description: "Skylight installation and replacement." },
+    { path: "/emergency", label: "Emergency roof repair", description: "How to reach the company about an urgent roof leak." }
+  ] },
+  { heading: "Cities", links: [
+    "san-francisco",
+    "daly-city",
+    "san-mateo",
+    "redwood-city",
+    "palo-alto",
+    "san-jose",
+    "sunnyvale",
+    "santa-clara",
+    "mountain-view",
+    "oakland",
+    "berkeley",
+    "fremont",
+    "hayward",
+    "walnut-creek",
+    "san-rafael"
+  ].map((slug) => ({ path: `/${slug}`, label: cityName(slug), description: `Roofing services in ${cityName(slug)}.` })) }
+];
+function cityName(slug) {
+  return slug.split("-").map((word) => word.charAt(0).toUpperCase() + word.slice(1)).join(" ");
+}
+var pathOf = (url) => new URL(url).pathname.replace(/\/+$/, "") || "/";
+function servedCities(paths) {
+  const all = new Set(paths);
+  return paths.filter((path6) => /^\/[a-z0-9-]+$/.test(path6) && all.has(`${path6}/roof-repair`)).map((path6) => cityName(path6.slice(1))).sort((a, b) => a.localeCompare(b));
+}
+function factsBlock(cities) {
+  return [
+    "## Facts",
+    "",
+    `- Name: ${PUBLIC_SITE_CONFIG.siteName}`,
+    "- Business: roofing contractor serving the San Francisco Bay Area since 2017",
+    "- Address: 58 West Portal Avenue, San Francisco, CA 94127",
+    `- Phone: ${PUBLIC_SITE_CONFIG.phone}`,
+    "- Hours: Monday\u2013Saturday, 8 AM\u20135 PM",
+    "- License: CSLB License #1072766",
+    "- Roofs installed: 2,000",
+    `- Certifications: ${ABOUT_PAGE_CERTIFICATIONS.join(", ")}`,
+    `- Services: ${SERVICES_OFFERED}`,
+    ...cities.length ? [`- Cities served (${cities.length}): ${cities.join(", ")}`] : [],
+    ""
+  ];
+}
+var SENTENCE_BREAK = /(?<=[.!?…]["”')\]]?)\s+(?=["“'(\[]?[A-Z0-9$])/;
+var splitSentences = (line) => line.split(SENTENCE_BREAK).map((sentence) => sentence.trim()).filter(Boolean);
+function brandInCapitals(text) {
+  return text.replace(/(?<![\w/@.-])roof\s+express(?![\w-]*\.[a-z]{2,})/gi, "ROOF EXPRESS");
+}
+function brandOutsideTitles(titles) {
+  const quoted = [...new Set(titles)].filter((title) => title !== brandInCapitals(title)).sort((a, b) => b.length - a.length).map((title) => title.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+  if (!quoted.length) return brandInCapitals;
+  const pattern = new RegExp(`(${quoted.join("|")})`, "g");
+  return (text) => text.split(pattern).map((part, index) => index % 2 ? part : brandInCapitals(part)).join("");
+}
+var BEST_ROOFER = /\bbest\s+roofers?\b/gi;
+function withoutUnconfirmedClaims(text, url, isFieldNote, omitted) {
+  return text.split("\n").map((line) => {
+    if (!line.trim()) return line;
+    const lead = line.match(/^\s*(?:#{1,6}\s+|[-*•]\s+|\d+[.)]\s+|>\s+)?/)?.[0] ?? "";
+    const kept = splitSentences(line.slice(lead.length)).filter((sentence) => {
+      const found = [
+        ...findUnconfirmedClaims(sentence).filter((claim) => isFieldNote || claim.rule !== "unconfirmed-certification").map((claim) => claim.claim),
+        ...sentence.match(BEST_ROOFER) ?? []
+      ];
+      if (found.length) omitted.push({ url, sentence, found });
+      return found.length === 0;
+    });
+    return kept.length ? `${lead}${kept.join(" ")}` : void 0;
+  }).filter((line) => line !== void 0).join("\n").replace(/\n{3,}/g, "\n\n").trim();
+}
+var FIGURE_MAX_LENGTH = 30;
+var OMISSION_MARK = "[\u2026]";
+function trimRepeatedText(texts, cities) {
+  const names = [...cities].sort((a, b) => b.length - a.length).map((name) => name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+  const cityPattern = names.length ? new RegExp(`\\b(?:${names.join("|")})\\b`, "g") : void 0;
+  const key = (sentence) => (cityPattern ? sentence.replace(cityPattern, "{city}") : sentence).replace(/\b9[45]\d{3}\b/g, "{zip}").replace(/\s+/g, " ").toLowerCase();
+  const pagesWith = /* @__PURE__ */ new Map();
+  const parsed = texts.map((text) => text.split("\n").map((line) => splitSentences(line).map((sentence) => ({ sentence, key: key(sentence) }))));
+  for (const lines of parsed) {
+    for (const k of new Set(lines.flat().map((part) => part.key))) pagesWith.set(k, (pagesWith.get(k) ?? 0) + 1);
+  }
+  const printed = /* @__PURE__ */ new Set();
+  return parsed.map((lines) => lines.map((parts) => {
+    const kept = [];
+    let anyKept = false;
+    for (const part of parts) {
+      const keep = part.sentence.length < FIGURE_MAX_LENGTH && /\d/.test(part.sentence) || (pagesWith.get(part.key) ?? 0) < 2 || !printed.has(part.key);
+      printed.add(part.key);
+      if (keep) {
+        kept.push(part.sentence);
+        anyKept = true;
+      } else if (kept[kept.length - 1] !== OMISSION_MARK) kept.push(OMISSION_MARK);
+    }
+    return anyKept ? kept.join(" ") : "";
+  }).filter(Boolean).join("\n\n"));
+}
 function buildDiscoveryDocuments(pages, posts) {
   const included = pages.filter((page) => {
     const url = new URL(page.url);
-    return url.origin === PUBLIC_SITE_CONFIG.siteUrl && !excluded.test(url.pathname);
+    return url.origin === SITE && !excluded.test(url.pathname);
   }).sort((a, b) => a.url.localeCompare(b.url));
-  const byUrl = new Map(posts.map((post) => [`${PUBLIC_SITE_CONFIG.siteUrl}/blog/field-notes/${post.slug}`, post]));
-  const introduction = [
-    "# ROOF EXPRESS",
-    "",
-    `> Roofing installation and repair serving the ${PUBLIC_SITE_CONFIG.serviceArea}.`,
-    "",
+  const byUrl = new Map(posts.map((post) => [`${SITE}/blog/field-notes/${post.slug}`, post]));
+  const paths = included.map((page) => pathOf(page.url));
+  const available = new Set(paths);
+  const cities = servedCities(paths);
+  const opening = ["# ROOF EXPRESS", "", `> ${DISCOVERY_SUMMARY}`, "", ...factsBlock(cities)];
+  const short = [...opening, "## Key pages", ""];
+  for (const group of KEY_LINK_GROUPS) {
+    const links = group.links.filter((link) => available.has(link.path));
+    if (!links.length) continue;
+    short.push(`### ${group.heading}`, "");
+    for (const link of links) short.push(`- [${link.label}](${SITE}${link.path === "/" ? "/" : link.path}): ${link.description}`);
+    short.push("");
+  }
+  short.push("## Full list", "", `- [llms-full.txt](${SITE}/llms-full.txt): Every public page of the website, with its text.`, "");
+  const withText = included.filter((page) => {
+    const pathname = pathOf(page.url);
+    return byUrl.has(page.url) || pathname.split("/").filter(Boolean).length <= 1 || pathname.startsWith("/blog/") || pathname.startsWith("/city-roofing-guides/");
+  });
+  const listed = included.filter((page) => !withText.includes(page));
+  const ownPages = withText.filter((page) => !byUrl.has(page.url));
+  const trimmed = trimRepeatedText(ownPages.map((page) => (page.text ?? "").trim()), cities);
+  const ownText = new Map(ownPages.map((page, index) => [page.url, trimmed[index]]));
+  const omittedSentences = [];
+  const pagesGivenWhole = [];
+  const titleOf = (post) => post.title || getFieldNoteTitle(post.description);
+  const brand = brandOutsideTitles(posts.map(titleOf));
+  const full = [
+    ...opening,
     REGISTERED_TRADEMARK.statement,
     "",
     "Eligible systems may include up to 50-year manufacturer/material coverage and a separate 25-year workmanship warranty on qualifying new roof installations. Coverage, eligibility, registration and exclusions are confirmed in the written proposal and contract.",
     "",
     "This file describes public website content. It is not an endorsement by an AI provider or a promise of search placement.",
     "Local permit guidance is informational; confirm current requirements with the relevant building department.",
+    "",
+    "## How this file is arranged",
+    "",
+    "- Each page below has its title, its address (Source) and its text.",
+    `- Wording that repeats on several pages, also when only the city name differs, is printed on the first page that has it and left out after that. ${OMISSION_MARK} marks the place inside a paragraph. The linked page has the complete text.`,
+    "- A sentence that states a rating, a review count or a certification the company does not currently hold is left out here; the linked page is unchanged. This mostly concerns Field Notes, which are job posts.",
+    "- City + service pages and ZIP pages share one layout each, so they are listed by title at the end.",
+    "",
+    "## Pages",
     ""
   ];
-  const directory = included.map((page) => `- [${markdownLabel(page.title)}](${page.url}): ${page.description.replace(/\s+/g, " ").trim()}`);
-  const short = [...introduction, "## Website directory", "", ...directory, "", `Extended text: ${PUBLIC_SITE_CONFIG.siteUrl}/llms-full.txt`, ""].join("\n");
-  const full = [
-    ...introduction,
-    "## Website directory",
-    "",
-    ...directory,
-    "",
-    "## Extended page text",
-    "",
-    "Core pages, city overviews, city roofing guides and articles include their published text below. Individual city-service and ZIP pages provide summaries and canonical source links rather than repeating the same service boilerplate hundreds of times. Consult the linked page for its complete guidance.",
-    ""
-  ];
-  for (const page of included) {
+  for (const page of withText) {
     const post = byUrl.get(page.url);
-    const pathname = new URL(page.url).pathname;
-    const includeBody = pathname.split("/").filter(Boolean).length <= 1 || pathname.startsWith("/blog/") || pathname.startsWith("/city-roofing-guides/");
-    const text = post?.description || (includeBody ? page.text : void 0) || page.description;
-    full.push(`### ${post ? post.title || getFieldNoteTitle(post.description) : page.title}`, "", `Source: ${page.url}`, "", text.trim(), "");
+    const title = post ? titleOf(post) : page.title;
+    const entry = (text, omitted2) => {
+      const shown = brand(withoutUnconfirmedClaims(text, page.url, Boolean(post), omitted2));
+      return [`### ${title}`, "", `Source: ${page.url}`, "", ...shown ? [shown, ""] : []];
+    };
+    const omitted = [];
+    let lines = entry(post ? post.description : ownText.get(page.url) ?? "", omitted);
+    if (!post && page.text) {
+      const whole = [];
+      const wholeLines = entry(page.text.trim(), whole);
+      if (findFinancingProblems(lines.join("\n")).length > findFinancingProblems(wholeLines.join("\n")).length) {
+        lines = wholeLines;
+        omitted.splice(0, omitted.length, ...whole);
+        pagesGivenWhole.push(page.url);
+      }
+    }
+    omittedSentences.push(...omitted);
+    full.push(...lines);
   }
-  return { short, full: full.join("\n"), urls: included.map((page) => page.url) };
+  const cityServicePages = listed.filter((page) => !pathOf(page.url).startsWith("/zip/"));
+  const zipPages = listed.filter((page) => pathOf(page.url).startsWith("/zip/"));
+  for (const [heading, group] of [["City + service pages", cityServicePages], ["ZIP pages", zipPages]]) {
+    if (!group.length) continue;
+    full.push(`## ${heading} (${group.length})`, "", ...group.map((page) => `- [${markdownLabel(page.title)}](${page.url})`), "");
+  }
+  return { short: short.join("\n"), full: full.join("\n"), urls: included.map((page) => page.url), omittedSentences, pagesGivenWhole };
 }
-async function writeDiscoveryDocuments(staticRoot, posts) {
+async function readDiscoveryPages(staticRoot) {
   const sitemap = await readFile(path.join(staticRoot, "sitemap.xml"), "utf8");
   const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => decode(match[1]));
   const pages = [];
@@ -1276,7 +1843,10 @@ async function writeDiscoveryDocuments(staticRoot, posts) {
     if (!title || !description) throw new Error(`Discovery metadata missing for ${route}`);
     pages.push({ url, title, description, text: extractPublicPageText(html) });
   }
-  const documents = buildDiscoveryDocuments(pages, posts);
+  return pages;
+}
+async function writeDiscoveryDocuments(staticRoot, posts) {
+  const documents = buildDiscoveryDocuments(await readDiscoveryPages(staticRoot), posts);
   let written = 0;
   for (const [filename, contents] of [["llms.txt", documents.short], ["llms-full.txt", documents.full]]) {
     const destination = path.join(staticRoot, filename);
@@ -2160,13 +2730,13 @@ function parseContent(description, title) {
   return blocks;
 }
 function splitLongParagraph(text) {
-  const sentences2 = text.match(/[^.!?]+[.!?]+(\s|$)/g);
-  if (!sentences2 || sentences2.length <= 3) return [text];
+  const sentences3 = text.match(/[^.!?]+[.!?]+(\s|$)/g);
+  if (!sentences3 || sentences3.length <= 3) return [text];
   const chunks = [];
-  for (let index = 0; index < sentences2.length; index += 3) {
-    chunks.push(sentences2.slice(index, index + 3).join("").trim());
+  for (let index = 0; index < sentences3.length; index += 3) {
+    chunks.push(sentences3.slice(index, index + 3).join("").trim());
   }
-  const consumed = sentences2.join("").length;
+  const consumed = sentences3.join("").length;
   const remainder = text.slice(consumed).trim();
   if (remainder) chunks.push(`${chunks.pop() || ""} ${remainder}`.trim());
   return chunks.filter(Boolean);
@@ -2360,8 +2930,20 @@ function imageMime(image) {
   if (clean.endsWith(".gif")) return "image/gif";
   return "image/jpeg";
 }
+function newestPublishedFirst(posts) {
+  const published = (post) => {
+    const time = dateValue(post.createdAt).getTime();
+    return Number.isFinite(time) ? time : Number.NEGATIVE_INFINITY;
+  };
+  const archiveOrder = sortFieldNotesNewestFirst(posts);
+  const position = new Map(archiveOrder.map((post, index) => [post, index]));
+  return archiveOrder.sort((left, right) => {
+    const a = published(left), b = published(right);
+    return a === b ? position.get(left) - position.get(right) : b > a ? 1 : -1;
+  });
+}
 function generateFieldNotesFeed(posts) {
-  const orderedPosts = sortFieldNotesNewestFirst(posts);
+  const orderedPosts = newestPublishedFirst(posts);
   const validUpdatedTimes = posts.map((post) => dateValue(post.updatedAt).getTime()).filter(Number.isFinite);
   const stableLastBuild = validUpdatedTimes.length ? Math.max(...validUpdatedTimes) : 0;
   const items = orderedPosts.slice(0, 50).map((post) => {
@@ -2482,7 +3064,8 @@ function buildCityProjectsMap(posts, citySlugs) {
       date: fieldNoteDate(post.createdAt).toISOString().slice(0, 10),
       excerpt: post.excerpt || getFieldNoteExcerpt(remainder.length > 40 ? remainder : post.description, 180),
       img: post.localImage,
-      city: post.city
+      city: post.city,
+      ...post.imageWidth > 0 && post.imageHeight > 0 ? { imageWidth: post.imageWidth, imageHeight: post.imageHeight } : {}
     });
   }
   return map;
@@ -2497,9 +3080,7 @@ function renderFieldNoteSitemapEntry(post) {
     </image:image>` : "";
   return `  <url>
     <loc>${SITE_URL4}${FIELD_NOTES_HUB_ROUTE}/${encodeURIComponent(post.slug)}</loc>
-    <lastmod>${fieldNoteDate(post.updatedAt).toISOString().slice(0, 10)}</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>${image}
+    <lastmod>${fieldNoteDate(post.updatedAt).toISOString().slice(0, 10)}</lastmod>${image}
   </url>`;
 }
 function fieldNotesHubLastmod(pageLastmod, posts) {
@@ -2588,8 +3169,6 @@ function refreshedSitemap(current, posts) {
     entries.unshift(`  <url>
     <loc>https://roof-ex.com${FIELD_NOTES_HUB_ROUTE}</loc>
     <lastmod>${fieldNotesHubLastmod(void 0, posts)}</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
   </url>`);
   }
   return body.replace("</urlset>", () => `
@@ -3088,8 +3667,18 @@ async function downloadDerivative(post, fetcher, cachedPost, publicDir) {
   const thumbnail = await sharp2(image).resize({ width: 640, height: 640, fit: "inside", withoutEnlargement: true }).webp({ quality: 82 }).toBuffer();
   const thumbnailDigest = createHash("sha256").update(thumbnail).digest("hex");
   const safeId = post.id.replace(/[^a-zA-Z0-9_-]/g, "-");
-  const filename = `${safeId}-${digest.slice(0, 16)}.webp`;
-  const thumbnailFilename = `${safeId}-${thumbnailDigest.slice(0, 16)}-thumb.webp`;
+  const cachedName = (address) => reused && address && /^\/images\/field-notes\/[^/]+\.webp$/i.test(address) ? path3.basename(address) : void 0;
+  const filename = cachedName(cachedPost?.localImage) ?? `${safeId}-${digest.slice(0, 16)}.webp`;
+  let thumbnailFilename = `${safeId}-${thumbnailDigest.slice(0, 16)}-thumb.webp`;
+  let thumbnailData = thumbnail;
+  const cachedThumbnail = cachedName(cachedPost?.thumbnail);
+  if (cachedThumbnail) {
+    thumbnailFilename = cachedThumbnail;
+    try {
+      thumbnailData = await readFile3(path3.join(publicDir, "images", "field-notes", cachedThumbnail));
+    } catch {
+    }
+  }
   const localImage = `/images/field-notes/${filename}`;
   const thumbnailPath = `/images/field-notes/${thumbnailFilename}`;
   return {
@@ -3101,7 +3690,7 @@ async function downloadDerivative(post, fetcher, cachedPost, publicDir) {
     reused,
     data: image,
     filename,
-    thumbnailData: thumbnail,
+    thumbnailData,
     thumbnailFilename
   };
 }
@@ -3313,193 +3902,10 @@ if (invokedPath && path3.basename(invokedPath) === "sync-field-notes.ts" && invo
   });
 }
 
-// shared/unconfirmed-claim-rules.ts
-var CONFIRMED_CERTIFICATIONS = [
-  "Diamond Certified",
-  "GAF Certified Plus",
-  "Owens Corning Preferred Contractor",
-  "CertainTeed ShingleMaster PRO"
-];
-var UNCONFIRMED_CLAIM_LABELS = {
-  "star-rating": "a star rating",
-  "review-count": "a review count",
-  "top-rated": '"top-rated" or a similar ranking',
-  "unconfirmed-certification": "a certification the owner has not confirmed"
-};
-var RATING_SITES = String.raw`(?:Google|Yelp|Networx|Trust Analytica|Nextdoor|Angi|HomeAdvisor|Houzz|Facebook|Thumbtack)`;
-var FIGURE = String.raw`(?<![\d.,$#])[1-5](?:\.\d)?\+?`;
-var DECIMAL_FIGURE = String.raw`(?<![\d.,$#])[1-5]\.\d\+?`;
-var STAR_RATING_PATTERN = new RegExp([
-  String.raw`${FIGURE}[\s-]*(?:[★⭐]|stars?\b(?![\s-]+Certified\b))`,
-  String.raw`\b(?:five|four)[\s-]stars?\b`,
-  String.raw`(?:[★⭐]\uFE0F?\s*){3,}`,
-  String.raw`${DECIMAL_FIGURE}\s*(?:\/\s*5\b|out of (?:5|five)\b)`,
-  String.raw`${DECIMAL_FIGURE}[\s-]*(?:(?:on|from|at)\s+)?(?:${RATING_SITES}|rating|rated|average)\b`,
-  String.raw`\b(?:rated|rating of|rating:|average of)\s+(?:an?\s+)?${DECIMAL_FIGURE}(?![\d.,]*\d)`,
-  String.raw`\b${RATING_SITES}[\s-]*(?:ratings?|rated)\b`
-].join("|"), "i");
-var REVIEW_WORDS = String.raw`(?:verified|genuine|real|online|positive|glowing|great|excellent|happy|satisfied|customer|client|homeowner|local|public|perfect|top|and|${RATING_SITES}|five[\s-]star|5[\s-]star)`;
-var REVIEW_COUNT_PATTERN = new RegExp(
-  String.raw`(?:(?<![\d.,$#])\d[\d,]*\+?|\b(?:hundreds|thousands|dozens|scores|countless))\s+(?:of\s+)?(?:${REVIEW_WORDS}\s+){0,3}(?:reviews|testimonials|ratings)\b`,
-  "i"
-);
-var TOP_RATED_PATTERN = /\btop[\s-]rated\b|\b5[\s-]star[\s-]rated\b|\b(?:best|highest)[\s-]rated\b|#\s?1[\s-]rated\b/i;
-var MARK = String.raw`[®™]?`;
-var confirmedName = (name) => name.split(" ").map((word) => `${word}${MARK}`).join(String.raw`[\s-]+`);
-var CONFIRMED_NAMES = new RegExp(
-  [...CONFIRMED_CERTIFICATIONS].sort((a, b) => b.length - a.length).map(confirmedName).join("|"),
-  "gi"
-);
-var CONFIRMED_ISSUERS = CONFIRMED_CERTIFICATIONS.map((name) => name.replace(/\s+(?:Certified|Preferred|ShingleMaster)\b.*$/, ""));
-var CONFIRMED_SHORT_FORMS = new RegExp(String.raw`\b(?:${CONFIRMED_ISSUERS.join("|")})${MARK}[\s-]+certified\b${MARK}`, "gi");
-var CONFIRMED_WITHOUT_ISSUER = new RegExp(String.raw`\bShingleMaster${MARK}[\s-]+PRO\b${MARK}`, "gi");
-var NAMED_PROGRAMS = new RegExp(
-  String.raw`((?:[A-Z][\w&.'’]*[®™]?\s+){0,2})(?:[Mm]aster [Ee]lite|[Pp]resident['’]?s [Cc]lub|(?:SELECT\s+)?[Ss]hingle[Mm]aster|[Pp]latinum [Pp]referred|Preferred Contractor|[Cc]ertified [Pp]lus)\b${MARK}`,
-  "g"
-);
-var NAMED_CERTIFIED = /((?:(?:[A-Z][\w&.'’]*|\d-Star)[®™]?(?:\s+|-)){1,3})[Cc]ertified\b[®™]?/g;
-var NOT_AN_ISSUER = /* @__PURE__ */ new Set([
-  "a",
-  "an",
-  "the",
-  "as",
-  "our",
-  "we",
-  "your",
-  "is",
-  "are",
-  "be",
-  "being",
-  "and",
-  "or",
-  "by",
-  "with",
-  "for",
-  "from",
-  "of",
-  "all",
-  "every",
-  "only",
-  "new",
-  "why",
-  "choose",
-  "hire",
-  "hiring",
-  "get",
-  "ask",
-  "about",
-  "fully",
-  "factory",
-  "locally",
-  "highly",
-  "properly",
-  "professionally",
-  "nationally",
-  "licensed",
-  "insured",
-  "bonded",
-  "local",
-  "premium",
-  "professional",
-  "expert",
-  "trusted",
-  "experienced",
-  "skilled",
-  "trained",
-  "quality",
-  "top",
-  "best",
-  "state",
-  "california",
-  "city",
-  "county",
-  "bay",
-  "area",
-  "roof",
-  "express",
-  "roofing",
-  "roofer",
-  "roofers",
-  "contractor",
-  "contractors",
-  "installer",
-  "installers",
-  "team",
-  "crew",
-  "crews",
-  "company",
-  "industry",
-  "manufacturer",
-  "manufacturers",
-  "certified",
-  "ul",
-  "fm",
-  "crrc",
-  "icc",
-  "astm",
-  "title",
-  "class",
-  "wui",
-  "leed",
-  "cool",
-  "osha",
-  "epa"
-]);
-var PRODUCT_CERTIFIERS = /\bENERGY STAR\b[®™]?/gi;
-var isIssuerWord = (word) => !NOT_AN_ISSUER.has(word.replace(/[^\w]/g, "").toLowerCase());
-function sentences(text) {
-  return text.split(/\n+/).flatMap((block) => block.split(/(?<=[.!?…]["”')\]]?)\s+(?=["“'(\[]?[A-Z0-9])/)).map((sentence) => sentence.replace(/\s+/g, " ").trim()).filter(Boolean);
-}
-var everyMatch = (pattern, text) => [...text.matchAll(new RegExp(pattern.source, pattern.flags.includes("g") ? pattern.flags : `${pattern.flags}g`))];
-function unconfirmedCertifications(sentence) {
-  const blank = (match) => "\xB7".repeat(match.length);
-  const rest = sentence.replace(CONFIRMED_NAMES, blank).replace(CONFIRMED_WITHOUT_ISSUER, blank).replace(CONFIRMED_SHORT_FORMS, blank).replace(PRODUCT_CERTIFIERS, blank);
-  const nameStart = (match) => {
-    const words = [...match[1].matchAll(/[^\s-]+/g)];
-    let first = words.length;
-    while (first > 0 && isIssuerWord(words[first - 1][0])) first -= 1;
-    return first < words.length ? match.index + words[first].index : void 0;
-  };
-  const spans = [];
-  for (const match of rest.matchAll(NAMED_PROGRAMS)) {
-    spans.push([nameStart(match) ?? match.index + match[1].length, match.index + match[0].length]);
-  }
-  for (const match of rest.matchAll(NAMED_CERTIFIED)) {
-    if (!match[1].endsWith("-") && /certified[®™]?$/.test(match[0])) continue;
-    const start = nameStart(match);
-    if (start !== void 0) spans.push([start, match.index + match[0].length]);
-  }
-  spans.sort((a, b) => a[0] - b[0] || b[1] - a[1]);
-  const found = [];
-  let covered = -1;
-  for (const [start, end] of spans) {
-    if (end <= covered) continue;
-    covered = end;
-    found.push(sentence.slice(start, end).trim());
-  }
-  return found;
-}
-function findUnconfirmedClaims(text) {
-  const found = [];
-  for (const sentence of sentences(text)) {
-    const add = (rule, claim) => {
-      const clean = claim.replace(/\s+/g, " ").trim();
-      if (!found.some((entry) => entry.rule === rule && entry.claim === clean && entry.sentence === sentence)) {
-        found.push({ rule, claim: clean, sentence });
-      }
-    };
-    for (const match of everyMatch(STAR_RATING_PATTERN, sentence)) add("star-rating", match[0]);
-    for (const match of everyMatch(REVIEW_COUNT_PATTERN, sentence)) add("review-count", match[0]);
-    for (const match of everyMatch(TOP_RATED_PATTERN, sentence)) add("top-rated", match[0]);
-    for (const claim of unconfirmedCertifications(sentence)) add("unconfirmed-certification", claim);
-  }
-  return found;
-}
-
 // script/field-note-wording-notices.ts
 var unconfirmedClaimCheck = {
   heading: "Job posts that state a rating, a review count or an unconfirmed certification",
-  intro: "These new or edited job posts state something the owner has not confirmed. Nothing was changed or held back: each post is published exactly as written in CompanyCam. To correct one, edit the post in CompanyCam and the next update carries the correction.",
+  intro: "These new or edited job posts state something the owner has not confirmed. Nothing in these posts was changed: the website shows each one exactly as written in CompanyCam. To correct one, edit the post in CompanyCam and the next update carries the correction.",
   footer: `Certifications the owner confirmed: ${CONFIRMED_CERTIFICATIONS.join(", ")}.`,
   find: (description) => findUnconfirmedClaims(description).map((claim) => ({
     label: `${UNCONFIRMED_CLAIM_LABELS[claim.rule]} (${codeSpan(claim.claim)})`,
