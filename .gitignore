@@ -1,0 +1,10 @@
+# Local secrets and tooling (never commit or deploy)
+.dev.vars
+.dev.vars.*
+*.env
+.env*
+pw/
+PW/
+_secrets/
+.wrangler/
+node_modules/

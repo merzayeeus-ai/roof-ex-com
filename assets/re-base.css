@@ -1,0 +1,234 @@
+/* ROOF EXPRESS® — re-base.css (always loaded: version A "original" and version B "luxury")
+   Styles ONLY the elements added by /assets/re-enhance.js (top strip, desktop contact dock, quote form / dialog)
+   in the CURRENT site look, plus invisible fixes (keyboard focus ring, no sideways scroll, page transitions,
+   reduced motion). It does not change the look or the wording of existing content.
+   Load AFTER /assets/index-*.css. See _reports/22-design-implementation.md. */
+
+:root{
+  --re-navy:#134064; --re-ink:#0a2238; --re-ink-2:#061a2c; --re-orange:#c04520; --re-orange-d:#a83a19;
+  --re-text:#334155; --re-muted:#475569; --re-line:#e2e8f0; --re-control:#7d8b9b;
+  --re-ok:#1a6b2d; --re-err:#b42318; --re-focus:#c04520;
+}
+/* focus ring colour on dark surfaces (only visible while focusing with the keyboard) */
+.bg-brandNavy,[class*="bg-[#0a2238]"],[class*="bg-[#061a2c]"],[class*="bg-[#0d2d47]"],.roof-modern,footer{--re-focus:#ffb08a}
+.bg-white,.bg-brandGrey,.bg-slate-50{--re-focus:#c04520}
+
+/* no sideways scroll on phones (pre-existing +6px on /emergency) */
+body{overflow-x:clip}
+
+/* visible focus everywhere (light + dark) */
+:focus-visible{outline:3px solid var(--re-focus);outline-offset:2px}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline-offset:0}
+html{scroll-padding-top:6rem;scroll-padding-bottom:5.5rem}
+
+/* header: its transparent padding must not block the top strip underneath */
+#main-header{pointer-events:none}
+#main-header>*{pointer-events:auto}
+
+/* cross-document page transitions (same-origin, full page loads only) */
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.22s}
+#main-header{view-transition-name:re-header}
+@media (prefers-reduced-motion:reduce){
+  @view-transition{navigation:none}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  html{scroll-behavior:auto!important}
+}
+
+/* =================== components added by re-enhance.js =================== */
+.re-ico{width:1.15em;height:1.15em;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.re-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---- top strip: emergency line + region links (absolute, so no layout shift) ---- */
+.re-top{position:absolute;top:0;left:0;right:0;z-index:40;height:2rem;display:flex;align-items:center;justify-content:center;gap:.5rem 1.25rem;padding:0 .75rem;
+  background:var(--re-ink-2);color:#ced3d7;font:500 .8125rem/1 Inter,system-ui,sans-serif;white-space:nowrap;overflow:hidden}
+.re-top a{color:#fff;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;min-height:2rem;padding:0 .15rem}
+.re-top a:hover{text-decoration:underline;text-underline-offset:.2em;text-decoration-color:#ff7a45}
+.re-top b{color:#fff;font-weight:700}
+.re-top__dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#3ccf7a;box-shadow:0 0 0 3px rgba(60,207,122,.2);margin-right:.45rem;vertical-align:.05em}
+.re-top__regions{display:inline-flex;align-items:center;gap:.35rem;padding-left:1rem;border-left:1px solid rgba(255,255,255,.18)}
+.re-top__regions span{opacity:.6}
+.re-top__lg{display:inline}
+@media (max-width:767px){.re-top__lg{display:none}.re-top{justify-content:space-between;gap:.5rem}.re-top__regions{padding-left:.6rem}}
+@media (max-width:479px){.re-top__msg b{display:none}.re-top__msg::after{content:"24/7";color:#fff;font-weight:700}}
+
+/* ---- contact dock ---- */
+.re-dock{position:fixed;z-index:60;display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:.5rem;left:0;right:0;bottom:0;
+  padding:.625rem .75rem calc(.625rem + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #e5e7eb;box-shadow:0 -10px 24px rgba(10,34,56,.08)}
+.re-dock a,.re-dock button{display:flex;align-items:center;justify-content:center;gap:.45rem;min-height:3rem;border-radius:999px;border:0;cursor:pointer;
+  font:900 .75rem/1.1 Montserrat,system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;color:#fff;white-space:nowrap}
+.re-dock__call{background:var(--re-navy)}
+.re-dock__text{background:#fff;color:var(--re-navy)!important;box-shadow:inset 0 0 0 2px var(--re-navy)}
+.re-dock__quote{background:var(--re-orange)}
+.re-dock__quote:hover{background:var(--re-orange-d)}
+.re-dock__num{display:none}
+/* phones keep the site's own CALL NOW / WHATSAPP / QUOTE bar (its QUOTE now opens the on-site form): dock is desktop-only */
+@media (max-width:1023px){.re-dock{display:none}}
+@media (min-width:1024px){
+  .re-dock{left:auto;right:1.25rem;bottom:1.25rem;grid-template-columns:auto auto auto;padding:.4rem;border:1px solid #e5e7eb;border-radius:999px;
+    box-shadow:0 18px 40px -14px rgba(10,34,56,.35);opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .25s,transform .25s}
+  html.re-scrolled .re-dock{opacity:1;transform:none;pointer-events:auto}
+  .re-dock a,.re-dock button{min-height:2.75rem;padding:0 1.1rem}
+  .re-dock__num{display:inline}
+}
+
+/* ---- quote dialog ---- */
+.re-q{border:0;padding:0;margin:auto;width:min(60rem,calc(100% - 2rem));max-height:calc(100dvh - 2rem);border-radius:1.5rem;background:#fff;color:var(--re-text);
+  box-shadow:0 40px 90px -30px rgba(6,26,44,.6);overflow:auto;overscroll-behavior:contain;font:400 1rem/1.55 Inter,system-ui,sans-serif}
+.re-q::backdrop{background:rgba(6,26,44,.62);backdrop-filter:blur(3px)}
+.re-q[open]{animation:re-in .28s cubic-bezier(.2,.8,.2,1)}
+@keyframes re-in{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+html.re-modal-open{overflow:hidden}
+.re-q *{box-sizing:border-box}
+.re-q__in{padding:1.5rem 1.5rem 1.25rem;min-width:0}
+.re-q__wrap{display:grid;grid-template-columns:17rem minmax(0,1fr)}
+.re-q__next{background:var(--re-navy);color:#dbe3ea;padding:1.75rem 1.5rem;border-radius:1.5rem 0 0 1.5rem}
+.re-q__next h3{margin:0 0 1.25rem;font:900 1.0625rem/1.2 Montserrat,system-ui,sans-serif;color:#fff}
+.re-q__next ol{margin:0;padding:0;list-style:none;counter-reset:re-n;display:grid;gap:1rem}
+.re-q__next li{counter-increment:re-n;display:grid;grid-template-columns:2rem 1fr;column-gap:.75rem;font-size:.875rem;line-height:1.45}
+.re-q__next li::before{content:counter(re-n);grid-row:span 2;width:2rem;height:2rem;border-radius:50%;display:grid;place-items:center;background:var(--re-orange);color:#fff;font:900 .875rem/1 Montserrat,system-ui,sans-serif}
+.re-q__next li b{color:#fff;font-weight:700;font-size:.9375rem}
+.re-q__creds{margin:1.25rem 0 0;font-size:.8125rem;color:#c3cdd6}
+.re-q__creds+.re-q__creds{margin-top:.35rem}
+.re-q .re-q__next a{color:#fff}
+.re-q__h4{margin:1.25rem 0 0;font:800 1rem/1.3 Montserrat,system-ui,sans-serif;color:var(--re-ink)}
+@media (max-width:899px){.re-q{width:min(38rem,calc(100% - 2rem))}.re-q__wrap{grid-template-columns:1fr}.re-q__next{order:2;border-radius:0;padding:1.25rem 1.25rem calc(1.25rem + env(safe-area-inset-bottom))}}
+/* on-page (inline) version for static pages: <div data-re-quote-inline></div> placed outside #root */
+.re-q--inline{display:block;width:100%;max-width:60rem;margin:0 auto;max-height:none;overflow:visible;border:1px solid var(--re-line);box-shadow:0 30px 60px -30px rgba(10,34,56,.35)}
+@media (max-width:899px){.re-q--inline{width:100%}.re-q--inline .re-q__next{border-radius:0 0 1.5rem 1.5rem}}
+.re-q__top{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem}
+.re-q__title{margin:0;font:900 1.375rem/1.15 Montserrat,system-ui,sans-serif;color:var(--re-navy);letter-spacing:-.01em}
+.re-q__sub{margin:.35rem 0 0;font-size:.875rem;color:var(--re-muted)}
+.re-q__x{flex:none;width:2.75rem;height:2.75rem;border-radius:999px;border:1px solid var(--re-line);background:#fff;color:var(--re-navy);display:grid;place-items:center;cursor:pointer}
+.re-q__x:hover{border-color:var(--re-navy)}
+.re-q__bar{height:4px;border-radius:4px;background:#eef2f6;margin:1rem 0 .4rem;overflow:hidden}
+.re-q__bar i{display:block;height:100%;width:33.4%;background:var(--re-orange);border-radius:4px;transition:width .3s cubic-bezier(.2,.8,.2,1)}
+.re-q__count{font-size:.8125rem;color:var(--re-muted);margin:0 0 1rem}
+.re-q__step h3{margin:0 0 1rem;font:800 1.125rem/1.3 Montserrat,system-ui,sans-serif;color:var(--re-ink);outline:none}
+.re-q__step{animation:re-step .26s cubic-bezier(.2,.8,.2,1)}
+@keyframes re-step{from{opacity:0;transform:translateX(12px)}to{opacity:1;transform:none}}
+.re-q fieldset{border:0;margin:0 0 1rem;padding:0;min-width:0}
+.re-q legend{padding:0;margin:0 0 .5rem;font-weight:700;font-size:.9375rem;color:var(--re-ink)}
+.re-q__tiles{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.re-q__tile{position:relative;display:block}
+.re-q__tile input,.re-q__seg input{position:absolute;inset:0;opacity:0;margin:0;width:100%;height:100%;cursor:pointer}
+.re-q__tile span{display:flex;flex-direction:column;justify-content:center;gap:.1rem;min-height:3.75rem;padding:.6rem .85rem;border:1.5px solid var(--re-control);border-radius:.85rem;
+  font-weight:700;font-size:.9375rem;line-height:1.25;color:var(--re-ink);background:#fff;transition:border-color .14s,background-color .14s,box-shadow .14s}
+.re-q__tile small{font-weight:400;font-size:.8125rem;color:var(--re-muted)}
+.re-q__tile input:hover+span{border-color:var(--re-navy)}
+.re-q__tile input:checked+span{border-color:var(--re-navy);background:rgba(19,64,100,.06);box-shadow:inset 0 0 0 1.5px var(--re-navy)}
+.re-q__tile--urgent input:checked+span{border-color:var(--re-orange);background:rgba(192,69,32,.06);box-shadow:inset 0 0 0 1.5px var(--re-orange)}
+.re-q__tile input:focus-visible+span,.re-q__seg input:focus-visible+span,.re-q__check input:focus-visible{outline:3px solid var(--re-orange);outline-offset:2px}
+.re-q__seg{display:flex;flex-wrap:wrap;gap:.4rem}
+.re-q__seg label{position:relative}
+.re-q__seg span{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 1rem;border:1.5px solid var(--re-control);border-radius:999px;font-size:.9375rem;font-weight:600;color:var(--re-ink);background:#fff}
+.re-q__seg input:checked+span{background:var(--re-navy);border-color:var(--re-navy);color:#fff}
+.re-q__f{display:flex;flex-direction:column;gap:.35rem;margin-bottom:.9rem}
+.re-q__f label,.re-q__lbl{font-weight:700;font-size:.9375rem;color:var(--re-ink)}
+.re-q__f label small,.re-q legend small{font-weight:400;color:var(--re-muted)}
+.re-q__hint{font-size:.8125rem;color:var(--re-muted);margin:0}
+.re-q input[type=text],.re-q input[type=tel],.re-q input[type=email],.re-q select,.re-q textarea{width:100%;min-height:3rem;padding:.7rem .9rem;font:inherit;font-size:1rem;color:var(--re-ink);
+  background:#fff;border:1.5px solid var(--re-control);border-radius:.6rem;transition:border-color .14s,box-shadow .14s;-webkit-appearance:none;appearance:none}
+.re-q select{background-image:linear-gradient(45deg,transparent 50%,#134064 50%),linear-gradient(135deg,#134064 50%,transparent 50%);background-position:calc(100% - 1.1rem) 52%,calc(100% - .8rem) 52%;background-size:.3rem .3rem;background-repeat:no-repeat;padding-right:2.2rem}
+.re-q textarea{min-height:5.5rem;resize:vertical}
+.re-q input:focus,.re-q select:focus,.re-q textarea:focus{outline:none;border-color:var(--re-navy);box-shadow:0 0 0 3px rgba(19,64,100,.2)}
+.re-q [aria-invalid="true"]{border-color:var(--re-err)!important;box-shadow:0 0 0 3px rgba(180,35,24,.12)}
+.re-q__row{display:grid;grid-template-columns:1fr 1fr;gap:0 .75rem}
+.re-q__err{margin:0;font-size:.875rem;font-weight:600;color:var(--re-err)}
+.re-q__err:empty{display:none}
+.re-q__region{margin:-.35rem 0 .9rem;font-size:.875rem;font-weight:600;color:var(--re-ok)}
+.re-q__region.is-out{color:var(--re-muted);font-weight:500}
+.re-q__region:empty{display:none}
+.re-q__alert{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .75rem;margin:.75rem 0 0;padding:.75rem .9rem;border-radius:.85rem;background:#fff4ef;border:1px solid rgba(192,69,32,.35);color:#7c2d12;font-size:.9375rem}
+.re-q__alert[hidden]{display:none}
+.re-q__check{display:grid;grid-template-columns:1.5rem 1fr;gap:.6rem;align-items:start;margin:.25rem 0 .75rem;font-size:.875rem;line-height:1.5;color:var(--re-text)}
+.re-q__check input{width:1.25rem;height:1.25rem;margin:.1rem 0 0;accent-color:var(--re-navy);cursor:pointer}
+.re-q a{color:var(--re-navy);font-weight:600;text-decoration:underline;text-underline-offset:.18em}
+.re-q__nav{display:flex;gap:.6rem;margin-top:1.25rem}
+.re-q__btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:3.25rem;padding:0 1.4rem;border-radius:999px;border:0;cursor:pointer;text-decoration:none!important;
+  font:900 .8125rem/1 Montserrat,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.re-q__btn--pri{flex:1;background:var(--re-orange);color:#fff!important}
+.re-q__btn--pri:hover{background:var(--re-orange-d)}
+.re-q__btn--sec{background:#fff;color:var(--re-navy)!important;box-shadow:inset 0 0 0 1.5px var(--re-control)}
+.re-q__btn--sec:hover{box-shadow:inset 0 0 0 1.5px var(--re-navy)}
+.re-q__btn--call{background:var(--re-navy);color:#fff!important}
+.re-q__btn[aria-busy="true"]{pointer-events:none;opacity:.85}
+.re-q__btn[aria-busy="true"]::after{content:"";width:1em;height:1em;border-radius:50%;border:2px solid rgba(255,255,255,.45);border-top-color:#fff;animation:re-spin .8s linear infinite}
+@keyframes re-spin{to{transform:rotate(360deg)}}
+.re-q__alt{margin:1rem 0 0;padding-top:.9rem;border-top:1px solid var(--re-line);font-size:.875rem;color:var(--re-muted)}
+.re-q__notice{margin:.9rem 0 0;font-size:.8125rem;line-height:1.5;color:var(--re-muted)}
+.re-q__hp{position:absolute!important;left:-10000px;width:1px;height:1px;overflow:hidden}
+.re-q__fail{margin:1rem 0 0;padding:.85rem 1rem;border-radius:.85rem;background:#fef3f2;border:1px solid rgba(180,35,24,.3);color:#7a271a;font-size:.9375rem}
+.re-q__fail:empty{display:none}
+.re-q__done{text-align:left;outline:none}
+.re-q__tick{width:3.5rem;height:3.5rem;border-radius:50%;display:grid;place-items:center;background:rgba(26,107,45,.1);color:var(--re-ok);margin-bottom:1rem}
+.re-q__tick svg{width:1.75rem;height:1.75rem}
+.re-q__done h3{margin:0 0 .4rem;font:900 1.375rem/1.2 Montserrat,system-ui,sans-serif;color:var(--re-navy)}
+.re-q__done ol{margin:1rem 0 0;padding-left:1.25rem;list-style:decimal}
+.re-q a[href^="tel:"]{white-space:nowrap}
+.re-q__done li{margin-bottom:.35rem}
+.re-q__urgent{margin:1rem 0 0;padding:.9rem 1rem;border-radius:.85rem;background:#fff4ef;border:1px solid rgba(192,69,32,.35);color:#7c2d12;font-weight:600}
+.re-q__ts{margin:.5rem 0 0;min-height:0}
+@media (max-width:640px){
+  .re-q{width:100%;max-width:none;max-height:92dvh;margin:auto 0 0;border-radius:1.25rem 1.25rem 0 0}
+  .re-q[open]{animation-name:re-sheet}
+  @keyframes re-sheet{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+  .re-q__in{padding:1.25rem 1rem calc(1rem + env(safe-area-inset-bottom))}
+  .re-q__row{grid-template-columns:1fr}
+  .re-q__tile span{min-height:3.5rem;padding:.55rem .7rem;font-size:.9rem}
+}
+
+/* reveal on scroll — only for opt-in content outside #root (static hub pages) */
+.re-reveal{opacity:0;transform:translateY(14px);transition:opacity .6s cubic-bezier(.2,.8,.2,1),transform .6s cubic-bezier(.2,.8,.2,1)}
+.re-reveal.is-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.re-reveal{opacity:1;transform:none}}
+
+/* ===== additions for assets/re-base.css (44-performance.md) — then run: node G:\Web\_tools\sync-re-assets.mjs ===== */
+
+/* CLS 0.41 on desktop city pages (64 Bay Area city pages; also seen once on mobile): Chrome counts the pulsing gallery
+   skeleton as a layout shift when React swaps it for the real gallery. A still skeleton is not counted. */
+#gallery>.container>.animate-pulse,.max-w-3xl.mx-auto.animate-pulse{animation:none}
+
+/* WCAG 2.5.8 target size (Lighthouse "target-size", every page): county links in the footer are 16 px tall */
+.flex.flex-wrap.gap-y-1.text-xs.font-bold>a{display:inline-flex;align-items:center;min-height:24px}
+
+/* Lighthouse "link-in-text-block" (hub pages): a phone link inside a sentence must not rely on colour alone */
+.rx-office dd>a,p>a[href^="tel:"]:not([class]){text-decoration:underline;text-underline-offset:.15em}
+
+/* pre-launch fixes 2026-12-23 */
+/* ROOF EXPRESS pre-launch: proposed CSS-only fixes (1-pages auditor). Nothing here changes text, markup or React output,
+   so hydration is not affected. Tested by injection in Chrome on the 8792 preview (see interact/fixtest.json). */
+
+/* F01 blog prev/next links push the page wider than the screen at 768-1023 px (flex item without min-width:0) */
+[data-testid="section-prev-next"] > div > a { min-width: 0; }
+
+/* F02 photo slider dots: one row of 44 px buttons is wider than a phone when there are 8+ photos */
+[data-testid="section-city-gallery"] .flex.justify-center.mt-4,
+[data-testid="section-guide-gallery"] .flex.justify-center.mt-4 { flex-wrap: wrap; }
+
+/* F03 /emergency "Restoration Timeline" card is wider than a phone screen */
+@media (max-width: 480px) {
+  div:has(> [data-testid="table-timeline"]) { padding-left: 1.25rem; padding-right: 1.25rem; }
+  [data-testid="table-timeline"] th, [data-testid="table-timeline"] td { padding-left: .375rem; padding-right: .375rem; }
+}
+
+/* F04 long words in narrow stat cards (city guides at 768) and in field-note paragraphs */
+[data-testid^="stat-"] p, [data-testid="content-fn-post-body"] p { overflow-wrap: anywhere; }
+
+/* F05 desktop dropdowns open for keyboard users too */
+header .group:focus-within > div.invisible { opacity: 1; visibility: visible; --tw-translate-y: 0px; }
+
+/* F06 Service Areas dropdown is cut off at the right edge on 1024-1179 px screens */
+@media (min-width: 1024px) and (max-width: 1179px) {
+  header .group:last-of-type > div.invisible.w-\[600px\] { --tw-translate-x: calc(-50% - 72px); }
+}
+
+/* F07 county links land under the fixed header on /bay-area and /sacramento */
+[id^="county-"] { scroll-margin-top: 90px; }
+
+/* F08 closed mobile menu must not be reachable by keyboard or screen reader */
+.fixed.inset-0.translate-x-full { visibility: hidden; transition-property: transform, visibility; }
+
+[data-testid="text-midpage-cta-heading"]{color:#fff}
+@media (max-width:767.98px){#root>div.pb-24{padding-bottom:0}}
+.h-\[27\.5px\]{height:27.5px}.h-\[50px\]{height:50px}.h-\[58px\]{height:58px}@media (max-width:767.98px){.h-\[72px\]{height:72px}.h-\[79\.5px\]{height:79.5px}.h-\[165px\]{height:165px}}@media (min-width:768px){.md\:h-\[56\.75px\]{height:56.75px}.md\:h-\[90px\]{height:90px}.md\:h-\[122px\]{height:122px}}

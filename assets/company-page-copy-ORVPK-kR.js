@@ -1,0 +1,1 @@
+const e={title:"Customer Reviews | ROOF EXPRESS",description:"Read customer reviews of ROOF EXPRESS on Google, Yelp & Diamond Certified. See why Bay Area homeowners trust ROOF EXPRESS."},o={description:"How ROOF EXPRESS grew from a single crew in 2017 to a Bay Area roofing company. Diamond Certified, locally owned, community driven."};export{e as R,o as S};

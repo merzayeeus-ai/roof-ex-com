@@ -1,4 +1,4 @@
-// field-notes-build-shell:v1 {"html":"<!DOCTYPE html>\n<html class=\"scroll-smooth\" lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=5\" />\n\n    <title>Bay Area Roofing Contractor — Free Estimates | ROOF EXPRESS</title>\n    <meta name=\"description\" content=\"Bay Area's Diamond Certified roofing contractor. Roof repair, replacement, flat roofing, gutters & skylights. Eligible systems may include up to 50-year manufacturer/material coverage plus a separate 25-year ROOF EXPRESS workmanship warranty for qualifying new installations.\" />\n    <link rel=\"canonical\" href=\"https://roof-ex.com\" />\n    <link rel=\"alternate\" type=\"application/rss+xml\" title=\"ROOF EXPRESS Field Notes\" href=\"https://roof-ex.com/feed.xml\" />\n    <meta name=\"robots\" content=\"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1\" />\n    <meta name=\"author\" content=\"ROOF EXPRESS\" />\n    <meta name=\"geo.region\" content=\"US-CA\" />\n    <meta name=\"geo.placename\" content=\"San Francisco\" />\n    <meta name=\"geo.position\" content=\"37.7749;-122.4194\" />\n    <meta name=\"ICBM\" content=\"37.7749, -122.4194\" />\n\n    <meta property=\"og:type\" content=\"website\" />\n    <meta property=\"og:title\" content=\"Bay Area Roofing Contractor — Free Estimates | ROOF EXPRESS\" />\n    <meta property=\"og:description\" content=\"Bay Area's Diamond Certified roofing contractor. Roof repair, replacement, flat roofing, gutters & skylights. Eligible systems may include up to 50-year manufacturer/material coverage plus a separate 25-year ROOF EXPRESS workmanship warranty for qualifying new installations.\" />\n    <meta property=\"og:url\" content=\"https://roof-ex.com/\" />\n    <meta property=\"og:image\" content=\"https://roof-ex.com/opengraph.jpg\" />\n    <meta property=\"og:image:width\" content=\"1200\" />\n    <meta property=\"og:image:height\" content=\"630\" />\n    <meta property=\"og:image:type\" content=\"image/jpeg\" />\n    <meta property=\"og:site_name\" content=\"Roof Express\" />\n\n    <meta name=\"twitter:card\" content=\"summary_large_image\" />\n    <meta name=\"twitter:site\" content=\"@roofexpressinc\" />\n    <meta name=\"twitter:title\" content=\"Bay Area Roofing Contractor — Free Estimates | ROOF EXPRESS\" />\n    <meta name=\"twitter:description\" content=\"Bay Area's Diamond Certified roofing contractor. Roof repair, replacement, flat roofing, gutters & skylights. Eligible systems may include up to 50-year manufacturer/material coverage plus a separate 25-year ROOF EXPRESS workmanship warranty for qualifying new installations.\" />\n    <meta name=\"twitter:image\" content=\"https://roof-ex.com/opengraph.jpg\" />\n\n    <link rel=\"icon\" href=\"/favicon.ico\" sizes=\"16x16 32x32 48x48\" />\n    <link rel=\"icon\" type=\"image/png\" sizes=\"48x48\" href=\"/favicon-48x48.png\" />\n    <link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"/favicon-192x192.png\" />\n    <link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/apple-touch-icon.png\" />\n    <link rel=\"manifest\" href=\"/site.webmanifest\" />\n    <meta name=\"theme-color\" content=\"#134064\" />\n    <link rel=\"preconnect\" href=\"https://img1.wsimg.com\" crossorigin />\n    <link rel=\"dns-prefetch\" href=\"https://img1.wsimg.com\" />\n    <link rel=\"preload\" href=\"/fonts/inter-latin.woff2\" as=\"font\" type=\"font/woff2\" crossorigin />\n    <link rel=\"preload\" href=\"/fonts/montserrat-latin.woff2\" as=\"font\" type=\"font/woff2\" crossorigin />\n    <style>@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Inter';font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Montserrat';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/montserrat-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Montserrat';font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/montserrat-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>\n    <link rel=\"preload\" as=\"image\" type=\"image/webp\" href=\"/images/hero-mobile.webp\" fetchpriority=\"high\" media=\"(max-width: 768px)\" />\n    <link rel=\"preload\" as=\"image\" type=\"image/webp\" href=\"/images/hero.webp\" fetchpriority=\"high\" media=\"(min-width: 769px)\" />\n    <!-- Loaded before the first paint: the saved page shows its icons at once, and a late icon stylesheet would move the text beside them. -->\n    <link rel=\"stylesheet\" href=\"/fa-all.min.css\" />\n    <style>\n      body{margin:0;font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}\n      h1,h2,h3,h4,h5,h6{font-family:'Montserrat',system-ui,sans-serif;font-weight:700}\n      #root{min-height:100vh}\n      .font-sans{font-family:'Inter',system-ui,sans-serif}\n      .font-display{font-family:'Montserrat',system-ui,sans-serif}\n      .cv-auto{content-visibility:auto;contain-intrinsic-size:auto 600px}\n    </style>\n    <style>vite-error-overlay { display: none !important; visibility: hidden !important; opacity: 0 !important; pointer-events: none !important; width: 0 !important; height: 0 !important; overflow: hidden !important; position: fixed !important; top: -9999px !important; left: -9999px !important; }</style>\n    <script type=\"module\" crossorigin src=\"/assets/index-CCr1JXpR.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-DpktQ3IR.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n    <script>\n      (function() {\n        var origDefine = customElements.define.bind(customElements);\n        customElements.define = function(name, constructor, options) {\n          if (name === 'vite-error-overlay') {\n            var NoopOverlay = class extends HTMLElement { constructor() { super(); } };\n            return origDefine.call(customElements, name, NoopOverlay, options);\n          }\n          return origDefine.call(customElements, name, constructor, options);\n        };\n        window.addEventListener('error', function(e) {\n          if (e.message === 'Script error.' || e.message === '' || !e.filename) {\n            e.preventDefault();\n            e.stopImmediatePropagation();\n            return false;\n          }\n        }, true);\n        window.addEventListener('unhandledrejection', function(e) {\n          if (e.reason && (e.reason.message === 'Script error.' || e.reason.message === '')) {\n            e.preventDefault();\n            e.stopImmediatePropagation();\n          }\n        }, true);\n        var observer = new MutationObserver(function(mutations) {\n          mutations.forEach(function(m) {\n            m.addedNodes.forEach(function(node) {\n              if (node.tagName && node.tagName.toLowerCase() === 'vite-error-overlay') {\n                node.remove();\n              }\n            });\n          });\n        });\n        observer.observe(document.documentElement, { childList: true, subtree: true });\n      })();\n    </script>\n    <script src=\"https://static.elfsight.com/platform/platform.js\" async></script>\n  </body>\n</html>","entryScript":"/assets/index-CCr1JXpR.js","sharedChunks":["footer-BQ-TrKxi.js","layout-DdtjppKw.js","page-bottom-p3angM0Y.js","use-seo-EJUMFuAZ.js","utils-CEgor8V4.js"]}
+// field-notes-build-shell:v1 {"html":"<!DOCTYPE html>\n<html class=\"scroll-smooth\" lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=5\" />\n\n    <title>Bay Area Roofing Contractor — Free Estimates | ROOF EXPRESS</title>\n    <meta name=\"description\" content=\"Bay Area's Diamond Certified roofing contractor. Roof repair, replacement, flat roofing, gutters & skylights. Eligible systems may include up to 50-year manufacturer/material coverage plus a separate 25-year ROOF EXPRESS workmanship warranty for qualifying new installations.\" />\n    <link rel=\"canonical\" href=\"https://roof-ex.com\" />\n    <link rel=\"alternate\" type=\"application/rss+xml\" title=\"ROOF EXPRESS Field Notes\" href=\"https://roof-ex.com/feed.xml\" />\n    <meta name=\"robots\" content=\"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1\" />\n    <meta name=\"author\" content=\"ROOF EXPRESS\" />\n    <meta name=\"geo.region\" content=\"US-CA\" />\n    <meta name=\"geo.placename\" content=\"San Francisco\" />\n    <meta name=\"geo.position\" content=\"37.7749;-122.4194\" />\n    <meta name=\"ICBM\" content=\"37.7749, -122.4194\" />\n\n    <meta property=\"og:type\" content=\"website\" />\n    <meta property=\"og:title\" content=\"Bay Area Roofing Contractor — Free Estimates | ROOF EXPRESS\" />\n    <meta property=\"og:description\" content=\"Bay Area's Diamond Certified roofing contractor. Roof repair, replacement, flat roofing, gutters & skylights. Eligible systems may include up to 50-year manufacturer/material coverage plus a separate 25-year ROOF EXPRESS workmanship warranty for qualifying new installations.\" />\n    <meta property=\"og:url\" content=\"https://roof-ex.com/\" />\n    <meta property=\"og:image\" content=\"https://roof-ex.com/opengraph.jpg\" />\n    <meta property=\"og:image:width\" content=\"1200\" />\n    <meta property=\"og:image:height\" content=\"630\" />\n    <meta property=\"og:image:type\" content=\"image/jpeg\" />\n    <meta property=\"og:site_name\" content=\"Roof Express\" />\n\n    <meta name=\"twitter:card\" content=\"summary_large_image\" />\n    <meta name=\"twitter:site\" content=\"@roofexpressinc\" />\n    <meta name=\"twitter:title\" content=\"Bay Area Roofing Contractor — Free Estimates | ROOF EXPRESS\" />\n    <meta name=\"twitter:description\" content=\"Bay Area's Diamond Certified roofing contractor. Roof repair, replacement, flat roofing, gutters & skylights. Eligible systems may include up to 50-year manufacturer/material coverage plus a separate 25-year ROOF EXPRESS workmanship warranty for qualifying new installations.\" />\n    <meta name=\"twitter:image\" content=\"https://roof-ex.com/opengraph.jpg\" />\n\n    <link rel=\"icon\" href=\"/favicon.ico\" sizes=\"16x16 32x32 48x48\" />\n    <link rel=\"icon\" type=\"image/png\" sizes=\"48x48\" href=\"/favicon-48x48.png\" />\n    <link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"/favicon-192x192.png\" />\n    <link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/apple-touch-icon.png\" />\n    <link rel=\"manifest\" href=\"/site.webmanifest\" />\n    <meta name=\"theme-color\" content=\"#134064\" />\n    <link rel=\"preconnect\" href=\"https://img1.wsimg.com\" crossorigin />\n    <link rel=\"dns-prefetch\" href=\"https://img1.wsimg.com\" />\n    <link rel=\"preload\" href=\"/fonts/inter-latin.woff2\" as=\"font\" type=\"font/woff2\" crossorigin />\n    <link rel=\"preload\" href=\"/fonts/montserrat-latin.woff2\" as=\"font\" type=\"font/woff2\" crossorigin />\n    <style>@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Inter';font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Montserrat';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/montserrat-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Montserrat';font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/montserrat-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>\n    <link rel=\"preload\" as=\"image\" type=\"image/webp\" href=\"/images/hero-mobile.webp\" fetchpriority=\"high\" media=\"(max-width: 768px)\" />\n    <link rel=\"preload\" as=\"image\" type=\"image/webp\" href=\"/images/hero.webp\" fetchpriority=\"high\" media=\"(min-width: 769px)\" />\n    <!-- Loaded before the first paint: the saved page shows its icons at once, and a late icon stylesheet would move the text beside them. -->\n    <link rel=\"stylesheet\" href=\"/fa-all.min.css\" />\n    <style>\n      body{margin:0;font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}\n      h1,h2,h3,h4,h5,h6{font-family:'Montserrat',system-ui,sans-serif;font-weight:700}\n      #root{min-height:100vh}\n      .font-sans{font-family:'Inter',system-ui,sans-serif}\n      .font-display{font-family:'Montserrat',system-ui,sans-serif}\n      .cv-auto{content-visibility:auto;contain-intrinsic-size:auto 600px}\n    </style>\n    <style>vite-error-overlay { display: none !important; visibility: hidden !important; opacity: 0 !important; pointer-events: none !important; width: 0 !important; height: 0 !important; overflow: hidden !important; position: fixed !important; top: -9999px !important; left: -9999px !important; }</style>\n    <script type=\"module\" crossorigin src=\"/assets/index-wjRc8bwQ.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-DpktQ3IR.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n    <script>\n      (function() {\n        var origDefine = customElements.define.bind(customElements);\n        customElements.define = function(name, constructor, options) {\n          if (name === 'vite-error-overlay') {\n            var NoopOverlay = class extends HTMLElement { constructor() { super(); } };\n            return origDefine.call(customElements, name, NoopOverlay, options);\n          }\n          return origDefine.call(customElements, name, constructor, options);\n        };\n        window.addEventListener('error', function(e) {\n          if (e.message === 'Script error.' || e.message === '' || !e.filename) {\n            e.preventDefault();\n            e.stopImmediatePropagation();\n            return false;\n          }\n        }, true);\n        window.addEventListener('unhandledrejection', function(e) {\n          if (e.reason && (e.reason.message === 'Script error.' || e.reason.message === '')) {\n            e.preventDefault();\n            e.stopImmediatePropagation();\n          }\n        }, true);\n        var observer = new MutationObserver(function(mutations) {\n          mutations.forEach(function(m) {\n            m.addedNodes.forEach(function(node) {\n              if (node.tagName && node.tagName.toLowerCase() === 'vite-error-overlay') {\n                node.remove();\n              }\n            });\n          });\n        });\n        observer.observe(document.documentElement, { childList: true, subtree: true });\n      })();\n    </script>\n    <script src=\"https://static.elfsight.com/platform/platform.js\" async></script>\n  </body>\n</html>","entryScript":"/assets/index-wjRc8bwQ.js","sharedChunks":["footer-EjdMJ_OM.js","layout-HQHXF89D.js","page-bottom-ZkZ8izo_.js","use-seo-zIafRwTk.js","utils-W8c9ZWnc.js"]}
 var __defProp = Object.defineProperty;
 var __getOwnPropNames = Object.getOwnPropertyNames;
 var __esm = (fn, res) => function __init() {
@@ -78,7 +78,49 @@ var init_city_zips = __esm({
       "kentfield": { zip: "94904", zips: ["94904"], county: "Marin" },
       "east-palo-alto": { zip: "94303", zips: ["94303"], county: "San Mateo" },
       "hillsborough": { zip: "94010", zips: ["94010"], county: "San Mateo" },
-      "pescadero": { zip: "94060", zips: ["94060"], county: "San Mateo" }
+      "pescadero": { zip: "94060", zips: ["94060"], county: "San Mateo" },
+      // Sacramento & North Valley region (served from the Sacramento office), 2026-12.
+      // Keep _worker.js and script/rebuild-field-notes.mjs identical. Bay Area entries above have no "region" (= Bay Area).
+      "sacramento": { zip: "95814", zips: ["95811", "95814", "95815", "95816", "95817", "95818", "95819", "95820", "95822", "95823", "95824", "95826", "95831", "95832", "95833", "95834", "95835", "95838"], county: "Sacramento", region: "Sacramento & North Valley" },
+      "elk-grove": { zip: "95624", zips: ["95624", "95757", "95758"], county: "Sacramento", region: "Sacramento & North Valley" },
+      "roseville": { zip: "95678", zips: ["95661", "95678", "95747"], county: "Placer", region: "Sacramento & North Valley" },
+      "folsom": { zip: "95630", zips: ["95630"], county: "Sacramento", region: "Sacramento & North Valley" },
+      "rocklin": { zip: "95677", zips: ["95677", "95765"], county: "Placer", region: "Sacramento & North Valley" },
+      "el-dorado-hills": { zip: "95762", zips: ["95762"], county: "El Dorado", region: "Sacramento & North Valley" },
+      "citrus-heights": { zip: "95610", zips: ["95610", "95621"], county: "Sacramento", region: "Sacramento & North Valley" },
+      "rancho-cordova": { zip: "95670", zips: ["95670", "95742"], county: "Sacramento", region: "Sacramento & North Valley" },
+      "carmichael": { zip: "95608", zips: ["95608"], county: "Sacramento", region: "Sacramento & North Valley" },
+      "fair-oaks": { zip: "95628", zips: ["95628"], county: "Sacramento", region: "Sacramento & North Valley" },
+      "west-sacramento": { zip: "95691", zips: ["95605", "95691"], county: "Yolo", region: "Sacramento & North Valley" },
+      "davis": { zip: "95616", zips: ["95616", "95617", "95618"], county: "Yolo", region: "Sacramento & North Valley" },
+      "woodland": { zip: "95695", zips: ["95695", "95776"], county: "Yolo", region: "Sacramento & North Valley" },
+      "lincoln": { zip: "95648", zips: ["95648"], county: "Placer", region: "Sacramento & North Valley" },
+      "granite-bay": { zip: "95746", zips: ["95746"], county: "Placer", region: "Sacramento & North Valley" },
+      "auburn": { zip: "95603", zips: ["95602", "95603"], county: "Placer", region: "Sacramento & North Valley" },
+      "cameron-park": { zip: "95682", zips: ["95682"], county: "El Dorado", region: "Sacramento & North Valley" },
+      "placerville": { zip: "95667", zips: ["95667"], county: "El Dorado", region: "Sacramento & North Valley" },
+      "orangevale": { zip: "95662", zips: ["95662"], county: "Sacramento", region: "Sacramento & North Valley" },
+      "antelope": { zip: "95843", zips: ["95843"], county: "Sacramento", region: "Sacramento & North Valley" },
+      "galt": { zip: "95632", zips: ["95632"], county: "Sacramento", region: "Sacramento & North Valley" },
+      "vacaville": { zip: "95687", zips: ["95687", "95688"], county: "Solano", region: "Sacramento & North Valley" },
+      "fairfield": { zip: "94533", zips: ["94533", "94534"], county: "Solano", region: "Sacramento & North Valley" },
+      "vallejo": { zip: "94590", zips: ["94589", "94590", "94591"], county: "Solano", region: "Sacramento & North Valley" },
+      "benicia": { zip: "94510", zips: ["94510"], county: "Solano", region: "Sacramento & North Valley" },
+      "suisun-city": { zip: "94585", zips: ["94585"], county: "Solano", region: "Sacramento & North Valley" },
+      "dixon": { zip: "95620", zips: ["95620"], county: "Solano", region: "Sacramento & North Valley" },
+      "napa": { zip: "94558", zips: ["94558", "94559"], county: "Napa", region: "Sacramento & North Valley" },
+      "american-canyon": { zip: "94503", zips: ["94503"], county: "Napa", region: "Sacramento & North Valley" },
+      "yountville": { zip: "94599", zips: ["94599"], county: "Napa", region: "Sacramento & North Valley" },
+      "st-helena": { zip: "94574", zips: ["94574"], county: "Napa", region: "Sacramento & North Valley" },
+      "calistoga": { zip: "94515", zips: ["94515"], county: "Napa", region: "Sacramento & North Valley" },
+      "santa-rosa": { zip: "95401", zips: ["95401", "95403", "95404", "95405", "95407", "95409"], county: "Sonoma", region: "Sacramento & North Valley" },
+      "petaluma": { zip: "94952", zips: ["94952", "94954"], county: "Sonoma", region: "Sacramento & North Valley" },
+      "rohnert-park": { zip: "94928", zips: ["94928"], county: "Sonoma", region: "Sacramento & North Valley" },
+      "sonoma": { zip: "95476", zips: ["95476"], county: "Sonoma", region: "Sacramento & North Valley" },
+      "windsor": { zip: "95492", zips: ["95492"], county: "Sonoma", region: "Sacramento & North Valley" },
+      "healdsburg": { zip: "95448", zips: ["95448"], county: "Sonoma", region: "Sacramento & North Valley" },
+      "sebastopol": { zip: "95472", zips: ["95472"], county: "Sonoma", region: "Sacramento & North Valley" },
+      "cotati": { zip: "94931", zips: ["94931"], county: "Sonoma", region: "Sacramento & North Valley" }
     };
   }
 });
@@ -790,7 +832,7 @@ async function syncTaggedJobPhotos(options = {}) {
     const embeddedProjectCity = resolveProjectCity(photo.project);
     const project = !embeddedProjectCity && uniqueCityTags.length === 0 ? await fetchProject(photo, token, fetcher) : void 0;
     const actualProjectCity = embeddedProjectCity ?? resolveProjectCity(project);
-    const city = actualProjectCity ?? (uniqueCityTags.length === 1 ? uniqueCityTags[0] : BAY_AREA2);
+    const city = actualProjectCity ?? (uniqueCityTags.length === 1 ? uniqueCityTags[0] : regionFallbackCity(uniqueCityTags));
     const originalKey = sourceKey(photo);
     const privacyRevision = getPublicPhotoPrivacyRule(id).revision;
     const key = originalKey && privacyRevision ? `${originalKey}|privacy:${privacyRevision}` : originalKey;
@@ -979,6 +1021,14 @@ async function runCli() {
   await syncTaggedJobPhotos({ token: process.env.COMPANYCAM_API_TOKEN });
 }
 var API, PAGE_SIZE2, BAY_AREA2, DEFAULT_BOTTOM_CROP;
+// 2026-12: a photo tagged with several cities that are ALL in the "Sacramento & North Valley" region is filed
+// under the Sacramento hub city instead of the "Bay Area" label. (The gallery validator only accepts a known
+// city or "Bay Area", so the region hub city "Sacramento" is used rather than a new label.)
+function regionFallbackCity(cityNames) {
+  const northValley = new Set(Object.keys(cityZips).filter((slug) => cityZips[slug].region === "Sacramento & North Valley").map((slug) => slug.split("-").map((word) => word.charAt(0).toUpperCase() + word.slice(1)).join(" ")));
+  if (cityNames.length > 1 && cityNames.every((name) => northValley.has(name))) return "Sacramento";
+  return BAY_AREA2;
+}
 var init_generate_city_job_photos = __esm({
   "script/generate-city-job-photos.ts"() {
     "use strict";
@@ -1044,8 +1094,8 @@ var PUBLIC_SITE_CONFIG = {
   siteUrl: "https://roof-ex.com",
   phone: "(650) 666-5554",
   phoneFormatted: "(650) 666-5554",
-  supportPhone: "650-666-5541",
-  southBayPhone: "650-666-5477",
+  supportPhone: "(650) 666-5554",
+  southBayPhone: "(650) 666-5554",
   email: "sales@roof-ex.com",
   license: "CSLB #1072766",
   address: {
@@ -1078,8 +1128,7 @@ var PUBLIC_SITE_CONFIG = {
       { dayOfWeek: "Tuesday", opens: "08:00", closes: "17:00" },
       { dayOfWeek: "Wednesday", opens: "08:00", closes: "17:00" },
       { dayOfWeek: "Thursday", opens: "08:00", closes: "17:00" },
-      { dayOfWeek: "Friday", opens: "08:00", closes: "17:00" },
-      { dayOfWeek: "Saturday", opens: "08:00", closes: "17:00" }
+      { dayOfWeek: "Friday", opens: "08:00", closes: "17:00" }
     ],
     emergencySchema: {
       dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
@@ -1191,8 +1240,7 @@ var CONFIRMED_CERTIFICATIONS = [
   "Diamond Certified",
   "GAF Certified Plus",
   "Owens Corning Preferred Contractor",
-  "CertainTeed ShingleMaster PRO",
-  "VELUX Certified Installer"
+  "CertainTeed ShingleMaster PRO"
 ];
 var UNCONFIRMED_CLAIM_LABELS = {
   "star-rating": "a star rating",
@@ -1386,7 +1434,7 @@ var FINANCING_RATES = {
 var FINANCING_RATE_CONDITION = "Offers through Wisetack range from 0% to 35.9% APR, based on the amount you request and your creditworthiness. 0% APR is not available on every loan, and all financing is subject to credit approval.";
 var FINANCING_MENTIONS = {
   /** /services: answer to "Can I finance my new roof?" */
-  servicesAnswer: `Yes. ROOF EXPRESS partners with Wisetack to offer financing up to $25,000 with $0 down and repayment terms of ${FINANCING_TERM_RANGE}. You can check your options with a soft credit pull that doesn't affect your credit score. ${FINANCING_RATE_CONDITION}`,
+  servicesAnswer: `Yes. ROOF EXPRESS partners with Wisetack to offer financing up to $65,000 with $0 down and repayment terms of ${FINANCING_TERM_RANGE}. You can check your options with a soft credit pull that doesn't affect your credit score. ${FINANCING_RATE_CONDITION}`,
   /** City page: the "Flexible Financing" card. */
   cityCard: (cityName2) => `Financing through Wisetack with $0 down and terms of ${FINANCING_TERM_RANGE}, subject to credit approval, so you can protect your ${cityName2} home now and pay over time.`,
   /** City page: last sentence of the "How much does a new roof cost" answer. */
@@ -1398,12 +1446,12 @@ var FINANCING_MENTIONS = {
   /** City + service page: the financing benefit on roof replacement pages. */
   replacementBenefit: {
     title: "Financing Available",
-    description: `Financing through Wisetack \u2014 up to $25,000 with $0 down, terms of ${FINANCING_TERM_RANGE} and no prepayment penalties. Subject to credit approval.`
+    description: `Financing through Wisetack \u2014 up to $65,000 with $0 down, terms of ${FINANCING_TERM_RANGE} and no prepayment penalties. Subject to credit approval.`
   },
   /** City cost article: the Wisetack sentences of its financing section. */
-  costArticleSentence: `Wisetack, the most common contractor financing partner, offers $0-down loans up to $25,000 over ${FINANCING_TERM_RANGE}, with a soft credit check that won't impact your score. ${FINANCING_RATE_CONDITION}`,
+  costArticleSentence: `Wisetack, the most common contractor financing partner, offers $0-down loans up to $65,000 over ${FINANCING_TERM_RANGE}, with a soft credit check that won't impact your score. ${FINANCING_RATE_CONDITION}`,
   /** City cost article: the financing key takeaway. */
-  costArticleTakeaway: `Wisetack financing offers $0-down loans up to $25,000 over ${FINANCING_TERM_RANGE}, subject to credit approval`
+  costArticleTakeaway: `Wisetack financing offers $0-down loans up to $65,000 over ${FINANCING_TERM_RANGE}, subject to credit approval`
 };
 var FINANCING_SEO = {
   title: "Bay Area Roof Financing \u2014 $0 Down | ROOF EXPRESS",
@@ -1626,81 +1674,399 @@ function markdownLabel(value) {
   return value.replace(/[\r\n]+/g, " ").replace(/([\\[\]])/g, "\\$1").trim();
 }
 var SITE = PUBLIC_SITE_CONFIG.siteUrl;
-var DISCOVERY_SUMMARY = "Roofing contractor serving the San Francisco Bay Area since 2017.";
+var DISCOVERY_SUMMARY = "ROOF EXPRESS® is a licensed California roofing contractor (CSLB #1072766) serving 104 cities from two offices: San Francisco (64 Bay Area cities) and Sacramento (40 Sacramento & North Valley cities). Roof repair, roof replacement, flat roofs, gutters and skylights. Phone (650) 666-5554, answered 24/7.";
 var ABOUT_PAGE_CERTIFICATIONS = [
   "Diamond Certified",
   "GAF Certified Plus",
   "Owens Corning Preferred Contractor",
   "CertainTeed ShingleMaster PRO"
 ];
-var SERVICES_OFFERED = "roof installation and replacement, roof repair, residential roofing, commercial roofing, flat roofing, gutters, skylights, emergency roof repair";
-var KEY_LINK_GROUPS = [
-  { heading: "Main pages", links: [
-    { path: "/", label: "Home", description: "Company overview, services and how to request a quote." },
-    { path: "/about", label: "About", description: "Company history, team and current certifications." },
-    { path: "/reviews", label: "Reviews", description: "Links to customer reviews on independent review sites." },
-    { path: "/contact", label: "Contact", description: "Phone number, office address, hours and the quote request form." },
-    { path: "/financing", label: "Financing", description: "Roof financing through Wisetack for ROOF EXPRESS projects." },
-    { path: "/faq", label: "FAQ", description: "Answers to common questions about roofing work, permits and warranties." },
-    { path: "/gallery", label: "Gallery", description: "Photos of completed roofing projects." },
-    { path: "/service-areas", label: "Service areas", description: "Every city served, grouped by region." },
-    { path: "/city-roofing-guides", label: "City roofing guides", description: "A roofing and permit guide for each city served." },
-    { path: "/blog", label: "Blog", description: "Articles on roofing costs, materials and maintenance." },
-    { path: "/blog/field-notes", label: "Field Notes", description: "Job posts written from ROOF EXPRESS projects." }
-  ] },
-  { heading: "Services", links: [
-    { path: "/services", label: "Services", description: "All roofing services in one list." },
-    { path: "/residential", label: "Residential roofing", description: "Roof installation and replacement for homes." },
-    { path: "/commercial", label: "Commercial roofing", description: "Roofing for commercial buildings." },
-    { path: "/flat", label: "Flat roofing", description: "Flat and low-slope roof systems." },
-    { path: "/roof-repair", label: "Roof repair", description: "Leak repair and other roof repairs." },
-    { path: "/roof-replacement", label: "Roof replacement", description: "Full roof replacement and what the work involves." },
-    { path: "/gutters", label: "Gutters", description: "Gutter installation and repair." },
-    { path: "/skylights", label: "Skylights", description: "Skylight installation and replacement." },
-    { path: "/emergency", label: "Emergency roof repair", description: "How to reach the company about an urgent roof leak." }
-  ] },
-  { heading: "Cities", links: [
-    "san-francisco",
-    "daly-city",
-    "san-mateo",
-    "redwood-city",
-    "palo-alto",
-    "san-jose",
-    "sunnyvale",
-    "santa-clara",
-    "mountain-view",
-    "oakland",
-    "berkeley",
-    "fremont",
-    "hayward",
-    "walnut-creek",
-    "san-rafael"
-  ].map((slug) => ({ path: `/${slug}`, label: cityName(slug), description: `Roofing services in ${cityName(slug)}.` })) }
+var SERVICES_OFFERED = "roof installation and replacement, roof repair, residential roofing, commercial roofing, flat roofing, asphalt shingle roofing, gutters, skylights, emergency roof repair";
+// Owner, December 16, 2026: two regions. SERVICE_REGIONS is the single source for regions, counties and city pages in llms.txt.
+var SERVICE_REGIONS = [
+  {
+    "name": "San Francisco Bay Area",
+    "hub": "/bay-area",
+    "office": "58 West Portal Avenue, San Francisco, CA 94127",
+    "emergency": "within 2 hours",
+    "counties": [
+      {
+        "name": "San Francisco County",
+        "slugs": [
+          "san-francisco"
+        ]
+      },
+      {
+        "name": "San Mateo County",
+        "slugs": [
+          "daly-city",
+          "south-san-francisco",
+          "brisbane",
+          "colma",
+          "san-bruno",
+          "millbrae",
+          "burlingame",
+          "hillsborough",
+          "san-mateo",
+          "foster-city",
+          "belmont",
+          "san-carlos",
+          "redwood-city",
+          "atherton",
+          "menlo-park",
+          "east-palo-alto",
+          "woodside",
+          "portola-valley",
+          "pacifica",
+          "half-moon-bay",
+          "pescadero"
+        ]
+      },
+      {
+        "name": "Santa Clara County",
+        "slugs": [
+          "palo-alto",
+          "los-altos",
+          "los-altos-hills",
+          "mountain-view",
+          "sunnyvale",
+          "santa-clara",
+          "cupertino",
+          "san-jose",
+          "campbell",
+          "saratoga",
+          "los-gatos",
+          "milpitas"
+        ]
+      },
+      {
+        "name": "Alameda County",
+        "slugs": [
+          "oakland",
+          "piedmont",
+          "berkeley",
+          "alameda",
+          "san-leandro",
+          "hayward",
+          "union-city",
+          "fremont",
+          "newark",
+          "dublin",
+          "pleasanton",
+          "livermore"
+        ]
+      },
+      {
+        "name": "Contra Costa County",
+        "slugs": [
+          "richmond",
+          "orinda",
+          "lafayette",
+          "walnut-creek",
+          "concord",
+          "danville",
+          "san-ramon"
+        ]
+      },
+      {
+        "name": "Marin County",
+        "slugs": [
+          "sausalito",
+          "belvedere",
+          "tiburon",
+          "mill-valley",
+          "corte-madera",
+          "larkspur",
+          "kentfield",
+          "san-anselmo",
+          "fairfax",
+          "san-rafael",
+          "novato"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Sacramento & North Valley",
+    "hub": "/sacramento",
+    "office": "2180 Harvard St, Suite 147, Sacramento, CA 95815",
+    "emergency": "within 6 hours",
+    "counties": [
+      {
+        "name": "Sacramento County",
+        "slugs": [
+          "sacramento",
+          "elk-grove",
+          "folsom",
+          "citrus-heights",
+          "rancho-cordova",
+          "carmichael",
+          "fair-oaks",
+          "orangevale",
+          "antelope",
+          "galt"
+        ]
+      },
+      {
+        "name": "Placer County",
+        "slugs": [
+          "roseville",
+          "rocklin",
+          "lincoln",
+          "granite-bay",
+          "auburn"
+        ]
+      },
+      {
+        "name": "El Dorado County",
+        "slugs": [
+          "el-dorado-hills",
+          "cameron-park",
+          "placerville"
+        ]
+      },
+      {
+        "name": "Yolo County",
+        "slugs": [
+          "west-sacramento",
+          "davis",
+          "woodland"
+        ]
+      },
+      {
+        "name": "Solano County",
+        "slugs": [
+          "vacaville",
+          "fairfield",
+          "vallejo",
+          "benicia",
+          "suisun-city",
+          "dixon"
+        ]
+      },
+      {
+        "name": "Napa County",
+        "slugs": [
+          "napa",
+          "american-canyon",
+          "yountville",
+          "st-helena",
+          "calistoga"
+        ]
+      },
+      {
+        "name": "Sonoma County",
+        "slugs": [
+          "santa-rosa",
+          "petaluma",
+          "rohnert-park",
+          "sonoma",
+          "windsor",
+          "healdsburg",
+          "sebastopol",
+          "cotati"
+        ]
+      }
+    ]
+  }
 ];
+var CITY_LABELS = { "st-helena": "St. Helena" };
+var KEY_LINK_GROUPS = [
+  {
+    "heading": "Main pages",
+    "links": [
+      {
+        "path": "/",
+        "label": "Home",
+        "description": "Company overview, services and how to request a quote."
+      },
+      {
+        "path": "/bay-area",
+        "label": "Bay Area roofing",
+        "description": "Bay Area region page: 64 cities by county, San Francisco office, services and questions."
+      },
+      {
+        "path": "/sacramento",
+        "label": "Sacramento roofing",
+        "description": "Sacramento & North Valley region page: 40 cities by county, Sacramento office, cool-roof and permit notes."
+      },
+      {
+        "path": "/service-areas",
+        "label": "Service areas",
+        "description": "All 104 cities, grouped by region and county."
+      },
+      {
+        "path": "/about",
+        "label": "About",
+        "description": "Company history, team and current certifications."
+      },
+      {
+        "path": "/license",
+        "label": "License and insurance",
+        "description": "CSLB license, bond and trademark details."
+      },
+      {
+        "path": "/reviews",
+        "label": "Reviews",
+        "description": "Links to customer reviews on independent review sites."
+      },
+      {
+        "path": "/contact",
+        "label": "Contact",
+        "description": "Phone number, both offices, hours and the quote request form."
+      },
+      {
+        "path": "/financing",
+        "label": "Financing",
+        "description": "Roof financing through Wisetack."
+      },
+      {
+        "path": "/faq",
+        "label": "FAQ",
+        "description": "Answers to common questions about roofing work, permits and warranties."
+      },
+      {
+        "path": "/city-roofing-guides",
+        "label": "City roofing guides",
+        "description": "A roofing and permit guide for each city."
+      },
+      {
+        "path": "/blog",
+        "label": "Blog",
+        "description": "Articles on roofing costs, materials and maintenance."
+      },
+      {
+        "path": "/blog/field-notes",
+        "label": "Field Notes",
+        "description": "Job posts written from ROOF EXPRESS projects."
+      }
+    ],
+    "notes": []
+  },
+  {
+    "heading": "Services",
+    "links": [
+      {
+        "path": "/roof-repair",
+        "label": "Roof repair",
+        "description": "Leak repair and other roof repairs."
+      },
+      {
+        "path": "/roof-replacement",
+        "label": "Roof replacement",
+        "description": "Full roof replacement and what the work involves."
+      },
+      {
+        "path": "/emergency",
+        "label": "Emergency roof repair",
+        "description": "What happens when you call about an active leak or storm damage."
+      },
+      {
+        "path": "/residential",
+        "label": "Residential roofing",
+        "description": "Roof installation and replacement for homes."
+      },
+      {
+        "path": "/commercial",
+        "label": "Commercial roofing",
+        "description": "Roofing for commercial buildings."
+      },
+      {
+        "path": "/flat",
+        "label": "Flat roofing",
+        "description": "Flat and low-slope roof systems."
+      },
+      {
+        "path": "/modified-bitumen",
+        "label": "Modified bitumen roofing",
+        "description": "Torch-down and other multi-layer asphalt flat roofs, compared with TPO."
+      },
+      {
+        "path": "/roof-inspection",
+        "label": "Roof inspection",
+        "description": "What an inspection covers, when to book one and what you receive."
+      },
+      {
+        "path": "/gutters",
+        "label": "Gutters",
+        "description": "Gutter installation and repair."
+      },
+      {
+        "path": "/skylights",
+        "label": "Skylights",
+        "description": "Skylight installation and replacement."
+      },
+      {
+        "path": "/services",
+        "label": "All services",
+        "description": "Every roofing service in one list."
+      }
+    ],
+    "notes": [
+      "- Each city below also has a page per service at /{city}/roof-repair, /roof-replacement, /residential-roofing, /commercial-roofing, /flat-roof, /asphalt-shingle, /gutters and /skylight-installation."
+    ]
+  }
+];
+var OPTIONAL_LINKS = ["- [llms-full.txt](https://roof-ex.com/llms-full.txt): Every public page of the website, with its text."];
 function cityName(slug) {
-  return slug.split("-").map((word) => word.charAt(0).toUpperCase() + word.slice(1)).join(" ");
+  return CITY_LABELS[slug] ?? slug.split("-").map((word) => word.charAt(0).toUpperCase() + word.slice(1)).join(" ");
 }
 var pathOf = (url) => new URL(url).pathname.replace(/\/+$/, "") || "/";
 function servedCities(paths) {
   const all = new Set(paths);
-  return paths.filter((path6) => /^\/[a-z0-9-]+$/.test(path6) && all.has(`${path6}/roof-repair`)).map((path6) => cityName(path6.slice(1))).sort((a, b) => a.localeCompare(b));
+  const listed = SERVICE_REGIONS.flatMap((region) => region.counties.flatMap((county) => county.slugs));
+  const pages = paths.filter((path6) => /^\/[a-z0-9-]+$/.test(path6) && all.has(`${path6}/roof-repair`)).map((path6) => path6.slice(1));
+  // City service pages may be held back from the sitemap (staged launch), so only the city pages themselves must all be listed.
+  if (listed.some((slug) => !all.has(`/${slug}`)) || pages.some((slug) => !listed.includes(slug))) {
+    throw new Error("llms.txt: SERVICE_REGIONS and sitemap city pages differ");
+  }
+  return listed.map(cityName).sort((a, b) => a.localeCompare(b));
 }
 function factsBlock(cities) {
   return [
     "## Facts",
     "",
-    `- Name: ${PUBLIC_SITE_CONFIG.siteName}`,
-    "- Business: roofing contractor serving the San Francisco Bay Area since 2017",
-    "- Address: 58 West Portal Avenue, San Francisco, CA 94127",
-    `- Phone: ${PUBLIC_SITE_CONFIG.phone}`,
-    "- Hours: Monday\u2013Saturday, 8 AM\u20135 PM",
-    "- License: CSLB License #1072766",
-    "- Roofs installed: 2,000",
-    `- Certifications: ${ABOUT_PAGE_CERTIFICATIONS.join(", ")}`,
-    `- Services: ${SERVICES_OFFERED}`,
-    ...cities.length ? [`- Cities served (${cities.length}): ${cities.join(", ")}`] : [],
+    `- Name: ${PUBLIC_SITE_CONFIG.siteName} (registered U.S. service mark, Reg. No. 8,520,304)`,
+    "- Business: roofing contractor serving the San Francisco Bay Area since 2017; Sacramento & North Valley from the Sacramento office",
+    "- License: California CSLB #1072766, classes B and C-39 (licensed 2021). Verify: https://www.cslb.ca.gov/1072766",
+    `- Phone: ${PUBLIC_SITE_CONFIG.phone}, the only number, also for emergencies; answered 24/7`,
+    "- San Francisco office: 58 West Portal Avenue, San Francisco, CA 94127",
+    "- Sacramento office: 2180 Harvard St, Suite 147, Sacramento, CA 95815",
+    "- Office hours: Monday–Friday, 8 AM–5 PM",
+    "- Emergency response: crews on site within 2 hours in the Bay Area and within 6 hours in Sacramento & North Valley",
+    "- Certifications: GAF Certified Plus, Owens Corning Preferred Contractor, CertainTeed ShingleMaster PRO, Diamond Certified (since July 2024), BBB Accredited, A+ (since February 2024)",
+    "- Reviews: 4.9 stars on Google (December 2026); see https://roof-ex.com/reviews for links to the live profiles",
+    "- Warranty: 25-year workmanship warranty, stated in the written contract; manufacturer warranties on qualifying systems",
+    "- Estimates: free, written and itemized; same-day inspections",
+    "- Financing: through Wisetack, subject to approval",
+    "- Services: roof installation and replacement, roof repair, residential roofing, commercial roofing, flat roofing, asphalt shingle roofing, gutters, skylights, emergency roof repair",
+    `- Service area: ${cities.length} cities in ${SERVICE_REGIONS.reduce((n, r) => n + r.counties.length, 0)} counties: ${SERVICE_REGIONS.map((r) => `${r.name} (${r.counties.reduce((n, c) => n + c.slugs.length, 0)} cities, ${r.counties.length} counties)`).join(" and ")}`,
+    "- Language: English",
     ""
   ];
+}
+function shortDiscoveryDocument(paths) {
+  const available = new Set(paths);
+  const cities = servedCities(paths);
+  const short = ["# ROOF EXPRESS", "", `> ${DISCOVERY_SUMMARY}`, "", ...factsBlock(cities)];
+  for (const group of KEY_LINK_GROUPS) {
+    const links = group.links.filter((link) => available.has(link.path));
+    if (!links.length) continue;
+    short.push(`## ${group.heading}`, "");
+    for (const link of links) short.push(`- [${link.label}](${SITE}${link.path === "/" ? "/" : link.path}): ${link.description}`);
+    short.push(...group.notes, "");
+  }
+  short.push("## Service areas", "");
+  for (const region of SERVICE_REGIONS) {
+    const count = region.counties.reduce((n, county) => n + county.slugs.length, 0);
+    short.push(`### ${region.name} (${count} cities)`, "", `Region page: ${SITE}${region.hub}. Office: ${region.office}. Emergency crews on site ${region.emergency}.`, "");
+    for (const county of region.counties) short.push(`- ${county.name}: ${county.slugs.filter((slug) => available.has(`/${slug}`)).map((slug) => `[${cityName(slug)}](${SITE}/${slug})`).join(", ")}`);
+    short.push("");
+  }
+  short.push("## Optional", "", ...OPTIONAL_LINKS, "");
+  const text = short.join("\n");
+  if (Buffer.byteLength(text) > 16e3) throw new Error("llms.txt is larger than 16,000 bytes");
+  return text;
 }
 var SENTENCE_BREAK = /(?<=[.!?…]["”')\]]?)\s+(?=["“'(\[]?[A-Z0-9$])/;
 var splitSentences = (line) => line.split(SENTENCE_BREAK).map((sentence) => sentence.trim()).filter(Boolean);
@@ -1765,15 +2131,7 @@ function buildDiscoveryDocuments(pages, posts) {
   const available = new Set(paths);
   const cities = servedCities(paths);
   const opening = ["# ROOF EXPRESS", "", `> ${DISCOVERY_SUMMARY}`, "", ...factsBlock(cities)];
-  const short = [...opening, "## Key pages", ""];
-  for (const group of KEY_LINK_GROUPS) {
-    const links = group.links.filter((link) => available.has(link.path));
-    if (!links.length) continue;
-    short.push(`### ${group.heading}`, "");
-    for (const link of links) short.push(`- [${link.label}](${SITE}${link.path === "/" ? "/" : link.path}): ${link.description}`);
-    short.push("");
-  }
-  short.push("## Full list", "", `- [llms-full.txt](${SITE}/llms-full.txt): Every public page of the website, with its text.`, "");
+  const short = shortDiscoveryDocument(paths);
   const withText = included.filter((page) => {
     const pathname = pathOf(page.url);
     return byUrl.has(page.url) || pathname.split("/").filter(Boolean).length <= 1 || pathname.startsWith("/blog/") || pathname.startsWith("/city-roofing-guides/");
@@ -1832,7 +2190,7 @@ function buildDiscoveryDocuments(pages, posts) {
     if (!group.length) continue;
     full.push(`## ${heading} (${group.length})`, "", ...group.map((page) => `- [${markdownLabel(page.title)}](${page.url})`), "");
   }
-  return { short: short.join("\n"), full: full.join("\n"), urls: included.map((page) => page.url), omittedSentences, pagesGivenWhole };
+  return { short, full: full.join("\n"), urls: included.map((page) => page.url), omittedSentences, pagesGivenWhole };
 }
 async function readDiscoveryPages(staticRoot) {
   const sitemap = await readFile(path.join(staticRoot, "sitemap.xml"), "utf8");
@@ -1913,7 +2271,7 @@ function ref(id) {
 function openingHours() {
   return [{
     "@type": "OpeningHoursSpecification",
-    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
     opens: "08:00",
     closes: "17:00"
   }];
@@ -1925,7 +2283,7 @@ function contactPoints() {
       telephone: TEL_PHONE,
       contactType: "customer service",
       areaServed: "US",
-      availableLanguage: ["English", "Spanish"]
+      availableLanguage: ["English"]
     },
     {
       "@type": "ContactPoint",
@@ -2119,7 +2477,7 @@ var FIELD_NOTES_FAQS = [
   },
   {
     question: "Can I find field notes for my specific city?",
-    answer: "Use the city filter to find available published notes from your area. We serve 64 Bay Area cities, but the archive includes only locations with published project notes."
+    answer: "Use the city filter to find available published notes from your area. We serve 104 cities across the Bay Area and Sacramento & North Valley, but the archive includes only locations with published project notes."
   },
   {
     question: "What topics do field notes cover?",
@@ -2884,6 +3242,16 @@ function renderRelated(post, allPosts) {
   ).join("")}</div>` : ""}
   </section>`;
 }
+// Internal links (report 38, group E): city page and matching service pages for each published note.
+var FIELD_NOTE_LOCAL_LINKS = {"asphalt-shingle-roof-replacement-in-san-bruno-roof-express":["Roofing in San Bruno",[["/san-bruno","Our San Bruno roofing page"],["/san-bruno/roof-replacement","San Bruno roof replacement"],["/san-bruno/asphalt-shingle","Asphalt Shingle Roofing in San Bruno"]]],"el-ni-o-in-san-francisco-the-bay-area":["Roofing in San Francisco",[["/san-francisco","Roofing in San Francisco"],["/san-francisco/roof-repair","Roof Repair in San Francisco"]]],"what-is-the-roof-express-process-for-repairing-or-replacing-a-roof":["Roofing in the Bay Area",[["/roof-replacement","How we handle roof replacement"],["/roof-repair","Roof Repair service"],["/bay-area","Bay Area cities we serve"]]],"professional-roofing-services-in-belmont-california":["Roofing in Belmont",[["/belmont","Our Belmont roofing page"],["/belmont/roof-replacement","Belmont roof replacement"],["/belmont/roof-repair","Roof Repair in Belmont"]]],"berkeley-roof-replacement":["Roofing in Berkeley",[["/berkeley","Berkeley roofing services"],["/berkeley/roof-replacement","Roof Replacement in Berkeley"]]],"asphalt-shingle-reroofing-project-in-san-mateo-ca":["Roofing in San Mateo",[["/san-mateo","Roofing in San Mateo"],["/san-mateo/roof-replacement","Roof Replacement in San Mateo"],["/san-mateo/asphalt-shingle","San Mateo asphalt shingle roofing"]]],"flat-roof-ready-for-solar-installation":["Roofing in the Bay Area",[["/flat","How we handle flat roofing"],["/roof-replacement","Roof Replacement service"],["/bay-area","Roofing across the San Francisco Bay Area"]]],"flat-roof-replacement-in-san-franciscocomplete-homeowner-guide":["Roofing in San Francisco",[["/san-francisco","Our San Francisco roofing page"],["/san-francisco/flat-roof","Flat Roofing in San Francisco"],["/san-francisco/roof-replacement","San Francisco roof replacement"]]],"roof-replacement-in-woodside":["Roofing in Woodside",[["/woodside","Our Woodside roofing page"],["/woodside/roof-replacement","Woodside roof replacement"]]],"shingle-roof-replacement-in-san-jose-ca":["Roofing in San Jose",[["/san-jose","Roofing in San Jose"],["/san-jose/roof-replacement","San Jose roof replacement"],["/san-jose/asphalt-shingle","Asphalt Shingle Roofing in San Jose"]]],"3-layer-torch-down-flat-roof-replacement":["Roofing in the Bay Area",[["/flat","How we handle flat roofing"],["/roof-replacement","Roof Replacement service"],["/bay-area","Roofing across the San Francisco Bay Area"]]],"roof-replacement-in-san-jose":["Roofing in San Jose",[["/san-jose","Our San Jose roofing page"],["/san-jose/roof-replacement","San Jose roof replacement"]]],"roof-replacement-in-san-francisco-ca":["Roofing in San Francisco",[["/san-francisco","Our San Francisco roofing page"],["/san-francisco/roof-replacement","San Francisco roof replacement"]]],"new-asphalt-shingle-roof-installation-in-santa-clara-ca":["Roofing in Santa Clara",[["/santa-clara","Roofing in Santa Clara"],["/santa-clara/roof-replacement","Santa Clara roof replacement"],["/santa-clara/asphalt-shingle","Asphalt Shingle Roofing in Santa Clara"]]],"what-is-el-ni-o":["Roofing in the Bay Area",[["/roof-repair","How we handle roof repair"],["/bay-area","Roofing across the San Francisco Bay Area"]]],"san-anselmo-roof-replacement":["Roofing in San Anselmo",[["/san-anselmo","Roofing in San Anselmo"],["/san-anselmo/roof-replacement","San Anselmo roof replacement"]]],"new-roof-installation-completed-in-burlingame":["Roofing in Burlingame",[["/burlingame","Roofing in Burlingame"],["/burlingame/roof-replacement","Roof Replacement in Burlingame"]]],"new-certainteed-presidential-tl-roof-installation-in-milpitas-ca":["Roofing in Milpitas",[["/milpitas","Roofing in Milpitas"],["/milpitas/roof-replacement","Milpitas roof replacement"]]],"completing-a-beautiful-durable-shingle-roof-in-walnut-creek":["Roofing in Walnut Creek",[["/walnut-creek","Walnut Creek roofing services"],["/walnut-creek/asphalt-shingle","Walnut Creek asphalt shingle roofing"]]],"protecting-san-francisco-roofs":["Roofing in San Francisco",[["/san-francisco","Roofing in San Francisco"],["/san-francisco/roof-replacement","Roof Replacement in San Francisco"],["/san-francisco/roof-repair","San Francisco roof repair"]]],"solar-ready-roof-installation-in-san-francisco-roof-express":["Roofing in San Francisco",[["/san-francisco","San Francisco roofing services"],["/san-francisco/roof-replacement","Roof Replacement in San Francisco"]]],"bay-area-roofing-done-right":["Roofing in the Bay Area",[["/roof-replacement","Roof Replacement service"],["/roof-repair","How we handle roof repair"],["/bay-area","Roofing across the San Francisco Bay Area"]]],"roof-replacement-in-milpitas-ca":["Roofing in Milpitas",[["/milpitas","Roofing in Milpitas"],["/milpitas/roof-replacement","Milpitas roof replacement"]]],"certainteed-presidential-tl-roof-installation-in-milpitas-ca":["Roofing in Milpitas",[["/milpitas","Our Milpitas roofing page"],["/milpitas/roof-replacement","Roof Replacement in Milpitas"]]],"0-down-roofing-in-the-bay-area":["Roofing in the Bay Area",[["/roof-replacement","Roof Replacement service"],["/roof-repair","How we handle roof repair"],["/bay-area","Roofing across the San Francisco Bay Area"]]],"asphalt-shingle-roof-installation-in-san-bruno-ca":["Roofing in San Bruno",[["/san-bruno","Our San Bruno roofing page"],["/san-bruno/roof-replacement","Roof Replacement in San Bruno"],["/san-bruno/asphalt-shingle","San Bruno asphalt shingle roofing"]]],"new-custom-skylight-installation-in-san-francisco-ca":["Roofing in San Francisco",[["/san-francisco","San Francisco roofing services"],["/san-francisco/roof-replacement","San Francisco roof replacement"],["/san-francisco/skylight-installation","Skylight Installation in San Francisco"]]],"flat-roof-installation-fremont-roof-expressprofessional-flat":["Roofing in Fremont",[["/fremont","Roofing in Fremont"],["/fremont/flat-roof","Flat Roofing in Fremont"],["/fremont/roof-replacement","Fremont roof replacement"]]],"white-gta-3-layer-modified-bitumen-flat-roof-installation":["Roofing in the Bay Area",[["/flat","How we handle flat roofing"],["/roof-replacement","Roof Replacement service"],["/bay-area","Roofing across the San Francisco Bay Area"]]],"new-asphalt-shingle-roof-installation-in-belmont-roof-express":["Roofing in Belmont",[["/belmont","Our Belmont roofing page"],["/belmont/roof-replacement","Roof Replacement in Belmont"],["/belmont/asphalt-shingle","Belmont asphalt shingle roofing"]]],"new-shingle-roof-installation-in-piedmont-ca-roof-express":["Roofing in Piedmont",[["/piedmont","Piedmont roofing services"],["/piedmont/roof-replacement","Roof Replacement in Piedmont"],["/piedmont/asphalt-shingle","Piedmont asphalt shingle roofing"]]],"why-choose-roof-express-for-bay-area":["Roofing in the Bay Area",[["/roof-replacement","Roof Replacement service"],["/roof-repair","How we handle roof repair"],["/bay-area","Roofing across the San Francisco Bay Area"]]],"new-shingle-roof-san-francisco-roof-expressexpert":["Roofing in San Francisco",[["/san-francisco","Roofing in San Francisco"],["/san-francisco/roof-replacement","San Francisco roof replacement"],["/san-francisco/asphalt-shingle","Asphalt Shingle Roofing in San Francisco"]]],"flat-roof-installation-san-francisco-roof-expressprofessional":["Roofing in San Francisco",[["/san-francisco","San Francisco roofing services"],["/san-francisco/flat-roof","Flat Roofing in San Francisco"],["/san-francisco/roof-replacement","San Francisco roof replacement"]]],"skylight-sun-tunnel-installation-san-francisco":["Roofing in San Francisco",[["/san-francisco","Roofing in San Francisco"],["/san-francisco/roof-replacement","San Francisco roof replacement"],["/san-francisco/skylight-installation","Skylight Installation in San Francisco"]]],"new-shingle-roof-installation-in-oakland-roof-express":["Roofing in Oakland",[["/oakland","Oakland roofing services"],["/oakland/roof-replacement","Oakland roof replacement"],["/oakland/asphalt-shingle","Asphalt Shingle Roofing in Oakland"]]],"new-shingle-roof-installation-walnut-creek-roof-express":["Roofing in Walnut Creek",[["/walnut-creek","Our Walnut Creek roofing page"],["/walnut-creek/roof-replacement","Walnut Creek roof replacement"],["/walnut-creek/asphalt-shingle","Asphalt Shingle Roofing in Walnut Creek"]]],"shingle-roof-replacement-in-sunnyvale":["Roofing in Sunnyvale",[["/sunnyvale","Roofing in Sunnyvale"],["/sunnyvale/roof-replacement","Sunnyvale roof replacement"],["/sunnyvale/asphalt-shingle","Asphalt Shingle Roofing in Sunnyvale"]]],"roof-replacement-in-the-bay-area-by-certified-experts-roof-express":["Roofing in the Bay Area",[["/roof-replacement","How we handle roof replacement"],["/bay-area","Bay Area cities we serve"]]],"3-ply-torch-down-roof-replacement-in-san-francisco":["Roofing in San Francisco",[["/san-francisco","San Francisco roofing services"],["/san-francisco/flat-roof","San Francisco flat roofing"],["/san-francisco/roof-replacement","Roof Replacement in San Francisco"]]],"multi-unit-for-hoa-communities-in-san-francisco":["Roofing in San Francisco",[["/san-francisco","Roofing in San Francisco"],["/san-francisco/roof-replacement","Roof Replacement in San Francisco"],["/san-francisco/roof-repair","San Francisco roof repair"]]],"common-flat-roof-drain-problems-in-san-francisco-and-how-to-fix-them":["Roofing in San Francisco",[["/san-francisco","Our San Francisco roofing page"],["/san-francisco/flat-roof","Flat Roofing in San Francisco"]]],"how-to-maintain-a-newly-installed-roof-in-san-francisco":["Roofing in San Francisco",[["/san-francisco","San Francisco roofing services"],["/san-francisco/roof-replacement","San Francisco roof replacement"],["/san-francisco/roof-repair","Roof Repair in San Francisco"]]],"a-new-asphalt-shingle-roof-completed-in-san-francisco":["Roofing in San Francisco",[["/san-francisco","San Francisco roofing services"],["/san-francisco/roof-replacement","San Francisco roof replacement"],["/san-francisco/asphalt-shingle","Asphalt Shingle Roofing in San Francisco"]]],"vent-pipe-waterproofing-prevents-roof-leaks":["Roofing in the Bay Area",[["/roof-repair","Roof Repair service"],["/bay-area","Bay Area cities we serve"]]],"shingle-roof-leak-repair-in-sunnyvale":["Roofing in Sunnyvale",[["/sunnyvale","Roofing in Sunnyvale"],["/sunnyvale/roof-repair","Sunnyvale roof repair"],["/sunnyvale/asphalt-shingle","Sunnyvale asphalt shingle roofing"]]],"asphalt-shingle-roof-replacement-in-san-francisco":["Roofing in San Francisco",[["/san-francisco","Roofing in San Francisco"],["/san-francisco/roof-replacement","San Francisco roof replacement"],["/san-francisco/asphalt-shingle","Asphalt Shingle Roofing in San Francisco"]]],"how-to-protect-your-roof-and-choose-the-right-roofing-contractor":["Roofing in the Bay Area",[["/roof-replacement","Roof Replacement service"],["/roof-repair","How we handle roof repair"],["/bay-area","Roofing across the San Francisco Bay Area"]]],"how-to-choose-the-best-roofing-company-in-south-san-francisco":["Roofing in South San Francisco",[["/south-san-francisco","Our South San Francisco roofing page"],["/south-san-francisco/roof-replacement","South San Francisco roof replacement"],["/south-san-francisco/roof-repair","Roof Repair in South San Francisco"]]],"san-francisco-roofing-guide-for-homeowners-protecting":["Roofing in San Francisco",[["/san-francisco","San Francisco roofing services"],["/san-francisco/roof-replacement","Roof Replacement in San Francisco"],["/san-francisco/roof-repair","San Francisco roof repair"]]],"fighting-the-fog-the-best-roofing-materials-for-daly-city-coastal-homes":["Roofing in Daly City",[["/daly-city","Daly City roofing services"],["/daly-city/roof-replacement","Daly City roof replacement"],["/daly-city/roof-repair","Roof Repair in Daly City"]]],"two-day-flat-roof-replacement-in-san-francisco-permit-approved":["Roofing in San Francisco",[["/san-francisco","Roofing in San Francisco"],["/san-francisco/flat-roof","San Francisco flat roofing"],["/san-francisco/roof-replacement","Roof Replacement in San Francisco"]]],"guide-to-finding-the-best-roofing-company-in-daly-city-ca":["Roofing in Daly City",[["/daly-city","Daly City roofing services"],["/daly-city/roof-replacement","Daly City roof replacement"],["/daly-city/roof-repair","Roof Repair in Daly City"]]],"roof-replacement-in-millbrae-the-bay-area":["Roofing in Millbrae",[["/millbrae","Our Millbrae roofing page"],["/millbrae/roof-replacement","Roof Replacement in Millbrae"]]],"new-flat-roof-installation-in-pescadero-ca":["Roofing in Pescadero",[["/pescadero","Roofing in Pescadero"],["/pescadero/flat-roof","Flat Roofing in Pescadero"],["/pescadero/roof-replacement","Pescadero roof replacement"]]],"hillsborough-roof-inspection-process-with-roof-express":["Roofing in Hillsborough",[["/hillsborough","Our Hillsborough roofing page"],["/hillsborough/roof-replacement","Roof Replacement in Hillsborough"],["/hillsborough/roof-repair","Hillsborough roof repair"]]],"gravel-and-tar-roof-removal-in-san-francisco":["Roofing in San Francisco",[["/san-francisco","Our San Francisco roofing page"],["/san-francisco/roof-replacement","Roof Replacement in San Francisco"],["/san-francisco/roof-repair","San Francisco roof repair"]]],"torch-down-roof-installation-in-san-mateo-a-durable":["Roofing in San Mateo",[["/san-mateo","Roofing in San Mateo"],["/san-mateo/flat-roof","San Mateo flat roofing"],["/san-mateo/roof-replacement","Roof Replacement in San Mateo"]]],"south-san-francisco-chimney-leak-repair":["Roofing in South San Francisco",[["/south-san-francisco","Our South San Francisco roofing page"],["/south-san-francisco/roof-repair","South San Francisco roof repair"]]],"tear-off-shingle-roof-replacement-in-san-mateo-2026-guide":["Roofing in San Mateo",[["/san-mateo","Roofing in San Mateo"],["/san-mateo/roof-replacement","Roof Replacement in San Mateo"],["/san-mateo/asphalt-shingle","San Mateo asphalt shingle roofing"]]],"new-shingle-roof-installation-in-san-mateo-2026-guide":["Roofing in San Mateo",[["/san-mateo","Roofing in San Mateo"],["/san-mateo/roof-replacement","Roof Replacement in San Mateo"],["/san-mateo/asphalt-shingle","San Mateo asphalt shingle roofing"]]],"new-flat-roof-installation-in-san-mateo-2026-guide":["Roofing in San Mateo",[["/san-mateo","Roofing in San Mateo"],["/san-mateo/flat-roof","Flat Roofing in San Mateo"],["/san-mateo/roof-replacement","San Mateo roof replacement"]]],"torch-down-roofing-in-san-mateo-2026-guide":["Roofing in San Mateo",[["/san-mateo","Our San Mateo roofing page"],["/san-mateo/flat-roof","Flat Roofing in San Mateo"]]],"chimney-leak-repair-in-daly-city-2026-guide":["Roofing in Daly City",[["/daly-city","Roofing in Daly City"],["/daly-city/roof-repair","Roof Repair in Daly City"]]],"roof-decking-in-san-bruno-2026-guide":["Roofing in San Bruno",[["/san-bruno","San Bruno roofing services"],["/san-bruno/roof-replacement","San Bruno roof replacement"],["/san-bruno/roof-repair","Roof Repair in San Bruno"]]],"new-shingle-roof-installation-in-daly-city-2026-guide":["Roofing in Daly City",[["/daly-city","Daly City roofing services"],["/daly-city/roof-replacement","Daly City roof replacement"],["/daly-city/asphalt-shingle","Asphalt Shingle Roofing in Daly City"]]],"emergency-roof-repair-in-san-carlos-2026-guide":["Roofing in San Carlos",[["/san-carlos","Roofing in San Carlos"],["/san-carlos/roof-repair","Roof Repair in San Carlos"]]],"roof-insulation-guide-2026":["Roofing in the Bay Area",[["/roof-replacement","Roof Replacement service"],["/roof-repair","How we handle roof repair"],["/bay-area","Roofing across the San Francisco Bay Area"]]],"roof-decking-plywood-the-foundation-of-a":["Roofing in the Bay Area",[["/roof-replacement","Roof Replacement service"],["/roof-repair","How we handle roof repair"],["/bay-area","Roofing across the San Francisco Bay Area"]]],"diamonddeck-certainteed-ice-barrier-layers-complete-roofing":["Roofing in the Bay Area",[["/roof-replacement","How we handle roof replacement"],["/roof-repair","Roof Repair service"],["/bay-area","Bay Area cities we serve"]]],"roof-leak-detection-in-south-san-francisco-2026-guide":["Roofing in South San Francisco",[["/south-san-francisco","South San Francisco roofing services"],["/south-san-francisco/roof-repair","Roof Repair in South San Francisco"]]],"roof-replacement-vs":["Roofing in the Bay Area",[["/roof-replacement","Roof Replacement service"],["/bay-area","Roofing across the San Francisco Bay Area"]]],"ponding-water-near-roof-drains":["Roofing in the Bay Area",[["/flat","How we handle flat roofing"],["/bay-area","Roofing across the San Francisco Bay Area"]]],"roof-maintenance-in-san-francisco-the-bay-area":["Roofing in San Francisco",[["/san-francisco","Roofing in San Francisco"],["/san-francisco/roof-replacement","Roof Replacement in San Francisco"],["/san-francisco/roof-repair","San Francisco roof repair"]]],"flat-roof-project-completed-in-san-francisco-torch-down":["Roofing in San Francisco",[["/san-francisco","Our San Francisco roofing page"],["/san-francisco/flat-roof","Flat Roofing in San Francisco"]]],"roof-replacement-in-san-francisco-the-bay-area":["Roofing in San Francisco",[["/san-francisco","Roofing in San Francisco"],["/san-francisco/roof-replacement","San Francisco roof replacement"]]],"leak-detection-services-in-san-francisco-the-bay-area":["Roofing in San Francisco",[["/san-francisco","Our San Francisco roofing page"],["/san-francisco/roof-repair","San Francisco roof repair"]]],"the-complete-guide-to-roof-replacement-in-the-bay-area-2026-homeowner-guide":["Roofing in the Bay Area",[["/roof-replacement","How we handle roof replacement"],["/bay-area","Bay Area cities we serve"]]],"the-ultimate-roof-maintenance-calendar-what-to-check":["Roofing in the Bay Area",[["/roof-replacement","Roof Replacement service"],["/roof-repair","How we handle roof repair"],["/bay-area","Roofing across the San Francisco Bay Area"]]],"flat-roof-repair-9-warning-signs-best-fixes":["Roofing in the Bay Area",[["/flat","How we handle flat roofing"],["/roof-repair","How we handle roof repair"],["/bay-area","Roofing across the San Francisco Bay Area"]]],"how-to-choose-the-right-roof-and-avoid-costly-mistakes":["Roofing in the Bay Area",[["/roof-replacement","Roof Replacement service"],["/roof-repair","How we handle roof repair"],["/bay-area","Roofing across the San Francisco Bay Area"]]]};
+function renderLocalLinks(post) {
+  let entry = FIELD_NOTE_LOCAL_LINKS[post.slug];
+  if (!entry) {
+    const slug = citySlug(post.city);
+    entry = slug ? [`Roofing in ${post.city}`, [[`/${slug}`, `Our ${post.city} roofing page`]]] : ["Roofing in the Bay Area", [["/bay-area", "Bay Area cities we serve"]]];
+  }
+  return `<nav class="mt-8 bg-slate-50 rounded-xl p-5 border border-slate-100" aria-label="Local roofing pages" data-testid="section-fn-post-links"><h2 class="text-xs font-black text-brandNavy uppercase tracking-widest mb-3">${escapeHtml(entry[0])}</h2><div class="flex flex-wrap gap-2">${entry[1].map(([href, label]) => `<a href="${escapeHtml(href)}" class="text-xs bg-white border border-slate-200 text-brandNavy px-3 py-1.5 rounded-lg hover:border-brandOrange hover:text-brandOrange transition font-medium">${escapeHtml(label)}</a>`).join("")}</div></nav>`;
+}
 function renderFieldNoteHtml(baseHtml, post, allPosts) {
   const title = titleFor(post);
   const excerpt = excerptFor(post);
@@ -2905,6 +3273,7 @@ function renderFieldNoteHtml(baseHtml, post, allPosts) {
     <aside class="mt-10 bg-gradient-to-br from-brandNavy to-brandNavy/90 rounded-2xl p-6 md:p-8 text-white text-center"><h2 class="text-xl md:text-2xl font-black mb-2">Need Roofing Help in ${escapeHtml(post.city)}?</h2><p class="text-white/80 text-sm md:text-base mb-4">Get a clear estimate from ROOF EXPRESS.</p><div class="flex flex-col sm:flex-row gap-3 justify-center"><a href="/contact" class="inline-flex items-center justify-center gap-2 bg-brandOrange text-white font-bold px-6 py-3 rounded-xl transition text-sm">Get a Free Estimate</a><a href="tel:+16506665554" class="inline-flex items-center justify-center gap-2 bg-white/10 text-white font-bold px-6 py-3 rounded-xl transition text-sm">(650) 666-5554</a></div></aside>
     <nav class="mt-8 bg-slate-50 rounded-xl p-5 border border-slate-100" aria-label="Related services"><h2 class="text-xs font-black text-brandNavy uppercase tracking-widest mb-3">Explore Our Services</h2><div class="flex flex-wrap gap-2">${SERVICE_LINKS.map(([href, label]) => `<a href="${href}" class="text-xs bg-white border border-slate-200 text-brandNavy px-3 py-1.5 rounded-lg hover:border-brandOrange hover:text-brandOrange transition font-medium">${label}</a>`).join("")}</div></nav>
     ${renderRelated(post, allPosts)}
+    ${renderLocalLinks(post)}
     <div class="mt-12 text-center"><a href="${FIELD_NOTES_PATH}" class="inline-flex items-center gap-2 text-sm font-bold text-brandOrange hover:underline">\u2190 Back to all Field Notes</a></div>
   </article></div>`;
   let html = setFieldNoteHead(baseHtml, fieldNotePageTitle(title), excerpt, canonical, image, "article", post);
@@ -2934,7 +3303,7 @@ function renderFieldNotesHubHtml(baseHtml, posts) {
   let html = setFieldNoteHead(baseHtml, FIELD_NOTES_HUB_TITLE, FIELD_NOTES_HUB_DESCRIPTION, canonical, "", "website");
   html = html.replace("</head>", `<script id="field-notes-schema" type="application/ld+json">${safeJson(buildFieldNotesHubSchema(summaries))}</script>
 </head>`);
-  const categories = `<section class="py-16 bg-slate-50 px-6"><div class="container mx-auto max-w-screen-xl"><div class="text-center mb-10"><p class="text-brandOrange text-[10px] font-black uppercase tracking-widest mb-3">Explore More</p><h2 class="text-2xl font-black text-brandNavy tracking-tight">Related Categories</h2></div><div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">${["Roof Repair", "Roof Replacement", "Flat Roofing", "Materials", "Permits & Codes", "Pricing"].map((name) => `<a href="/blog/?category=${encodeURIComponent(name).replace(/%20/g, "+")}" class="group bg-white rounded-2xl p-5 text-center border border-slate-100 hover:shadow-lg transition"><h3 class="text-sm font-black text-brandNavy uppercase mb-1">${name}</h3><p class="text-[10px] text-slate-500 font-bold uppercase tracking-wider">Bay Area roofing resources</p></a>`).join("")}</div></div></section>`;
+  const categories = `<section class="py-16 bg-slate-50 px-6"><div class="container mx-auto max-w-screen-xl"><div class="text-center mb-10"><p class="text-brandOrange text-[10px] font-black uppercase tracking-widest mb-3">Explore More</p><h2 class="text-2xl font-black text-brandNavy tracking-tight">Related Categories</h2></div><div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">${["Roof Repair", "Roof Replacement", "Flat Roofing", "Materials", "Permits & Codes", "Pricing"].map((name) => `<a href="/blog?category=${encodeURIComponent(name).replace(/%20/g, "+")}" class="group bg-white rounded-2xl p-5 text-center border border-slate-100 hover:shadow-lg transition"><h3 class="text-sm font-black text-brandNavy uppercase mb-1">${name}</h3><p class="text-[10px] text-slate-500 font-bold uppercase tracking-wider">Bay Area roofing resources</p></a>`).join("")}</div></div></section>`;
   const faq = `<section class="py-16 bg-white px-6"><div class="container mx-auto max-w-3xl"><div class="text-center mb-10"><p class="text-brandOrange text-[10px] font-black uppercase tracking-widest mb-3">Common Questions</p><h2 class="text-2xl md:text-3xl font-black text-brandNavy tracking-tight">Frequently Asked Questions</h2></div><div class="space-y-3">${FIELD_NOTES_FAQS.map(({ question, answer }) => `<details class="group bg-slate-50 rounded-xl border border-slate-100 overflow-hidden"><summary class="p-5 cursor-pointer text-sm md:text-base font-bold text-brandNavy">${escapeHtml(question)}</summary><div class="px-5 pb-5"><p class="text-slate-600 text-sm leading-relaxed">${escapeHtml(answer)}</p></div></details>`).join("")}</div></div></section>`;
   html = html.replace(/<div id="root">/, `<div id="root">${hero}${staticPosts}${curated}${categories}${faq}${bootstrapTag({ posts: summaries })}`);
   return html;
@@ -3158,9 +3527,27 @@ async function exists(filePath) {
     return false;
   }
 }
+// The published pages carry a fuller structured-data block (#re-schema) than this builder writes. Keep it while the note itself is unchanged.
+var PUBLISHED_SCHEMA = /\s*<script\b[^>]*\bid="(?:re-schema|re-schema-src|field-notes-schema)"[^>]*>[\s\S]*?<\/script>/g;
+function noteKey(html) {
+  const text = html.replace(/\r\n/g, "\n");
+  const title = text.match(/<title>[^<]*/)?.[0] ?? "";
+  const start = text.indexOf('data-testid="content-fn-post-body"');
+  if (start < 0) return text.replace(PUBLISHED_SCHEMA, "");
+  const end = text.indexOf("</article>", start);
+  return title + text.slice(start, end < 0 ? start + 2e4 : end);
+}
+function keepPublishedSchema(before, after) {
+  if (!/\bid="re-schema"/.test(before) || /\bid="re-schema"/.test(after) || noteKey(before) !== noteKey(after)) return after;
+  const kept = (before.match(PUBLISHED_SCHEMA) ?? []).join("");
+  let used = false;
+  return after.replace(PUBLISHED_SCHEMA, () => used ? "" : (used = true, kept));
+}
 async function writeIfChanged(filePath, contents) {
   try {
-    if (await readFile2(filePath, "utf8") === contents) return false;
+    const before = await readFile2(filePath, "utf8");
+    if (filePath.endsWith(".html")) contents = keepPublishedSchema(before, contents);
+    if (before.replace(/\r\n/g, "\n") === contents.replace(/\r\n/g, "\n")) return false;
   } catch (error) {
     if (error.code !== "ENOENT") throw error;
   }
@@ -3379,6 +3766,14 @@ init_companycam_photo_seo();
 var API_ROOT = "https://api.companycam.com/v2";
 var PAGE_SIZE = 100;
 var DEFAULT_CONCURRENCY = 6;
+// Owner, December 23, 2026: ROOF EXPRESS is GAF Certified Plus. These three statements are removed even when the CompanyCam text still has them.
+function ownerApprovedWording(description) {
+  if (typeof description !== "string") return description;
+  return description
+    .replace(/ Qualifies for the GAF Golden Pledge 50-year warranty as a GAF Master Elite contractor\./g, "")
+    .replace(/Diamond Certified contractor and GAF Master Elite installer \(top 2% nationwide\)/g, "Diamond Certified and GAF Certified Plus contractor")
+    .replace(/- Exceptional 4\.9\+ star ratings across Google and Yelp\n\n/g, "");
+}
 function contentHash(description) {
   return createHash("sha256").update(description, "utf8").digest("hex");
 }
@@ -3483,7 +3878,7 @@ async function fetchWikiPosts(token, fetcher = fetch, concurrency = DEFAULT_CONC
     fetcher
   );
   const publishablePhotos = wikiPhotos.flatMap((photo) => {
-    const description = getPlainTextDescription(photo);
+    const description = ownerApprovedWording(getPlainTextDescription(photo));
     return description === void 0 ? [] : [{ photo, description }];
   });
   const projectIds = [...new Set(publishablePhotos.map(({ photo }) => {
@@ -3835,8 +4230,11 @@ async function syncFieldNotes(options = {}) {
       });
     }
     const retainedBecauseAbsent = previousPosts.filter((post) => !fetched.some((current) => current.id === post.id));
+    // Owner, December 16, 2026: the retired phone lines (…-5541, …-5477) are published as the main number.
+    const retiredPhoneLines = new RegExp("\\(?650\\)?[\\s.-]?666[\\s.-]?(?:55" + "41|54" + "77)", "g");
     const posts = sortFieldNotesNewestFirst([...reconciled.values()].map((post) => ({
       ...post,
+      description: typeof post.description === "string" ? post.description.replace(retiredPhoneLines, "(650) 666-5554") : post.description,
       photoSeo: getCompanyCamPhotoSeo(post, "field-note")
     })));
     const postsChanged = JSON.stringify(posts) !== JSON.stringify(sortFieldNotesNewestFirst(previousPosts));

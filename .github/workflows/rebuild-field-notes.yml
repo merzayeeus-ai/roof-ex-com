@@ -70,7 +70,7 @@ jobs:
           # Root HTML pages are generated, public city SSR pages. They are
           # explicitly included because gallery and Field Notes links update
           # there; no source tree or hashed asset is staged.
-          git add -- data/ images/ *.html blog/field-notes.html blog/field-notes feed.xml sitemap.xml
+          git add -- data/ images/ *.html blog/field-notes.html blog/field-notes feed.xml sitemap.xml llms.txt llms-full.txt
 
           if git diff --staged --quiet; then
             echo "No changes detected"

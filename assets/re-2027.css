@@ -1,0 +1,193 @@
+/* ROOF EXPRESS® — re-2027.css: VERSION B "luxury" only (load AFTER re-base.css).
+   PART 1 — accessibility fixes over the compiled build (WCAG 2.2 AA contrast, 12px minimum labels,
+   16px body text on phones). These change colours/sizes slightly, so per the owner they are B-only;
+   move PART 1 into re-base.css if version A should also pass the contrast audit.
+   PART 2 — luxury layer. No wording changes anywhere: only colour, type, spacing, radius, depth. */
+:root{--re-h:hsl(var(--primary));--re-ol:#c04520;--re-o:#c04520;--re-s300:#64748b;--re-s400:#475569;--re-orange-dark-bg:#ffb08a}
+/* dark surfaces */
+.bg-brandNavy,[class*="bg-brandNavy/9"],[class*="bg-brandNavy/8"],[class*="bg-[#0a2238]"],[class*="bg-[#061a2c]"],[class*="bg-[#0d2d47]"],
+.bg-slate-900,.bg-slate-800,.bg-gray-900,.bg-black,.roof-modern,.text-white,footer{
+  --re-h:#fff; --re-ol:var(--re-orange-dark-bg); --re-o:var(--re-orange-dark-bg); --re-s300:#cad5e2; --re-s400:#a8b4c4; --re-focus:#ffb08a;
+}
+/* light surfaces inside dark ones reset the context */
+.bg-white,.bg-brandGrey,.bg-slate-50,.bg-gray-50,.bg-slate-100,.bg-gray-100,.bg-orange-50,.bg-red-50,.bg-green-50,.bg-blue-50{
+  --re-h:hsl(var(--primary)); --re-ol:#c04520; --re-o:#c04520; --re-s300:#64748b; --re-s400:#475569; --re-focus:#c04520;
+}
+
+/* headings with no colour class were #0b428e on navy (1.12:1) */
+@layer base{ h1,h2,h3,h4,h5,h6{color:var(--re-h)} }
+
+@layer utilities{
+  /* orange text on dark (2.1:1) and small light-orange text on white (3.4:1) */
+  .text-brandOrange{color:var(--re-o)}
+  .text-brandOrangeLight{color:var(--re-ol)}
+  :is(h1,h2,h3) .text-brandOrangeLight,:is(h1,h2,h3).text-brandOrangeLight{color:#e8632e}
+  .bg-brandOrange\/10.text-brandOrange,.bg-brandOrange\/10 .text-brandOrange{color:#a83a19}
+  /* faint greys on light backgrounds */
+  .text-slate-300{color:var(--re-s300)}
+  .text-slate-400{color:var(--re-s400)}
+  .bg-slate-100.text-slate-500,.bg-slate-100 .text-slate-500{color:#475569}
+  /* pastel status chips: -600 text on -100 fill fails; use -800 */
+  .text-green-600,.text-green-500{color:#15803d}
+  .bg-green-100.text-green-600,.bg-green-100 .text-green-600{color:#166534}
+  .bg-emerald-100.text-emerald-600{color:#065f46}
+  .bg-teal-100.text-teal-600{color:#115e59}
+  .bg-blue-100.text-blue-600{color:#1e40af}
+  .bg-yellow-100.text-yellow-600{color:#854d0e}
+  .bg-orange-100.text-orange-600,.bg-orange-100 .text-orange-600{color:#9a3412}
+  .bg-rose-100.text-rose-600,.bg-rose-100{color:#9f1239}
+  .text-red-500,.text-red-600{color:#b91c1c}
+  .bg-red-100.text-red-600{color:#991b1b}
+  /* white-on-colour buttons below 4.5:1 */
+  .bg-green-600,.bg-green-500,.bg-whatsappGreen{background-color:#15803d}
+  .bg-\[\#128C7E\]{background-color:#0e6e63}
+  .bg-red-600{background-color:#b91c1c}
+  .bg-red-600 .opacity-80{opacity:1}
+  [data-testid="banner-emergency"]{background-color:#b91c1c}
+  /* decorative step numbers (1.04:1) — keep subtle but >= 3:1 for large text */
+  .text-slate-100.absolute{color:#7a8aa0}
+}
+
+/* blinking/pulsing CTAs (WCAG 2.2.2) */
+a.animate-pulse,button.animate-pulse,[data-testid="banner-emergency"].animate-pulse,[data-testid="banner-emergency"] .animate-pulse{animation:none}
+
+
+/* no sideways scroll (e.g. /emergency +6px) */
+body{overflow-x:clip}
+@media (max-width:1023px){.lg\:w-1\/2{max-width:100%;min-width:0}}
+
+/* tiny type: 7–11px labels to a 12px minimum (desktop keeps any md: size) */
+.text-\[7px\],.text-\[8px\],.text-\[9px\],.text-\[10px\],.text-\[11px\]{font-size:.75rem}
+@media (min-width:768px){
+  .text-\[10px\][class*="md:text-"],.text-\[11px\][class*="md:text-"],.text-\[9px\][class*="md:text-"]{font-size:revert-layer}
+}
+/* body copy >= 16px on phones */
+@media (max-width:640px){
+  p.text-sm,p.text-xs,li.text-sm,li.text-xs,p.text-\[13px\],p.text-\[14px\],dd.text-sm,td.text-sm{font-size:1rem;line-height:1.6}
+  p.text-\[11px\],p.text-\[10px\],p.text-\[12px\]{font-size:.875rem}
+  /* oversized card padding squeezed tables/text off-screen (e.g. /emergency) */
+  .p-10{padding:1.25rem}.p-12{padding:1.5rem}
+  th[class*="tracking-"]{letter-spacing:.02em}
+  #root table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+}
+/* =====================================================================
+   PART 2 — LUXURY LAYER ("Built to pass inspection")
+   Same palette and wording. Archivo semi-expanded headings, Inter body,
+   sentence case, hairlines, navy-tinted depth, natural-colour photos.
+   ===================================================================== */
+@font-face{font-family:"RE Archivo";src:url(/fonts/re-archivo.woff2) format("woff2");font-weight:500 700;font-display:swap}
+@font-face{font-family:"RE Archivo Fallback";src:local("Arial");size-adjust:108%;ascent-override:88%;descent-override:21%;line-gap-override:0%}
+:root{
+  --lx-ink-950:#061a2c; --lx-ink-900:#0a2238; --lx-navy:#134064; --lx-orange:#c04520; --lx-orange-d:#a83a19; --lx-on-dark:#ffb08a;
+  --lx-fog:#f8fafc; --lx-fog-2:#f1f4f7; --lx-line:#e3e8ec; --lx-body:#334155;
+  --lx-display:"RE Archivo","RE Archivo Fallback",Inter,system-ui,sans-serif;
+  --lx-e1:0 1px 2px rgba(10,34,56,.06),0 1px 1px rgba(10,34,56,.04);
+  --lx-e2:0 1px 2px rgba(10,34,56,.06),0 10px 28px -12px rgba(10,34,56,.22);
+  --lx-e3:0 2px 4px rgba(10,34,56,.08),0 32px 64px -28px rgba(10,34,56,.45);
+}
+
+/* ---- type ---- */
+h1,h2,h3,h4,.font-display{font-family:var(--lx-display);font-weight:640;letter-spacing:-.022em;text-wrap:balance}
+h1{line-height:1.04}
+h2{line-height:1.08}
+h3,h4{letter-spacing:-.012em;line-height:1.2}
+p{text-wrap:pretty}
+p.leading-relaxed{line-height:1.7}
+body{color:var(--lx-body)}
+/* sentence case everywhere: no tracked-out capitals (wording itself is unchanged) */
+.uppercase{text-transform:none}
+.tracking-wide,.tracking-wider,.tracking-widest,.tracking-\[0\.2em\],.tracking-\[0\.25em\],.tracking-\[0\.3em\]{letter-spacing:0}
+:is(p,span,a,li,div,button,th,td).font-black{font-weight:700}
+span.uppercase:is(.text-\[10px\],.text-\[11px\],.text-\[9px\],.text-xs){font-size:.8125rem}
+#main-header nav :is(a,button).text-xs{font-size:.9375rem;font-weight:500}
+.mobile-link{letter-spacing:-.01em}
+/* one-colour headlines (the orange second line becomes part of the headline) */
+:is(h1,h2) .text-brandOrangeLight,:is(h1,h2) .text-brandOrange{color:inherit}
+
+/* ---- surfaces: ink instead of flat navy, hairlines, navy-tinted depth ---- */
+section.bg-brandNavy,div.bg-brandNavy:not(.rounded-full){background-color:var(--lx-ink-900)}
+footer.bg-brandNavy{background-color:var(--lx-ink-950)}
+@layer utilities{
+  .shadow-sm{--tw-shadow:var(--lx-e1)}
+  .shadow-md,.shadow-lg{--tw-shadow:var(--lx-e2)}
+  .shadow-xl,.shadow-2xl{--tw-shadow:var(--lx-e3)}
+  .border-gray-100,.border-slate-100,.border-gray-200{border-color:var(--lx-line)}
+  .rounded-3xl,.rounded-\[2rem\],.rounded-\[2\.5rem\],.rounded-\[3rem\],.rounded-\[28px\]{border-radius:20px}
+  .rounded-2xl{border-radius:14px}
+  .hover\:scale-105:hover,.hover\:scale-110:hover,.group:hover .group-hover\:scale-110,.group:hover .group-hover\:scale-105{scale:none}
+  .hover\:-translate-y-0\.5:hover,.hover\:-translate-y-1:hover,.hover\:-translate-y-2:hover{translate:0 -1px}
+  /* one section rhythm instead of 96–128–200 px (sections without their own responsive padding) */
+  section:is(.py-24,.py-28,.py-32):not([class*="md:py-"],[class*="lg:py-"],:has(>.absolute.inset-0>img),:has(>.absolute.inset-0>picture)){padding-block:clamp(4.5rem,3rem + 5vw,8rem)}
+}
+#root img.object-cover{filter:saturate(1.04)}
+
+/* ---- buttons: 6 px radius, sentence case, calm motion (chips stay pills) ---- */
+:is(a,button).rounded-full[class*="bg-"]:is([class*=" py-3"],[class*=" py-4"],[class*="md:py-4"],[class*=" py-3.5"]){
+  border-radius:6px;font-weight:600;letter-spacing:0;font-size:.9375rem;transition:background-color .14s,border-color .14s,translate .14s}
+:is(a,button).rounded-full.bg-brandOrange:hover{background-color:var(--lx-orange-d)}
+:is(a,button).rounded-full.bg-brandOrange:active{translate:0 1px}
+
+/* ---- header: glass ink bar, logo on a white plate ---- */
+#main-header{background:transparent!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+#main-header>div.rounded-full{background:rgba(10,34,56,.84);-webkit-backdrop-filter:saturate(160%) blur(16px);backdrop-filter:saturate(160%) blur(16px);
+  border:1px solid rgba(255,255,255,.12);border-radius:16px;box-shadow:0 18px 40px -20px rgba(6,26,44,.6)}
+#main-header>div>a:first-child img{background:#fff;border-radius:8px;padding:3px 8px;box-sizing:content-box;max-height:2.4rem}
+#main-header nav>a,#main-header nav>div>button{color:#ced3d7}
+#main-header nav>a:hover,#main-header nav>div>button:hover{color:#fff}
+#main-header>div>div>a:not([class*="bg-"]){color:#fff}
+#main-header>div>div>a:not([class*="bg-"]) .bg-brandGrey{background:rgba(255,255,255,.08)}
+#main-header>div>div>a:not([class*="bg-"]) i{color:#ff7a45}
+#main-header [data-testid="button-mobile-menu"]{color:#fff}
+#main-header nav>div>div.absolute{border-radius:16px;border-color:var(--lx-line);box-shadow:var(--lx-e3)}
+#main-header .bg-brandNavy\/98{background-color:rgba(6,26,44,.98)}
+
+/* ---- hero: natural-colour photograph, scrim only where the words sit ---- */
+section.bg-brandNavy>.absolute.inset-0:is(.from-brandNavy\/40,.from-brandNavy\/90){
+  background-image:linear-gradient(90deg,rgba(10,34,56,.92) 0%,rgba(10,34,56,.74) 36%,rgba(10,34,56,.26) 70%,rgba(10,34,56,.08) 100%),
+                   linear-gradient(0deg,rgba(6,26,44,.6) 0%,rgba(6,26,44,0) 32%)}
+section.bg-brandNavy:has(>.container.text-center)>.absolute.inset-0:is(.from-brandNavy\/40,.from-brandNavy\/90){
+  background-image:linear-gradient(180deg,rgba(10,34,56,.55) 0%,rgba(10,34,56,.66) 50%,rgba(10,34,56,.9) 100%)}
+section.bg-brandNavy>.absolute.inset-0>:is(img,picture) ,section.bg-brandNavy>.absolute.inset-0 img{filter:saturate(1.08) contrast(1.03)}
+section.bg-brandNavy>.container h1{font-size:clamp(2.4rem,1.3rem + 4.4vw,4.6rem);font-weight:620;letter-spacing:-.026em}
+section.bg-brandNavy>.container h1+p{color:#ced3d7;font-size:1.0625rem;line-height:1.65}
+@media (min-width:768px){section.bg-brandNavy>.container h1+p{font-size:1.1875rem}}
+/* hero badges: quiet glass, readable white text, icon keeps the accent */
+section.bg-brandNavy>.container .rounded-full:is(.bg-white\/10,[class*="bg-sky-500"],[class*="bg-red-500"]):not(a){
+  background:rgba(6,26,44,.5);border-color:rgba(255,255,255,.2);color:#e8edf2}
+section.bg-brandNavy>.container .rounded-full:not(a) :is(span,i){color:#e8edf2}
+section.bg-brandNavy>.container .rounded-full:not(a) i{color:#ff7a45}
+section.bg-brandNavy>.container :is(a).bg-white\/10{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.3)}
+@media (max-width:767px){
+  section.bg-brandNavy>.absolute.inset-0:is(.from-brandNavy\/40,.from-brandNavy\/90){
+    background-image:linear-gradient(180deg,rgba(10,34,56,.5) 0%,rgba(10,34,56,.68) 42%,rgba(10,34,56,.92) 100%)}
+  section.bg-brandNavy.min-h-\[85vh\]{min-height:74svh}
+}
+/* /emergency: move the red banner below the fixed header (it was half hidden behind it) */
+#root [data-testid="banner-emergency"]{margin-top:6.5rem;position:relative;z-index:1}
+@media (min-width:768px){#root [data-testid="banner-emergency"]{margin-top:7.75rem}}
+
+/* ---- the site's mobile bar becomes a floating glass dock ---- */
+#root .fixed.bottom-0:has([data-testid="link-call-sticky"]){left:.625rem;right:.625rem;bottom:calc(.625rem + env(safe-area-inset-bottom));padding:.45rem;gap:.45rem;
+  border:1px solid rgba(255,255,255,.12);border-radius:18px;background:rgba(6,26,44,.9);-webkit-backdrop-filter:saturate(160%) blur(16px);backdrop-filter:saturate(160%) blur(16px);
+  box-shadow:0 18px 40px -12px rgba(6,26,44,.55)}
+#root .fixed.bottom-0 :is([data-testid="link-call-sticky"],[data-testid="link-whatsapp-sticky"],[data-testid="link-quote-sticky"]){
+  border-radius:12px;min-height:3.25rem;font-weight:600;font-size:.875rem;letter-spacing:0;box-shadow:none;border:0}
+#root .fixed.bottom-0 :is([data-testid="link-call-sticky"],[data-testid="link-whatsapp-sticky"]){background:rgba(255,255,255,.1);color:#fff}
+#root .fixed.bottom-0 [data-testid="link-quote-sticky"]{background:var(--lx-orange);color:#fff}
+
+/* ---- added components in the luxury finish ---- */
+.re-top{background:var(--lx-ink-950);border-bottom:1px solid rgba(255,255,255,.08)}
+.re-dock{background:rgba(6,26,44,.9);border-color:rgba(255,255,255,.12);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.re-dock a,.re-dock button,.re-q__btn{text-transform:none;letter-spacing:0;font:600 .9375rem/1.1 Inter,system-ui,sans-serif;border-radius:6px}
+.re-dock__call,.re-dock__text{background:rgba(255,255,255,.1)!important;color:#fff!important;box-shadow:none!important}
+.re-dock{border-radius:14px}
+.re-q{border-radius:20px}
+.re-q__next{background:var(--lx-ink-900);border-radius:20px 0 0 20px}
+.re-q__title,.re-q__done h3,.re-q__next h3,.re-q__step h3,.re-q__h4{font-family:var(--lx-display);font-weight:640;letter-spacing:-.02em}
+.re-q__title{font-size:1.5rem}
+.re-q__next li::before{font-family:var(--lx-display);font-weight:600;background:transparent;border:1px solid rgba(255,255,255,.4);color:#fff}
+.re-q__next li:first-child::before{background:var(--lx-orange);border-color:var(--lx-orange)}
+.re-q__tile span{border-width:1px;border-radius:12px}
+.re-q input[type=text],.re-q input[type=tel],.re-q input[type=email],.re-q select,.re-q textarea{border-width:1px;border-radius:6px}
+.re-q__seg span{border-width:1px}
+@media (max-width:899px){.re-q__next{border-radius:0}}
