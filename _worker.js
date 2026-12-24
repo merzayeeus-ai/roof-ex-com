@@ -1900,6 +1900,27 @@ async function jobberRoute(request, env) {
   return new Response(res.body, { status: res.status, statusText: res.statusText, headers });
 }
 
+// Safari and iPhones play a video only when the server answers byte ranges. The asset store does not, so it is done here (files are a few MB).
+async function fetchVideo(request, assets) {
+  const plain = new Headers(request.headers);
+  const range = request.method === "GET" ? (plain.get("Range") || "").match(/^bytes=(\d*)-(\d*)$/) : null;
+  plain.delete("Range");
+  if (range) for (const name of ["If-None-Match", "If-Modified-Since", "If-Range"]) plain.delete(name);
+  const response = await fetchAssets(new Request(request.url, { method: request.method, headers: plain }), assets);
+  const headers = new Headers(response.headers);
+  if (!response.ok) return response;
+  headers.set("Accept-Ranges", "bytes");
+  if (!range || !range[1] && !range[2]) return new Response(response.body, { status: response.status, headers });
+  const bytes = await response.arrayBuffer();
+  const size = bytes.byteLength;
+  const start = range[1] ? Number(range[1]) : Math.max(0, size - Number(range[2]));
+  const end = range[1] && range[2] ? Math.min(Number(range[2]), size - 1) : size - 1;
+  if (start >= size || start > end) return new Response(null, { status: 416, headers: { "Content-Range": `bytes */${size}`, "Cache-Control": "no-store" } });
+  headers.set("Content-Range", `bytes ${start}-${end}/${size}`);
+  headers.set("Content-Length", String(end - start + 1));
+  return new Response(bytes.slice(start, end + 1), { status: 206, headers });
+}
+
 var worker = {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -1948,6 +1969,7 @@ var worker = {
     if (url.pathname === "/api" || url.pathname.startsWith("/api/")) {
       return jsonResponse({ error: "Not found" }, 404, { "Cache-Control": "no-store" });
     }
+    if (url.pathname.startsWith("/videos/") && url.pathname.endsWith(".mp4")) return fetchVideo(request, bindings.ASSETS);
     return fetchAssets(request, bindings.ASSETS);
   }
 };
