@@ -36839,8 +36839,6 @@ TPO & EPDM Certified
 
 500+ Commercial Projects
 
-Operational Protocol
-
 Minimum Disruption Protocol
 
 Noise Mitigation
@@ -36873,7 +36871,7 @@ Tenant-sensitive installations for shopping centers, strip malls, and mixed-use 
 
 Proactive Maintenance
 
-Asset Care Program
+Commercial Roof Maintenance
 
 Extend the life of your commercial roof with our structured maintenance and inspection program.
 
@@ -36883,7 +36881,7 @@ Comprehensive spring and fall inspections with detailed condition reports and ph
 
 Aerial Documentation
 
-Drone-captured thermal imaging and high-resolution photography to identify hidden moisture intrusion and membrane degradation.
+High-resolution drone photography to record the condition of the roof and find membrane damage.
 
 Service History
 
@@ -36927,7 +36925,7 @@ No Tear-Off Required
 
 10-20 Year Renewable Warranty
 
-Regional Service Hubs
+Commercial Roofing Areas
 
 SOMA
 
@@ -36945,13 +36943,13 @@ Monterey
 
 How do you minimize disruption to our business operations? Our Minimum Disruption Protocol includes scheduled noise windows, OSHA safety cordons, and phased installation sequences. We coordinate directly with your facility manager to align work schedules with your lowest-traffic periods. Most tenants report zero operational impact.
 
-What commercial roofing warranties do you offer? We offer NDL (No Dollar Limit) manufacturer warranties on qualifying TPO and PVC systems, typically ranging from 15 to 30 years. Our workmanship warranty covers all labor for a minimum of 10 years. Extended warranty options are available through our Asset Care Program.
+What commercial roofing warranties do you offer? We offer NDL (No Dollar Limit) manufacturer warranties on qualifying TPO and PVC systems, typically ranging from 15 to 30 years. Our workmanship warranty covers all labor for 25 years. Extended warranty options are available through our maintenance program.
 
 Do you handle permits and Title 24 compliance? […] Every commercial project includes full permit acquisition, Title 24 energy compliance documentation, and final city inspection coordination. Our in-house compliance team ensures your project meets all current California building codes and energy standards.
 
 Risk Mitigation
 
-Zero Liability Culture
+Safety and Insurance
 
 Full OSHA compliance on every job site with certified safety officers
 
@@ -38315,7 +38313,7 @@ Fast Emergency Response
 
 24/7 Emergency Roof Leak Repair & Tarping
 
-On site within 2 hours in the Bay Area and 6 hours in Sacramento & North Valley for active leaks, storm damage, and structural emergencies. Pre-positioned strike teams across the Bay Area with tarping, infrared detection, and forensic documentation capabilities.
+On site within 2 hours in the Bay Area and 6 hours in Sacramento & North Valley for active leaks, storm damage, and structural emergencies. Our crews bring tarps and leak detection tools, and photograph all damage for your records.
 
 Call 650-666-5554 Text a Photo
 
@@ -38323,13 +38321,13 @@ Call 650-666-5554 Text a Photo
 
 2-Hour Arrival (Bay Area)
 
-Insurance Assistance
+Insurance Documentation
 
 Temporary & Permanent Repair
 
 Before We Arrive
 
-Follow these 4 steps to minimize damage while our strike team is en route.
+Follow these 4 steps to minimize damage while our crew is on the way.
 
 01
 
@@ -38339,15 +38337,15 @@ Move furniture, electronics, and valuables away from the leak zone. Place tarps 
 
 02
 
-Puncture Ceiling
-
-If your ceiling is bulging with water, carefully poke a small hole with a screwdriver and place a bucket underneath to relieve pressure.
-
-03
-
 Cut Power
 
 If water is near electrical fixtures, light switches, or outlets, turn off the circuit breaker for that area immediately.
+
+03
+
+Relieve a Bulging Ceiling
+
+With the power to that area off, carefully make a small hole with a screwdriver and place a bucket underneath to relieve pressure.
 
 04
 
@@ -38355,37 +38353,37 @@ Call Dispatch
 
 Call 650-666-5554 or text a photo via WhatsApp. Our dispatcher will give you an ETA and additional safety instructions.
 
-Strike Team Capabilities
+Emergency Equipment
 
-Rapid Mitigation Hub
+What Our Crew Brings
 
-Wind-Rated Tarping
+Secured Tarping
 
-Heavy-duty reinforced tarps secured with mechanical fasteners — not sandbags. Our tarp systems are rated to 70+ mph and can cover up to 2,000 sq ft. We carry multiple sizes on every truck for immediate deployment.
+Heavy-duty reinforced tarps secured with mechanical fasteners — not sandbags. We bring tarps in several sizes and fit them to the damaged area.
 
-70+ MPH Wind Rating Mechanical Fasteners Up to 2,000 sq ft
+Heavy-Duty Tarps Mechanical Fasteners Several Sizes
 
-Infrared Detection
+Leak Source Detection
 
-FLIR thermal cameras locate moisture intrusion paths invisible to the naked eye. We scan walls, ceilings, and roof decks to find every entry point — not just the obvious ones. Full thermal report included.
+Water often enters far from the stain you see. We check the roof surface, flashing, vents, gutters and ceilings to trace it back to the source, and show you photos of what we find.
 
-FLIR Thermal Cameras Hidden Leak Detection Full Thermal Report
+Roof, Flashing & Vents Hidden Leak Detection Photos of Findings
 
-Forensic Documentation
+Damage Photos & Records
 
 Timestamped photo and video documentation of all damage, moisture readings, and affected areas. Insurance-ready reports formatted for adjusters with itemized repair estimates.
 
 Timestamped Photos Moisture Readings Insurance-Ready Reports
 
-60
+2
 
-Min Response
+Hour Response, Bay Area
 
-Claims Support
+Insurance Paperwork
 
-Insurance Forensic Reporting
+Insurance Damage Report
 
-We don't just fix roofs — we fight for your claim. Our forensic reports are designed to maximize your insurance payout with detailed documentation that adjusters can't deny.
+We document the damage clearly, so you and your insurance company have the facts. You file and settle the claim with your insurer. We provide photos, a written damage report and an itemized repair estimate.
 
 Damage Scope Report
 
@@ -38393,11 +38391,11 @@ Line-item documentation of every damaged component with manufacturer replacement
 
 Photo Evidence Package
 
-200+ timestamped photos organized by location, showing damage progression and extent from multiple angles.
+Timestamped photos organized by location, showing damage progression and extent from multiple angles.
 
 Adjuster Meeting
 
-We meet your insurance adjuster on-site, walk them through the damage, and advocate for full repair coverage.
+We can meet your insurance adjuster at the property to show the damage and explain the repair work in our estimate.
 
 Restoration Timeline
 
@@ -38405,7 +38403,7 @@ Phase Timeline Action
 
 Triage On arrival Emergency tarping & water mitigation
 
-Assessment 24–48 hrs Forensic inspection & insurance report
+Assessment 24–48 hrs Full inspection & written damage report
 
 Approval 3–7 days Insurance claim & permit processing
 
@@ -38449,23 +38447,23 @@ Hazard Zones
 
 Emergency FAQ
 
-How fast can you get to my property? Our emergency strike teams are pre-positioned throughout the Bay Area. We're on site within 2 hours in the Bay Area and within 6 hours in Sacramento & North Valley, day or night. During major storm events, we triage by severity — active interior leaks and structural damage get priority dispatch.
+How fast can you get to my property? Our emergency crews work across both regions. We're on site within 2 hours in the Bay Area and within 6 hours in Sacramento & North Valley, day or night. During major storm events, we triage by severity — active interior leaks and structural damage get priority dispatch.
 
-Will you work with my insurance company? […] We provide comprehensive forensic documentation including timestamped photos, moisture readings, damage scope reports, and repair cost estimates formatted for insurance adjusters. We'll meet your adjuster on-site and advocate for full coverage of necessary repairs.
+Will you work with my insurance company? […] We provide timestamped photos, moisture readings, a written damage report and an itemized repair estimate that you can give to your insurer. We can also meet the adjuster at the property to show the damage. Coverage is decided by your insurance company, and we do not negotiate claims.
 
-What should I do while waiting for your crew? Follow our Safety First protocol: 1) Clear the area under the leak and protect belongings with tarps or plastic. 2) If ceiling is bulging, carefully puncture it with a screwdriver to release water into a bucket. 3) If water is near electrical fixtures, cut power to that circuit. 4) Take photos and video of the damage for insurance documentation.
+What should I do while waiting for your crew? Follow our Safety First protocol: 1) Clear the area under the leak and protect belongings with tarps or plastic. 2) If water is near electrical fixtures, cut power to that circuit. 3) If a ceiling is bulging and the power is off, carefully make a small hole with a screwdriver to release water into a bucket. 4) Take photos and video of the damage for insurance documentation.
 
 What is the difference between a temporary and permanent repair? A temporary repair — such as emergency tarping or sealant application — stops active water intrusion and prevents further interior damage. It's designed to last through the current storm cycle (typically 2–4 weeks). A permanent repair involves full material replacement, proper flashing installation, and manufacturer-spec membrane or shingle work with warranty coverage. ROOF EXPRESS always provides both options with transparent pricing so you can make the best decision for your situation.
 
-How much does emergency roof tarping cost? Emergency tarping in the Bay Area typically ranges from $500–$1,500 depending on roof accessibility, area to be covered, and time of dispatch. ROOF EXPRESS uses heavy-duty reinforced tarps with mechanical fasteners rated to 70+ mph winds — not sandbags or lightweight tarps that fail in the next storm. If your homeowner's insurance covers the emergency, tarping costs are usually reimbursable as part of the mitigation expense.
+How much does emergency roof tarping cost? Emergency tarping in the Bay Area typically ranges from $500–$1,500 depending on roof accessibility, area to be covered, and time of dispatch. ROOF EXPRESS uses heavy-duty reinforced tarps with mechanical fasteners — not sandbags or lightweight tarps that fail in the next storm. If your homeowner's insurance covers the emergency, tarping costs are usually reimbursable as part of the mitigation expense.
 
-When should I evacuate my home during a roof emergency? You should evacuate if you notice any of these conditions: structural sagging or visible deflection in the roof deck, large sections of ceiling collapsing, water contacting electrical panels or main service wiring, or if you smell gas from a compromised vent pipe. ROOF EXPRESS dispatchers are trained to assess severity over the phone and will advise evacuation when warranted. In all other cases, stay inside, move away from the affected area, and wait for our strike team to arrive.
+When should I evacuate my home during a roof emergency? You should evacuate if you notice any of these conditions: structural sagging or visible deflection in the roof deck, large sections of ceiling collapsing, water contacting electrical panels or main service wiring, or if you smell gas from a compromised vent pipe. ROOF EXPRESS dispatchers are trained to assess severity over the phone and will advise evacuation when warranted. In all other cases, stay inside, move away from the affected area, and wait for our crew to arrive.
 
 […] Storm damage?
 
-Our emergency strike teams are pre-positioned across the Bay Area for 2-hour response. Call now or text a photo for immediate triage.
+Our emergency crews are on site within 2 hours in the Bay Area and 6 hours in Sacramento & North Valley. Call now or text a photo for immediate triage.
 
-Dispatch Strike Team Text Leak Photo
+Call for Emergency Help Text Leak Photo
 
 Emergency Response Times by Region
 
@@ -39295,9 +39293,9 @@ Standing water is the #1 enemy of flat roofs. Our three-step protocol eliminates
 
 01
 
-Infrared Moisture Scan
+Moisture Check
 
-Thermal imaging identifies saturated insulation and hidden moisture intrusion beneath the membrane surface.
+We check for saturated insulation and trapped moisture beneath the membrane.
 
 02
 
@@ -39321,7 +39319,7 @@ How long does a flat roof last in the Bay Area? A properly installed TPO or PVC 
 
 What is the best flat roofing material for fog belt areas? For San Francisco's fog belt, we recommend either TPO membrane or modified bitumen. TPO excels in moisture resistance and energy efficiency (Title 24 compliant), while modified bitumen provides superior flexibility for daily thermal cycling. Both handle the unique combination of fog moisture, UV exposure, and salt air that defines coastal Bay Area microclimates.
 
-How do you solve ponding water on flat roofs? We address ponding water through a three-step protocol: (1) Infrared moisture scanning to identify saturated insulation, (2) installation of tapered ISO insulation to create positive drainage slopes, and (3) strategic placement of interior drains or scupper systems. This eliminates standing water within 48 hours of rainfall.
+How do you solve ponding water on flat roofs? We address ponding water through a three-step protocol: (1) a moisture check to find saturated insulation, (2) installation of tapered ISO insulation to create positive drainage slopes, and (3) strategic placement of interior drains or scupper systems. This eliminates standing water within 48 hours of rainfall.
 
 […] TPO is a single-ply thermoplastic membrane with heat-welded seams, offering superior energy efficiency and Title 24 cool roof compliance right out of the box. Modified bitumen is a multi-ply torch-applied system that provides excellent flexibility and self-healing properties in temperature fluctuations. ROOF EXPRESS typically recommends TPO for commercial and new construction, and modified bitumen for residential flat roofs or repairs where the existing substrate favors a multi-ply approach.
 
@@ -43715,8 +43713,6 @@ Same-Day Inspections
 
 Emergency Available 24/7
 
-Insurance Claims Expert
-
 Quick Answer · Bay Area Roof Repair
 
 ROOF EXPRESS offers same-day roof repair across 64 Bay Area cities. Most leaks are diagnosed on the first visit and small repairs (missing shingles, pipe boot replacement, sealant) cost $250–$750. Medium repairs (flashing, valleys, leak patches) run $750–$2,500. Emergency tarping available 24/7. Every repair includes a written warranty. Call (650) 666-5554 for free inspections.
@@ -43763,9 +43759,9 @@ Every repair follows our rigorous 4-step protocol to ensure we find the root cau
 
 01
 
-Forensic Inspection
+Full Leak Inspection
 
-We trace every stain, drip, and discoloration back to its origin point using moisture meters and thermal imaging.
+We trace every stain, drip, and discoloration back to its origin point using moisture meters and water testing.
 
 02
 
@@ -44017,7 +44013,7 @@ Heavy granule accumulation in gutters means shingles are losing their protective
 
 Storm Damage
 
-Hail impacts, wind-lifted shingles, and fallen debris can compromise your entire roof system. Insurance may cover full replacement — we handle the claims process.
+Hail impacts, wind-lifted shingles, and fallen debris can compromise your entire roof system. Insurance may cover full replacement — we provide the photos, damage report and estimate for your claim.
 
 Rising Energy Bills
 
@@ -44091,7 +44087,7 @@ From inspection to warranty registration — every step managed by our dedicated
 
 Free Inspection & Scope
 
-Drone and on-foot inspection with thermal imaging. We document every square foot and provide a detailed digital photo report.
+Drone and on-foot inspection. We document every square foot and provide a detailed digital photo report.
 
 02
 
@@ -46871,7 +46867,7 @@ Skylight Installation Specialists
 
 Skylight Installation, Repair & Leak-Free Flashing
 
-Skylight installation specialists bringing natural light to Bay Area homes. Solar-powered venting skylights, sun tunnels, and fixed glass units — all eligible for the 30% federal tax credit.
+Skylight installation specialists bringing natural light to Bay Area homes. Solar-powered venting skylights, sun tunnels, and fixed glass units.
 
 Get Skylight Quote Call 650-666-5554
 
@@ -46929,7 +46925,7 @@ ENERGY STAR Certified
 
 No-Leak Flashing Kit
 
-30% Federal Tax Credit
+No Electrical Wiring
 
 $2,800–$4,500 installed
 
@@ -46945,7 +46941,7 @@ Optional Solar Night Light
 
 Installs in 4–6 Hours
 
-30% Tax Credit Eligible
+Daylight Without a Large Opening
 
 $1,200–$2,200 installed
 
@@ -46972,8 +46968,6 @@ Technical Comparison
 Feature Solar Venting Fixed Deck Sun Tunnel
 
 Ventilation Solar-powered None None
-
-Tax Credit 30% No 30% (solar light)
 
 Rain Sensor Included N/A N/A
 
@@ -47019,9 +47013,9 @@ Layer System
 
 Leak Tolerance
 
-SF AEO Optimization
+Best Skylight Placement in San Francisco
 
-Skylight placement optimized for San Francisco's unique Annually Excepted Output (AEO) by neighborhood.
+How sun and fog affect skylight placement in each neighborhood.
 
 Sunset & Richmond
 
@@ -47045,13 +47039,13 @@ Skylight FAQ
 
 Will a skylight make my roof leak? Not when it is installed correctly. We use the VELUX No-Leak Triple Protection system: a deck seal, an integrated flashing kit engineered for your specific roof type, and a gap-free installation process. Our skylight installations carry a 10-year No-Leak warranty on top of the standard product warranty.
 
-Do I qualify for the 30% federal tax credit? Yes — VELUX solar-powered Fresh Air skylights and Sun Tunnels with solar-powered lights qualify for the 30% federal tax credit under the Inflation Reduction Act (IRC Section 25C). There is no lifetime cap. A typical solar venting skylight installed costs $2,800–$4,500, so the credit can save you $840–$1,350 per unit. We provide all documentation needed for your tax filing.
+Is there a federal tax credit for skylights in 2026? […] The federal credits for home energy improvements (Sections 25C and 25D) ended for work completed after December 31, 2025. If your skylight was installed in 2025 or earlier, ask a tax professional about claiming it. A typical solar venting skylight costs $2,800–$4,500 installed.
 
 How long does skylight installation take? A single skylight installation typically takes one day. We complete the roof opening, framing, flashing, and interior trim in a single visit. Sun tunnels can often be installed in 4–6 hours. For multiple skylights or complex light shafts, we may need 2 days. We always verify weather conditions and will reschedule if rain is forecast.
 
-How much does a skylight cost installed in the Bay Area? Installed skylight costs in the Bay Area range from $1,200 for a sun tunnel to $4,500 for a solar-powered venting skylight. Fixed glass units typically run $1,800–$3,200 installed. These prices include the VELUX unit, engineered flashing kit, interior trim, and ROOF EXPRESS labor. After the 30% federal tax credit on qualifying solar models, your net cost can drop significantly — making skylights one of the best ROI upgrades for Bay Area homes.
+How much does a skylight cost installed in the Bay Area? Installed skylight costs in the Bay Area range from $1,200 for a sun tunnel to $4,500 for a solar-powered venting skylight. Fixed glass units typically run $1,800–$3,200 installed. These prices include the VELUX unit, engineered flashing kit, interior trim, and ROOF EXPRESS labor.
 
-Why choose VELUX over other skylight brands? VELUX is the world's largest skylight manufacturer and the only brand offering the No-Leak Triple Protection system with a 10-year installation warranty. Their solar-powered models qualify for the 30% federal tax credit, require no electrical wiring, and include a rain sensor that automatically closes the skylight at the first sign of precipitation.
+Why choose VELUX over other skylight brands? VELUX is the world's largest skylight manufacturer and the only brand offering the No-Leak Triple Protection system with a 10-year installation warranty. Their solar-powered models require no electrical wiring and include a rain sensor that automatically closes the skylight at the first sign of precipitation.
 
 Do skylights add value to a Bay Area home? […] Skylights are among the highest-ROI home improvements, with Bay Area homes featuring properly installed skylights selling for 5–10% more than comparable properties without natural daylighting. Beyond resale value, skylights reduce artificial lighting costs by up to 50%, improve indoor air quality with venting models, and are highly desirable in San Francisco's competitive real estate market where natural light is a premium feature.
 
@@ -47075,7 +47069,7 @@ Since 2024
 
 Ready for natural light?
 
-VELUX skylight installation with 10-year No-Leak warranty. 30% federal tax credit on qualifying solar-powered models.
+VELUX skylight installation with 10-year No-Leak warranty.
 
 View All 104 Cities
 
