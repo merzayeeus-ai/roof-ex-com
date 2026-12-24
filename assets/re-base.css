@@ -225,19 +225,5 @@ header .group:focus-within > div.invisible { opacity: 1; visibility: visible; --
 /* City and service pages on phones and tablets: the label above the headline must not sit under the menu */
 @media (max-width:1023.98px){main>section:first-child.min-h-\[70vh\].py-24,main>section:first-child.bg-brandNavy:is(.py-20,.py-28,.py-32){padding-top:8.75rem}}
 @media (min-width:640px) and (max-width:1023.98px){main>section:first-child.min-h-\[70vh\].py-24,main>section:first-child.bg-brandNavy:is(.py-20,.py-28,.py-32){padding-top:9.75rem}}
-/* Home on phones: reviews and job photos right after the certifications, long sections folded */
-@media (max-width:767.98px){
-  main:has(>[data-testid="section-home-recent-projects"]){display:flex;flex-direction:column}
-  main:has(>[data-testid="section-home-recent-projects"])>*{order:3;flex:none;width:100%}
-  main:has(>[data-testid="section-home-recent-projects"])>section:nth-of-type(-n+2){order:0}
-  main>[data-testid="section-home-recent-projects"]~[data-testid="section-project-photos"]{order:2}
-  main:has(>[data-testid="section-home-recent-projects"])>[data-testid="section-testimonials"]{order:1}
-  .re-fold{max-height:44rem;overflow:hidden!important;position:relative}
-  .re-more{position:absolute;left:0;right:0;bottom:0;z-index:20;display:flex;justify-content:center;padding:6rem 1rem 1.5rem;background:linear-gradient(to bottom,rgba(255,255,255,0),#fff 62%);pointer-events:none}
-  [data-testid="section-roof-decision"]>.re-more{background:linear-gradient(to bottom,rgba(10,34,56,0),#0a2238 62%)}
-  .re-more button{pointer-events:auto;min-height:3rem;padding:0 1.75rem;border:0;border-radius:999px;background:#123f63;color:#fff;font:inherit;font-weight:800;font-size:.95rem}
-  [data-testid="section-roof-decision"]>.re-more button{background:#fff;color:#123f63}
-  .re-more button:focus-visible{outline:3px solid #ff7a45;outline-offset:3px}
-}
-/* Phones: the browser skips the layout of sections far below the screen until they come near (not on the home page, which folds its own) */
+/* Phones: the browser skips the layout of sections far below the screen until they come near (home sections manage this themselves) */
 @media (max-width:1023.98px){#root main:not(:has(>[data-testid="section-home-recent-projects"]))>section:nth-of-type(n+3):not(.cv-auto),#root footer{content-visibility:auto;contain-intrinsic-size:auto 1000px}}
