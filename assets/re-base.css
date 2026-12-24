@@ -239,3 +239,5 @@ header .group:focus-within > div.invisible { opacity: 1; visibility: visible; --
   [data-testid="section-roof-decision"]>.re-more button{background:#fff;color:#123f63}
   .re-more button:focus-visible{outline:3px solid #ff7a45;outline-offset:3px}
 }
+/* Phones: the browser skips the layout of sections far below the screen until they come near (not on the home page, which folds its own) */
+@media (max-width:1023.98px){#root main:not(:has(>[data-testid="section-home-recent-projects"]))>section:nth-of-type(n+3):not(.cv-auto),#root footer{content-visibility:auto;contain-intrinsic-size:auto 1000px}}
