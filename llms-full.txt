@@ -355,7 +355,7 @@ Billingsgate Ln · December 2026
 
 Altamount Dr · December 2026
 
-Dots are placed by neighbourhood and jobs show the street name only, never a house number, to protect our customers' privacy. Zoom with + / −, a double click or a pinch. Roads © OpenStreetMap contributors.
+Dots are placed by neighborhood and jobs show the street name only, never a house number, to protect our customers' privacy. Zoom with + / −, a double click or a pinch. Roads © OpenStreetMap contributors.
 
 View All 104 Cities
 
@@ -2215,7 +2215,7 @@ Installation & repair
 
 Field Notes
 
-The complete A-Z glossary of roofing terms, materials, and techniques. Your go-to reference for understanding every aspect of your roof.
+Real projects & expert tips
 
 Explore Field Notes
 
@@ -2693,7 +2693,7 @@ Choosing between asphalt shingle, tile, and metal roofing is one of the biggest 
 
 Asphalt Shingle Roofing — Costs & Lifespan
 
-Asphalt shingles dominate the Bay Area residential market for good reason. Architectural asphalt shingles—the most common modern option, sold as GAF Timberline HDZ, CertainTeed Landmark, and Owens Corning Duration—cost $5 to $9 per square foot installed in 2026, translating to $7,500 to $14,000 for a typical 1,500-square-foot roof. They weigh roughly 240 to 400 pounds per square (100 sq ft), which any standard residential roof structure handles without modification. Lifespan in the Bay Area averages 22 to 28 years for architectural shingles when properly ventilated, slightly less in heavy fog belt areas (Pacifica, Daly City, the Sunset). Class A fire-rated options are standard from all major manufacturers. The case for asphalt: lowest upfront cost, fastest installation (most jobs complete in 1 to 3 days), broadest contractor familiarity, and the easiest to repair or partially replace.
+Asphalt shingles dominate the Bay Area residential market for good reason. Architectural asphalt shingles—the most common modern option, sold as GAF Timberline HDZ, CertainTeed Landmark, and Owens Corning Duration—cost $5 to $9 per square foot installed in 2026, translating to $7,500 to $14,000 for a typical 1,500-square-foot roof. They weigh roughly 240 to 400 pounds per square (100 sq ft), which any standard residential roof structure handles without modification. Lifespan in the Bay Area averages 22 to 28 years for architectural shingles when properly ventilated, slightly less in heavy fog belt areas (Pacifica, Daly City, the Sunset). Class A fire-rated options are standard from all major manufacturers. The case for asphalt: lowest upfront cost, fastest installation (most jobs complete in 2 to 3 days), broadest contractor familiarity, and the easiest to repair or partially replace.
 
 Concrete & Clay Tile — Weight, Cost & Lifespan
 
@@ -7307,7 +7307,7 @@ Final Thought: Specialized Expertise with ROOF EXPRESS
 
 When you see the ROOF EXPRESS badge (featured as a durable metal field emblem and business cards), you are choosing a team that understands these exact materials and how to install them properly for the Daly City climate. We don't just "do roofs"; we provide specialized, marine-grade defense for your biggest asset.
 
-Ready to invest in a roof that can handle the fog? Contact ROOF EXPRESS for a free, localized material consultation and inspection. We'll help you build for longevity on the coast. Call (650) 666 5554... to secure your home.
+Ready to invest in a roof that can handle the fog? Contact ROOF EXPRESS for a free, localized material consultation and inspection. We'll help you build for longevity on the coast. Call (650) 666-5554 to secure your home.
 
 *Disclaimer: Specific material choices should always be made with a professional contractor after a thorough assessment of your home's structure and needs.*
 
@@ -25705,7 +25705,7 @@ Repeated leak repairs signal systemic failure—replacement becomes more cost-ef
 
 A sagging roof deck is a structural concern requiring immediate attention
 
-A typical replacement takes 3-4 days: Day 1 tear-off, Days 2-3 installation, Day 4 cleanup
+A typical replacement takes 2-3 days: Day 1 tear-off, Days 2-3 installation and cleanup
 
 Crews of 4-8 workers protect landscaping, vehicles, and pets throughout the process
 
@@ -37845,7 +37845,7 @@ Downtown is built around a six-sided plaza, an unusual street plan that leaves s
 
 A straightforward Class A architectural shingle with algae resistance and proper ventilation is the right roof for most Cotati homes. We do not oversell: where a roof has years left, we say so and repair it. Low-slope commercial roofs get welded single-ply membranes.
 
-[…] Next we send the HOA submittal if your community needs one, pull the permit. […]
+[…] Next we send the HOA submittal if your community needs one and pull the permit. […]
 
 Clean gutters after leaf fall and check downspouts for blockages. In spring, look for moss on shaded slopes and lifted shingles from winter storms. Every few years, have pipe flashings and sealants checked.
 
@@ -39211,7 +39211,7 @@ General Questions
 
 8 Questions
 
-We serve the entire San Francisco Bay Area including San Francisco, San Jose, Oakland, Palo Alto, Mountain View, Redwood City, Fremont, Hayward, Berkeley, San Mateo, and 30+ additional cities across the Peninsula, South Bay, East Bay, and coastal communities.
+We serve 104 cities across the San Francisco Bay Area and Sacramento & North Valley, including San Francisco, San Jose, Oakland, Palo Alto, Mountain View, Redwood City, Fremont, Hayward, Berkeley, San Mateo, Sacramento, Roseville and Napa.
 
 Are you licensed and insured?
 
@@ -39317,7 +39317,7 @@ Process & Timeline
 
 How long does a roof replacement take?
 
-Most residential roof replacements are completed in 1–3 days, depending on the size of your home and complexity of the roof. Commercial projects may take longer. We provide a specific timeline during the estimate phase and keep you updated throughout the process.
+Most residential roof replacements are completed in 2–3 days, depending on the size of your home and complexity of the roof. Commercial projects may take longer. We provide a specific timeline during the estimate phase and keep you updated throughout the process.
 
 Can I stay home during the roof replacement?
 
@@ -40347,7 +40347,7 @@ Does Placer County require a Class A roof in Granite Bay?
 
 How long does a large custom roof take to replace?
 
-Longer than a tract home. Longer than a tract home, because of the valleys and tile details. We give you a schedule with the written estimate. We give you a schedule with the written estimate.
+Longer than a tract home, because of the valleys and tile details. We give you a schedule with the written estimate.
 
 1
 
@@ -41115,7 +41115,7 @@ A 30-second video with sound. […]
 
 1 Our license. California license number 1072766.
 
-2 Our insurance. Over $2 million in liability cover.
+2 Our insurance. Over $2 million in liability coverage.
 
 3 Our promise. Terms in writing before work starts.
 
@@ -44541,7 +44541,7 @@ Source: https://roof-ex.com/roof-replacement
 
 Roof Replacement: 50-Year Material / 25-Year Workmanship Systems
 
-Complete tear-off and re-roof by Diamond Certified since 2024, GAF Certified Plus crews. Qualifying systems may include up to 50 years of manufacturer/material coverage plus a separate ROOF EXPRESS 25-year workmanship warranty, with terms documented in writing.
+Complete tear-off and re-roof by a Diamond Certified (since 2024), GAF Certified Plus contractor. Qualifying systems may include up to 50 years of manufacturer/material coverage plus a separate ROOF EXPRESS 25-year workmanship warranty, with terms documented in writing.
 
 Free Roof Inspection Call 650-666-5554
 
@@ -44695,7 +44695,7 @@ Check Options
 
 Replacement FAQ
 
-How long does a full roof replacement take? Most residential roof replacements are completed in 1–3 days, depending on the size of your home and complexity of the roof (multiple stories, steep pitch, skylights, etc.). We schedule your project with a dedicated crew and provide a specific timeline during the estimate phase. Larger homes or complex projects with multiple roof planes may take up to 5 days.
+How long does a full roof replacement take? Most residential roof replacements are completed in 2–3 days, depending on the size of your home and complexity of the roof (multiple stories, steep pitch, skylights, etc.). We schedule your project with a dedicated crew and provide a specific timeline during the estimate phase. Larger homes or complex projects with multiple roof planes may take up to 5 days.
 
 How much does a roof replacement cost in the Bay Area? A typical Bay Area roof replacement ranges from $12,000–$35,000 depending on roof size, pitch, material choice, and complexity. We provide a detailed line-item estimate after our free inspection. Financing up to $65,000 is available through Wisetack with no impact to your credit score. Premium designer shingles like GAF Grand Sequoia will be at the higher end, while standard architectural shingles offer excellent value.
 
@@ -48205,7 +48205,7 @@ Abu M. saw a Bay Area roofing industry plagued by missed deadlines, hidden fees,
 
 In 2017, with one truck and a crew that shared his vision, ROOF EXPRESS was born. The mission was simple: treat every homeowner's roof like a mission-critical project. […] No excuses. Just precision, transparency, and results.
 
-In its founding year, that approach earned ROOF EXPRESS Diamond Certified status, GAF Certified Plus, Owens Corning Preferred Contractor, and CertainTeed ShingleMaster PRO credentials — and the trust of thousands of Bay Area families.
+Over the years, that approach earned ROOF EXPRESS Diamond Certified status, GAF Certified Plus, Owens Corning Preferred Contractor, and CertainTeed ShingleMaster PRO credentials — and the trust of thousands of Bay Area families.
 
 What We Stand For
 
