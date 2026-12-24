@@ -222,8 +222,9 @@ header .group:focus-within > div.invisible { opacity: 1; visibility: visible; --
 [data-testid="text-midpage-cta-heading"]{color:#fff}
 @media (max-width:767.98px){#root>div.pb-24{padding-bottom:0}}
 .h-\[27\.5px\]{height:27.5px}.h-\[50px\]{height:50px}.h-\[58px\]{height:58px}@media (max-width:767.98px){.h-\[72px\]{height:72px}.h-\[79\.5px\]{height:79.5px}.h-\[165px\]{height:165px}}@media (min-width:768px){.md\:h-\[56\.75px\]{height:56.75px}.md\:h-\[90px\]{height:90px}.md\:h-\[122px\]{height:122px}}
-/* City service pages on phones: the label above the headline must not sit under the menu */
-@media (max-width:1023.98px){main>section:first-child.min-h-\[70vh\].py-24{padding-top:8.75rem}}
+/* City and service pages on phones and tablets: the label above the headline must not sit under the menu */
+@media (max-width:1023.98px){main>section:first-child.min-h-\[70vh\].py-24,main>section:first-child.bg-brandNavy:is(.py-20,.py-28,.py-32){padding-top:8.75rem}}
+@media (min-width:640px) and (max-width:1023.98px){main>section:first-child.min-h-\[70vh\].py-24,main>section:first-child.bg-brandNavy:is(.py-20,.py-28,.py-32){padding-top:9.75rem}}
 /* Home on phones: reviews and job photos right after the certifications, long sections folded */
 @media (max-width:767.98px){
   main:has(>[data-testid="section-home-recent-projects"]){display:flex;flex-direction:column}
