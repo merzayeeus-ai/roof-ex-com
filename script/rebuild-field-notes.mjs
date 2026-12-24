@@ -3543,14 +3543,48 @@ function keepPublishedSchema(before, after) {
   let used = false;
   return after.replace(PUBLISHED_SCHEMA, () => used ? "" : (used = true, kept));
 }
+// New or edited notes get the same business record as every other page: the shared nodes come from the static /blog page (#re-schema).
+var sharedSchemaNodes;
+async function withSharedBusinessSchema(filePath, html) {
+  const at = filePath.replace(/\\/g, "/").lastIndexOf("/blog/field-notes");
+  const own = html.match(/<script\b[^>]*\bid="field-notes-schema"[^>]*>([\s\S]*?)<\/script>/);
+  if (at < 0 || !own) return html;
+  const root = filePath.slice(0, at);
+  if (!sharedSchemaNodes) {
+    const source = (await readFile2(path2.join(root, "blog.html"), "utf8")).match(/<script\b[^>]*\bid="re-schema"[^>]*>([\s\S]*?)<\/script>/);
+    if (!source) throw new Error("blog.html has no #re-schema block to copy the business record from");
+    const ids = ["#localbusiness", "#cslb-license", "bay-area#location", "sacramento#location", "#website", "#logo"].map((id) => `https://roof-ex.com/${id}`);
+    const graph = JSON.parse(source[1])["@graph"];
+    sharedSchemaNodes = ids.map((id) => graph.find((node) => node["@id"] === id));
+    if (sharedSchemaNodes.some((node) => !node)) throw new Error("blog.html #re-schema is missing a shared business node");
+  }
+  const schema = JSON.parse(own[1]);
+  const shared = new Set(sharedSchemaNodes.map((node) => node["@id"]));
+  const rest = schema["@graph"].filter((node) => !shared.has(node["@id"]));
+  const article = rest.find((node) => node["@type"] === "BlogPosting");
+  const title = html.match(/<title>([^<]*)/)?.[1]?.replace(/&amp;/g, "&").replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"').trim();
+  for (const node of rest) {
+    if (node["@type"] !== "WebPage" && node["@type"] !== "CollectionPage") continue;
+    if (title) node.name = title;
+    node.inLanguage = "en-US";
+    if (article?.dateModified) node.dateModified = article.dateModified;
+  }
+  schema["@graph"] = [...sharedSchemaNodes, ...rest];
+  const route = filePath.slice(at).replace(/\\/g, "/").replace(/\.html$/, "");
+  const json = JSON.stringify(schema).replace(/</g, "\\u003c");
+  return html.replace(own[0], () => `<script type="application/ld+json" id="re-schema" data-seo-path="${route}">${json}</script><script type="application/json" id="re-schema-src" data-seo-path="${route}">${json}</script>`);
+}
 async function writeIfChanged(filePath, contents) {
+  let shared = false;
   try {
     const before = await readFile2(filePath, "utf8");
-    if (filePath.endsWith(".html")) contents = keepPublishedSchema(before, contents);
+    if (filePath.endsWith(".html")) contents = await withSharedBusinessSchema(filePath, keepPublishedSchema(before, contents));
+    shared = true;
     if (before.replace(/\r\n/g, "\n") === contents.replace(/\r\n/g, "\n")) return false;
   } catch (error) {
     if (error.code !== "ENOENT") throw error;
   }
+  if (!shared && filePath.endsWith(".html")) contents = await withSharedBusinessSchema(filePath, contents);
   await mkdir(path2.dirname(filePath), { recursive: true });
   const staged = `${filePath}.field-notes-${process.pid}.tmp`;
   await writeFile2(staged, contents);

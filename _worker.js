@@ -928,6 +928,9 @@ function designSwitch(request) {
   if (request.method !== "GET" && request.method !== "HEAD") return null;
   const url = new URL(request.url);
   const value = url.searchParams.get("design");
+  // The preview switch works on local and *.pages.dev hosts only; on the real site only "reset" is honoured.
+  const previewHost = isLocalHost(url.hostname) || url.hostname.endsWith(".pages.dev");
+  if (!previewHost && value !== "reset" && value !== "default") return null;
   if (!value || url.pathname.startsWith("/api/") || url.pathname.startsWith("/assets/")) return null;
   url.searchParams.delete("design");
   const secure = url.protocol === "https:" ? "; Secure" : "";
@@ -1170,6 +1173,8 @@ function validateQuote(raw) {
   v.consent_marketing_text = pick("consent_marketing_text", 1200);
   v.source = pick("source", 200).replace(/[^\w./\-:]/g, "");
   for (const k of ["utm_source", "utm_medium", "utm_campaign"]) v[k] = pick(k, 60).replace(/[^\w.\-]/g, "");
+  // Free text may end up in a spreadsheet export: never let a value start like a formula.
+  for (const k of ["street", "unit", "city", "details"]) v[k] = v[k].replace(/^[\s=+\-@]+/, "");
   v.region = regionOfZip(v.zip);
   return { value: v, errors };
 }
@@ -1276,6 +1281,8 @@ async function handleQuote(request, env, ctx) {
   }
   const turnstile = await verifyTurnstile(env, raw.turnstile_token, request, ref);
   if (!turnstile.ok) return noStoreJson({ ok: false, error: "Please confirm you're human and try again." }, 400, cors);
+  // No bot check configured on this host: say so instead of parking the request where nobody looks.
+  if (turnstile.hold === "turnstile_not_configured") return noStoreJson({ ok: false, error: `Our online form is not open yet. Please call ${PHONE_TEXT} — answered 24/7.` }, 503, cors);
   await rateLimited(kv, hash, "count");
   const now = Date.now();
   const lead = {
