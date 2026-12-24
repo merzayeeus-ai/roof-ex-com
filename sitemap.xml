@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://roof-ex.com</loc>
     <lastmod>2026-12-24</lastmod>
@@ -15,6 +15,14 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>About Us — Diamond Certified Bay Area Roofer | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-about-us.webp</video:thumbnail_loc>
+      <video:title>About ROOF EXPRESS</video:title>
+      <video:description>Hello, and welcome. Here's a little about Roof Express. Since 2017: Founded and led by Abu, owner and contractor. Two offices: San Francisco and Sacramento. One trade: Roofs, skylights and gutters.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/about-us.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/story</loc>
@@ -31,6 +39,14 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Customer Reviews | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-why-roof-express.webp</video:thumbnail_loc>
+      <video:title>Why homeowners choose us</video:title>
+      <video:description>There are many roofers to choose from. Here's what you get with us. Checked by others: Diamond Certified since 2024. Trained on the product: GAF Certified Plus. Protected: Over $2 million in liability insurance.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/why-roof-express.mp4</video:content_loc>
+      <video:duration>26</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/contact</loc>
@@ -39,6 +55,14 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Contact Us — Free Roofing Estimate Bay Area | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-contact-us.webp</video:thumbnail_loc>
+      <video:title>How to reach us</video:title>
+      <video:description>Need to reach us? There are a few easy ways. Call: (650) 666-5554, day and night. Send a photo: Text or WhatsApp works well. Come by, or book online: Monday to Saturday, 8 to 5.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/contact-us.mp4</video:content_loc>
+      <video:duration>29</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/methodology</loc>
@@ -55,6 +79,14 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Bay Area Roof Financing — $0 Down | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-financing.webp</video:thumbnail_loc>
+      <video:title>How roof financing works</video:title>
+      <video:description>A new roof doesn't have to be paid for all at once. Here's how financing works. Check your options: A soft check. No effect on your score. Compare offers: Up to $65,000, over 3 to 60 months. We build your roof: You pay over time.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/financing.mp4</video:content_loc>
+      <video:duration>39</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/gallery</loc>
@@ -103,6 +135,14 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>104 Cities We Serve: Bay Area &amp; Sacramento | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-where-we-work.webp</video:thumbnail_loc>
+      <video:title>Where we work</video:title>
+      <video:description>Do we work in your city? There's a good chance we do. Bay Area: 64 cities, from our San Francisco office. Sacramento, North Valley: 40 cities, from our Sacramento office. One number: For both offices, day and night.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/where-we-work.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/city-roofing-guides</loc>
@@ -135,6 +175,14 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>License &amp; Insurance — CSLB #1072766 | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-license-insurance.webp</video:thumbnail_loc>
+      <video:title>Our license and insurance</video:title>
+      <video:description>Letting someone work on your home takes trust. Here's how to check us. Our license: California license number 1072766. Our insurance: Over $2 million in liability cover. Our promise: Terms in writing before work starts.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/license-insurance.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/services</loc>
@@ -143,6 +191,14 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofing Services — Repair to Replacement | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-how-we-work.webp</video:thumbnail_loc>
+      <video:title>How we work, step by step</video:title>
+      <video:description>What happens after you call us? Here's the whole process. We look: We inspect the roof and take photos. We write it down: A free, itemized estimate. We do the work: Permit, roof, cleanup. We stand behind it: 25-year workmanship warranty on qualifying new roofs.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/how-we-work.mp4</video:content_loc>
+      <video:duration>35</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/residential</loc>
@@ -151,6 +207,14 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Residential Roofing — Shingle &amp; Tile Systems | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-how-we-work.webp</video:thumbnail_loc>
+      <video:title>How we work, step by step</video:title>
+      <video:description>What happens after you call us? Here's the whole process. We look: We inspect the roof and take photos. We write it down: A free, itemized estimate. We do the work: Permit, roof, cleanup. We stand behind it: 25-year workmanship warranty on qualifying new roofs.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/how-we-work.mp4</video:content_loc>
+      <video:duration>35</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/commercial</loc>
@@ -159,14 +223,38 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Commercial Roofing — TPO &amp; Flat Roof Systems | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-commercial.webp</video:thumbnail_loc>
+      <video:title>Roofs for businesses</video:title>
+      <video:description>A roof over a business has one extra job. The business has to stay open. Look first: We check drains, seams and edges. Plan the work: Around your hours and your people. Stand behind it: 25-year workmanship warranty.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/commercial.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/roof-inspection</loc>
     <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-inspection-checklist.webp</video:thumbnail_loc>
+      <video:title>Check your roof from the ground</video:title>
+      <video:description>You don't need a ladder to check your roof. Here's what to look for. From the street: Missing, lifted or uneven shingles. Along the edges: Sagging gutters and stained wood. Inside: Ceilings, walls and the attic.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/inspection-checklist.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/modified-bitumen</loc>
     <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-flat-roof-types.webp</video:thumbnail_loc>
+      <video:title>Two kinds of flat roof</video:title>
+      <video:description>Most flat roofs here are one of two kinds. Here's how they differ. TPO: A light sheet that reflects the sun. Modified bitumen: Tough. Good where people walk. Which one?: It depends how you use the roof.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/flat-roof-types.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/flat</loc>
@@ -175,6 +263,14 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Flat Roofing — TPO, Torch-Down &amp; Coatings | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-standing-water.webp</video:thumbnail_loc>
+      <video:title>Standing water on a flat roof</video:title>
+      <video:description>A puddle on a flat roof after rain is normal. A puddle two days later is not. The 48 hour rule: Still there after 2 days? Have it checked. Why it matters: Water is heavy, and it wears the roof. How it is fixed: Clear drains, or add slope.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/standing-water.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/roof-repair</loc>
@@ -183,6 +279,14 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roof Repair — Fast Leak Fixes, Same Day | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/tip-01-leak-spots-poster.webp</video:thumbnail_loc>
+      <video:title>5 Places a Roof Leaks First</video:title>
+      <video:description>59-second tip video: skylights, pipes and vents, flashing, gutters and flat roof drains are the places a roof commonly leaks first.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/tip-01-leak-spots-720p.mp4</video:content_loc>
+      <video:duration>59</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/roof-replacement</loc>
@@ -191,6 +295,14 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roof Replacement | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-new-roof-day-by-day.webp</video:thumbnail_loc>
+      <video:title>A new roof, day by day</video:title>
+      <video:description>A new roof sounds like a big project. For most homes, it takes us two to three days. Before we start: Your permit. In San Francisco, within 24 hours. Day one: Old roof off, wood checked. Day two and three: New roof on, site cleaned.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/new-roof-day-by-day.mp4</video:content_loc>
+      <video:duration>34</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/gutters</loc>
@@ -199,6 +311,14 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Gutter Installation — Seamless &amp; Copper | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-gutter-cleaning.webp</video:thumbnail_loc>
+      <video:title>When to clean your gutters</video:title>
+      <video:description>Clean gutters protect more than the gutter. Here's a simple schedule. Twice a year: Late fall and spring. More with trees: Three or four times under big trees. Watch the rain: Water should leave by the downspout.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/gutter-cleaning.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/skylights</loc>
@@ -207,6 +327,14 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Skylight Installation &amp; Repair | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-skylight-replace.webp</video:thumbnail_loc>
+      <video:title>Skylight: repair or replace?</video:title>
+      <video:description>Should you repair an old skylight, or replace it? Age is a good place to start. Under 15 years: One small problem? Repair it. Over 20 years: Think about a new one. New roof coming?: Do both at the same time.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/skylight-replace.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/emergency</loc>
@@ -215,6 +343,14 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Emergency Roof Repair | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-emergency-help.webp</video:thumbnail_loc>
+      <video:title>Roof leaking right now?</video:title>
+      <video:description>Is water coming in right now? Take a breath. Here's what to do. Stay safe: Water near lights? Power off to that area. Catch the water: Bucket down, move what you can. Call us: 2 hours Bay Area. 6 hours Sacramento area.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/emergency-help.mp4</video:content_loc>
+      <video:duration>35</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/roofing-glossary</loc>
@@ -751,6 +887,14 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Roof Repair Vs Replacement | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-repair-or-replace.webp</video:thumbnail_loc>
+      <video:title>Repair or replace?</video:title>
+      <video:description>Repair it, or replace it? Three questions make the answer clearer. How old is it?: Under 15 years, repair often makes sense. How much is damaged?: One spot, or many areas? What does it cost?: Compare it with one third of a new roof.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/repair-or-replace.mp4</video:content_loc>
+      <video:duration>34</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/san-francisco-roofing-permits</loc>
@@ -767,6 +911,14 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Roof Inspection Checklist Bay Area | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-inspection-checklist.webp</video:thumbnail_loc>
+      <video:title>Check your roof from the ground</video:title>
+      <video:description>You don't need a ladder to check your roof. Here's what to look for. From the street: Missing, lifted or uneven shingles. Along the edges: Sagging gutters and stained wood. Inside: Ceilings, walls and the attic.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/inspection-checklist.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/signs-you-need-roof-replacement-bay-area</loc>
@@ -775,6 +927,14 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Signs You Need Roof Replacement Bay Area | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-signs-new-roof.webp</video:thumbnail_loc>
+      <video:title>Signs you may need a new roof</video:title>
+      <video:description>How do you know a roof is near the end? You can see most of the signs from the ground. Age: Many shingle roofs here last 20 to 30 years. Curling shingles: Edges that lift, crack or go missing. Leaks that return: One repair after another.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/signs-new-roof.mp4</video:content_loc>
+      <video:duration>34</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/roof-ventilation-guide-ridge-soffit</loc>
@@ -783,6 +943,14 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Roof Ventilation Guide Ridge Soffit | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-attic-ventilation.webp</video:thumbnail_loc>
+      <video:title>Why your attic needs air</video:title>
+      <video:description>A roof needs to breathe. Here's why air in the attic matters. Air comes in low: Through vents under the eaves. Warm air goes out high: Through vents near the ridge. Why it matters: Trapped heat ages shingles from below.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/attic-ventilation.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/ice-and-water-shield-california-guide</loc>
@@ -799,6 +967,14 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Chimney Flashing Repair Guide | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-chimney-leaks.webp</video:thumbnail_loc>
+      <video:title>Why chimneys leak</video:title>
+      <video:description>The chimney is one of the most common places for a roof to leak. Here's why. Two layers of metal: Step flashing and counter flashing. Small gaps: Metal lifts and sealant dries out. What you can see: Stains near the chimney, inside.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/chimney-leaks.mp4</video:content_loc>
+      <video:duration>34</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/valley-flashing-open-vs-closed</loc>
@@ -807,6 +983,14 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Valley Flashing Open Vs Closed | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-roof-valleys.webp</video:thumbnail_loc>
+      <video:title>Roof valleys, explained</video:title>
+      <video:description>Where two slopes of a roof meet, you get a valley. It carries more water than any other part. Open valley: Metal you can see. Drains well. Closed valley: Shingles cover the metal. Keep it clear: Leaves hold water in the valley.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/roof-valleys.mp4</video:content_loc>
+      <video:duration>34</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/attic-mold-roof-leak-ventilation</loc>
@@ -815,6 +999,14 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Attic Mold Roof Leak Ventilation | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-attic-mold.webp</video:thumbnail_loc>
+      <video:title>Mold in the attic: leak or damp air?</video:title>
+      <video:description>Mold in the attic usually has one of two causes. Where it grows gives you a clue. One spot: Near a pipe or chimney, think leak. Everywhere: Spread out, think damp air. Check the fans: Bath fans must vent outside.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/attic-mold.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/how-long-does-a-roof-last-california</loc>
@@ -823,6 +1015,14 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>How Long Does A Roof Last California | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-roof-lifespan.webp</video:thumbnail_loc>
+      <video:title>How long does a roof last?</video:title>
+      <video:description>How long should a roof last in California? It depends what it's made of. Shingles: Architectural shingles: about 25 to 30 years. Tile: 50 years or more. The layer below, less. Metal: About 40 to 60 years.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/roof-lifespan.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/best-time-of-year-roof-replacement-bay-area</loc>
@@ -831,6 +1031,14 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Best Time Of Year Roof Replacement Bay Area | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-best-season.webp</video:thumbnail_loc>
+      <video:title>The best time for a new roof</video:title>
+      <video:description>When is the best time to replace a roof in the Bay Area? May and June: Mild, dry, and less busy than summer. September, October: A second good window before the rain. Winter: Possible, between storms.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/best-season.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/emergency-roof-tarping-guide</loc>
@@ -839,6 +1047,14 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Emergency Roof Tarping Guide | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-storm-damage.webp</video:thumbnail_loc>
+      <video:title>After a storm: what to do first</video:title>
+      <video:description>A storm has damaged your roof. Here's what to do first. Stay off the roof: Wet and windy roofs are dangerous. Take photos: Before anything is moved or repaired. Get it covered: A tarp slows the water down.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/storm-damage.mp4</video:content_loc>
+      <video:duration>29</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/flat-roof-ponding-water-fix</loc>
@@ -847,6 +1063,14 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Flat Roof Ponding Water Fix | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-standing-water.webp</video:thumbnail_loc>
+      <video:title>Standing water on a flat roof</video:title>
+      <video:description>A puddle on a flat roof after rain is normal. A puddle two days later is not. The 48 hour rule: Still there after 2 days? Have it checked. Why it matters: Water is heavy, and it wears the roof. How it is fixed: Clear drains, or add slope.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/standing-water.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/flat-roof-drainage-scupper-vs-internal-drain</loc>
@@ -863,6 +1087,14 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Gutter Cleaning Schedule Bay Area | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-gutter-cleaning.webp</video:thumbnail_loc>
+      <video:title>When to clean your gutters</video:title>
+      <video:description>Clean gutters protect more than the gutter. Here's a simple schedule. Twice a year: Late fall and spring. More with trees: Three or four times under big trees. Watch the rain: Water should leave by the downspout.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/gutter-cleaning.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/skylight-condensation-fogging-fixes</loc>
@@ -871,6 +1103,14 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Skylight Condensation Fogging Fixes | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-foggy-skylight.webp</video:thumbnail_loc>
+      <video:title>Skylight foggy or dripping?</video:title>
+      <video:description>Water on a skylight isn't always a leak. Look closely at where it is. On the inside: Often damp air from the room. Between the panes: The seal has failed. Around the frame: That can be a real leak.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/foggy-skylight.mp4</video:content_loc>
+      <video:duration>33</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/skylight-installation-cost-factors</loc>
@@ -887,6 +1127,14 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Gutter Guards Pros Cons Bay Area | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-gutter-guards.webp</video:thumbnail_loc>
+      <video:title>Are gutter guards worth it?</video:title>
+      <video:description>Gutter guards can save a lot of cleaning. But they're not all the same. Fine metal mesh: Keeps out leaves and small debris. Skip the foam: It traps dirt and breaks down. Still check them: Guards need less care, not none.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/gutter-guards.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/downspout-drainage-solutions-bay-area</loc>
@@ -895,6 +1143,14 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Downspout Drainage Solutions Bay Area | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-downspouts.webp</video:thumbnail_loc>
+      <video:title>Where should roof water go?</video:title>
+      <video:description>Your roof sheds a lot of water. Where it lands matters. Away from the house: About 4 to 6 feet from the wall. Enough of them: About one for every 20 to 30 feet of gutter. Look after rain: Puddles by the wall are a warning.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/downspouts.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/skylight-repair-vs-replacement</loc>
@@ -903,6 +1159,14 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Skylight Repair Vs Replacement | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-skylight-replace.webp</video:thumbnail_loc>
+      <video:title>Skylight: repair or replace?</video:title>
+      <video:description>Should you repair an old skylight, or replace it? Age is a good place to start. Under 15 years: One small problem? Repair it. Over 20 years: Think about a new one. New roof coming?: Do both at the same time.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/skylight-replace.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/velux-skylight-flashing-kit-guide</loc>
@@ -919,6 +1183,14 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Flat Roof Tpo Vs Modified Bitumen | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-flat-roof-types.webp</video:thumbnail_loc>
+      <video:title>Two kinds of flat roof</video:title>
+      <video:description>Most flat roofs here are one of two kinds. Here's how they differ. TPO: A light sheet that reflects the sun. Modified bitumen: Tough. Good where people walk. Which one?: It depends how you use the roof.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/flat-roof-types.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/flat-roof-coatings-silicone-vs-acrylic</loc>
@@ -927,6 +1199,14 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Flat Roof Coatings Silicone Vs Acrylic | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-roof-coatings.webp</video:thumbnail_loc>
+      <video:title>Can a coating save a flat roof?</video:title>
+      <video:description>A coating can give a flat roof extra years. But only if the roof is still sound. Good roof first: A coating won't fix a failed one. Silicone: The choice where water stands. Acrylic: Costs less. Needs good drainage.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/roof-coatings.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/roof-flashing-guide</loc>
@@ -935,6 +1215,14 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Roof Flashing Guide | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-what-is-flashing.webp</video:thumbnail_loc>
+      <video:title>What is roof flashing?</video:title>
+      <video:description>You may hear your roofer say the word flashing. Here's what it means. Thin metal: It covers the joints in your roof. Where it goes: Walls, chimneys, skylights, valleys, edges. Why it matters: Most leaks start at a joint.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/what-is-flashing.mp4</video:content_loc>
+      <video:duration>29</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/how-to-find-roof-leak</loc>
@@ -943,6 +1231,14 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>How To Find Roof Leak | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-find-roof-leak.webp</video:thumbnail_loc>
+      <video:title>How to trace a roof leak</video:title>
+      <video:description>A stain on the ceiling rarely sits right under the leak. Here's how to trace it. Start at the stain: Note where it is and when it appeared. Think uphill: Water runs down before it drips. Check the joints: Chimneys, skylights, pipes and walls.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/find-roof-leak.mp4</video:content_loc>
+      <video:duration>37</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/roof-repair-in-rainy-season-bay-area</loc>
@@ -951,6 +1247,14 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Roof Repair In Rainy Season Bay Area | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-rainy-season-repair.webp</video:thumbnail_loc>
+      <video:title>Can a roof be repaired in winter?</video:title>
+      <video:description>Your roof leaks, and it's the rainy season. Do you have to wait for spring? Usually not: Many repairs fit between storms. A tarp buys time: It covers the leak until it dries out. Some work can wait: Coatings need dry, warm days.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/rainy-season-repair.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/gutter-sizing-slope-guide</loc>
@@ -959,6 +1263,14 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Gutter Sizing &amp; Slope Guide | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-gutter-size.webp</video:thumbnail_loc>
+      <video:title>What size gutters do you need?</video:title>
+      <video:description>There's no single gutter size that fits every house. Here's what decides it. The roof area: More roof means more water. The rainfall: Heavy local rain counts. The way out: Slope and downspouts carry it off.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/gutter-size.mp4</video:content_loc>
+      <video:duration>29</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/bay-area-roof-maintenance-checklist</loc>
@@ -967,6 +1279,14 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Bay Area Roof Maintenance Checklist | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-fall-checklist.webp</video:thumbnail_loc>
+      <video:title>Get your roof ready for rain</video:title>
+      <video:description>Before the first big rain, take ten minutes for your roof. You can do it from the ground. Gutters: Have them cleaned before the season. Trees: Keep branches about 10 feet away. Attic: Look for stains after a storm.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/fall-checklist.mp4</video:content_loc>
+      <video:duration>32</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/best-roofing-materials-coastal-cities</loc>
@@ -975,6 +1295,14 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Best Roofing Materials Coastal Cities | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-coastal-roofs.webp</video:thumbnail_loc>
+      <video:title>Roofs near the ocean</video:title>
+      <video:description>Fog, salt, and wind. A roof near the ocean has a harder life. Dark streaks: Algae likes damp, foggy places. Salt air: It wears metal parts faster. The layer below: Good underlayment is your backup.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/coastal-roofs.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/best-roofing-materials-bay-area</loc>
@@ -983,6 +1311,14 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Best Roofing Materials Bay Area | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-best-materials.webp</video:thumbnail_loc>
+      <video:title>Shingle, tile or metal?</video:title>
+      <video:description>Shingle, tile, or metal? Each one is right for somebody. Shingle: The best value up front. Tile: Lasts a long time. Heavy. Metal: Light, long lasting, costs more.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/best-materials.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/how-to-read-roofing-estimate</loc>
@@ -991,6 +1327,14 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>How To Read Roofing Estimate | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-read-estimate.webp</video:thumbnail_loc>
+      <video:title>How to read a roofing estimate</video:title>
+      <video:description>Two roofing estimates can look alike, and mean very different things. Here's what to compare. The materials: Brand, product and quantity. The work: Tear-off, flashing, permit, cleanup. The warranty: Who covers what, and for how long.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/read-estimate.mp4</video:content_loc>
+      <video:duration>29</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/insurance-roof-claim-guide</loc>
@@ -999,6 +1343,14 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Insurance Roof Claim Guide | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-insurance-claim.webp</video:thumbnail_loc>
+      <video:title>Roof damage and your insurance</video:title>
+      <video:description>If a storm damages your roof, good records make a claim easier. Write it down: What happened, and on what date. Take many photos: Inside and out, near and far. Get an estimate: An itemized one helps you compare.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/insurance-claim.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/california-cool-roof-requirements</loc>
@@ -1007,6 +1359,14 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>California Cool Roof Requirements | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-cool-roofs.webp</video:thumbnail_loc>
+      <video:title>What is a cool roof?</video:title>
+      <video:description>In California, you may hear the words cool roof. Here's what they mean. It reflects the sun: So less heat gets into the house. It can be dark: Cool shingles come in dark colors. Rules may apply: It depends on your area and project.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/cool-roofs.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes-asphalt-shingles</loc>
@@ -1031,6 +1391,14 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Field Notes Roof Flashing | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-what-is-flashing.webp</video:thumbnail_loc>
+      <video:title>What is roof flashing?</video:title>
+      <video:description>You may hear your roofer say the word flashing. Here's what it means. Thin metal: It covers the joints in your roof. Where it goes: Walls, chimneys, skylights, valleys, edges. Why it matters: Most leaks start at a joint.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/what-is-flashing.mp4</video:content_loc>
+      <video:duration>29</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes-roof-ventilation</loc>
@@ -1039,6 +1407,14 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Field Notes Roof Ventilation | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-attic-ventilation.webp</video:thumbnail_loc>
+      <video:title>Why your attic needs air</video:title>
+      <video:description>A roof needs to breathe. Here's why air in the attic matters. Air comes in low: Through vents under the eaves. Warm air goes out high: Through vents near the ridge. Why it matters: Trapped heat ages shingles from below.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/attic-ventilation.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes-roof-permits-bay-area</loc>
@@ -1071,6 +1447,14 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>How To Choose Roofing Contractor Bay Area | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-choose-roofer.webp</video:thumbnail_loc>
+      <video:title>How to choose a roofer</video:title>
+      <video:description>Choosing a roofer? Check these three things before you sign. And yes, check them for us too. The license: Look it up at the state license board. The insurance: Liability and workers' compensation. The contract: Written scope, price and warranty.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/choose-roofer.mp4</video:content_loc>
+      <video:duration>33</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/asphalt-vs-tile-vs-metal-bay-area</loc>
@@ -1079,6 +1463,14 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Asphalt Vs Tile Vs Metal Bay Area | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-best-materials.webp</video:thumbnail_loc>
+      <video:title>Shingle, tile or metal?</video:title>
+      <video:description>Shingle, tile, or metal? Each one is right for somebody. Shingle: The best value up front. Tile: Lasts a long time. Heavy. Metal: Light, long lasting, costs more.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/best-materials.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/gaf-vs-certainteed-vs-owens-corning</loc>
@@ -1095,6 +1487,14 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Spring 2026 Roof Inspection Checklist | ROOF EXPRESS®</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-spring-checklist.webp</video:thumbnail_loc>
+      <video:title>After winter: a quick roof check</video:title>
+      <video:description>Winter is hard on a roof. When the weather clears, take a quick look. Look for movement: Shingles or metal that shifted in the wind. Look for debris: Branches and leaves left behind. Look for stains: New marks on ceilings and walls.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/spring-checklist.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/roof-replacement-cost-atherton</loc>
