@@ -21,7 +21,7 @@ body{overflow-x:clip}
 input:focus-visible,select:focus-visible,textarea:focus-visible{outline-offset:0}
 html{scroll-padding-top:6rem;scroll-padding-bottom:5.5rem}
 
-/* header: its transparent padding must not block the top strip underneath */
+/* header: its transparent padding must not block the page underneath */
 #main-header{pointer-events:none}
 #main-header>*{pointer-events:auto}
 
@@ -40,17 +40,7 @@ html{scroll-padding-top:6rem;scroll-padding-bottom:5.5rem}
 .re-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 /* ---- top strip: emergency line + region links (absolute, so no layout shift) ---- */
-.re-top{position:absolute;top:0;left:0;right:0;z-index:40;height:2rem;display:flex;align-items:center;justify-content:center;gap:.5rem 1.25rem;padding:0 .75rem;
   background:var(--re-ink-2);color:#ced3d7;font:500 .8125rem/1 Inter,system-ui,sans-serif;white-space:nowrap;overflow:hidden}
-.re-top a{color:#fff;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;min-height:2rem;padding:0 .15rem}
-.re-top a:hover{text-decoration:underline;text-underline-offset:.2em;text-decoration-color:#ff7a45}
-.re-top b{color:#fff;font-weight:700}
-.re-top__dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#3ccf7a;box-shadow:0 0 0 3px rgba(60,207,122,.2);margin-right:.45rem;vertical-align:.05em}
-.re-top__regions{display:inline-flex;align-items:center;gap:.35rem;padding-left:1rem;border-left:1px solid rgba(255,255,255,.18)}
-.re-top__regions span{opacity:.6}
-.re-top__lg{display:inline}
-@media (max-width:767px){.re-top__lg{display:none}.re-top{justify-content:space-between;gap:.5rem}.re-top__regions{padding-left:.6rem}}
-@media (max-width:479px){.re-top__msg b{display:none}.re-top__msg::after{content:"24/7";color:#fff;font-weight:700}}
 
 /* ---- contact dock ---- */
 .re-dock{position:fixed;z-index:60;display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:.5rem;left:0;right:0;bottom:0;
@@ -232,3 +222,19 @@ header .group:focus-within > div.invisible { opacity: 1; visibility: visible; --
 [data-testid="text-midpage-cta-heading"]{color:#fff}
 @media (max-width:767.98px){#root>div.pb-24{padding-bottom:0}}
 .h-\[27\.5px\]{height:27.5px}.h-\[50px\]{height:50px}.h-\[58px\]{height:58px}@media (max-width:767.98px){.h-\[72px\]{height:72px}.h-\[79\.5px\]{height:79.5px}.h-\[165px\]{height:165px}}@media (min-width:768px){.md\:h-\[56\.75px\]{height:56.75px}.md\:h-\[90px\]{height:90px}.md\:h-\[122px\]{height:122px}}
+/* City service pages on phones: the label above the headline must not sit under the menu */
+@media (max-width:1023.98px){main>section:first-child.min-h-\[70vh\].py-24{padding-top:8.75rem}}
+/* Home on phones: reviews and job photos right after the certifications, long sections folded */
+@media (max-width:767.98px){
+  main:has(>[data-testid="section-home-recent-projects"]){display:flex;flex-direction:column}
+  main:has(>[data-testid="section-home-recent-projects"])>*{order:3;flex:none;width:100%}
+  main:has(>[data-testid="section-home-recent-projects"])>section:nth-of-type(-n+2){order:0}
+  main>[data-testid="section-home-recent-projects"]~[data-testid="section-project-photos"]{order:2}
+  main:has(>[data-testid="section-home-recent-projects"])>[data-testid="section-testimonials"]{order:1}
+  .re-fold{max-height:44rem;overflow:hidden!important;position:relative}
+  .re-more{position:absolute;left:0;right:0;bottom:0;z-index:20;display:flex;justify-content:center;padding:6rem 1rem 1.5rem;background:linear-gradient(to bottom,rgba(255,255,255,0),#fff 62%);pointer-events:none}
+  [data-testid="section-roof-decision"]>.re-more{background:linear-gradient(to bottom,rgba(10,34,56,0),#0a2238 62%)}
+  .re-more button{pointer-events:auto;min-height:3rem;padding:0 1.75rem;border:0;border-radius:999px;background:#123f63;color:#fff;font:inherit;font-weight:800;font-size:.95rem}
+  [data-testid="section-roof-decision"]>.re-more button{background:#fff;color:#123f63}
+  .re-more button:focus-visible{outline:3px solid #ff7a45;outline-offset:3px}
+}

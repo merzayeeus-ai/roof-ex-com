@@ -83,16 +83,8 @@
     if (Object.keys(utm).length) sessionStorage.setItem('re_utm', JSON.stringify(utm));
   } catch (e) { /* storage blocked */ }
 
-  /* ---------- 1. top strip + 2. dock (siblings of #root: safe before hydration) ---------- */
+  /* ---------- 1. dock (sibling of #root: safe before hydration) ---------- */
   function mountChrome() {
-    if (!$('.re-top')) {
-      d.body.insertBefore(el(
-        '<div class="re-top" role="region" aria-label="Emergency line and service regions">' +
-        '<span class="re-top__msg"><span class="re-top__dot" aria-hidden="true"></span><b>Roof leaking?</b><span class="re-top__lg">&nbsp;Call 24/7 — phones answered day and night</span></span>' +
-        '<a href="tel:' + TEL + '" data-re-track="top">' + TEL_TXT + '</a>' +
-        '<nav class="re-top__regions" aria-label="Service regions"><a href="/bay-area">Bay Area</a><span aria-hidden="true">·</span><a href="/sacramento">Sacramento</a></nav>' +
-        '</div>'), d.body.firstChild);
-    }
     if (!$('.re-dock')) {
       d.body.appendChild(el(
         '<nav class="re-dock" aria-label="Contact ROOF EXPRESS">' +
@@ -487,12 +479,29 @@
     items.forEach(function (n) { n.classList.add('re-reveal'); io.observe(n); });
   }
 
+  /* ---------- 5. home on phones: long sections start folded; the text stays in the page ---------- */
+  var FOLD = ['section[data-testid="section-roof-decision"]', '#why-roof-matters', 'section[data-testid="section-service-areas-preview"]', 'section[data-testid="section-home-recent-projects"]', 'section[data-testid="section-blog-preview"]', '#process + section'];
+  function foldHome() {
+    if (location.pathname !== '/' || !w.matchMedia('(max-width: 767px)').matches) return;
+    FOLD.forEach(function (sel) {
+      var s = $('#root ' + sel); if (!s || s.querySelector('.re-more')) return;
+      var h = s.querySelector('h2'), name = h ? h.textContent.trim() : '';
+      var b = el('<div class="re-more"><button type="button">Show more</button></div>'), btn = b.firstChild;
+      btn.setAttribute('aria-label', 'Show more: ' + name);
+      function open() { s.classList.remove('re-fold'); b.remove(); }
+      btn.addEventListener('click', function () { open(); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); } });
+      s.addEventListener('focusin', function (e) { if (!b.contains(e.target) && s.classList.contains('re-fold') && e.target.getBoundingClientRect().bottom > b.getBoundingClientRect().top) open(); });
+      s.classList.add('re-fold'); s.appendChild(b);
+      if (location.hash && s.querySelector(':scope ' + '[id="' + location.hash.slice(1).replace(/[^\w-]/g, '') + '"]')) open();
+    });
+  }
+
   /* ---------- boot ---------- */
   function boot() {
     var host = d.querySelector('[data-re-quote-inline]');
     if (host && !host.closest('#root')) { inlineHost = host; buildDialog(); show(0, false); openedAt = 0; }
     mountChrome();
-    afterHydration(function () { lazyElfsight(); speculation(); reveal(); });
+    afterHydration(function () { lazyElfsight(); speculation(); reveal(); foldHome(); });
   }
   if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', boot, { once: true }); else boot();
 })();
