@@ -83,22 +83,6 @@
     if (Object.keys(utm).length) sessionStorage.setItem('re_utm', JSON.stringify(utm));
   } catch (e) { /* storage blocked */ }
 
-  /* ---------- 1. dock (sibling of #root: safe before hydration) ---------- */
-  function mountChrome() {
-    if (!$('.re-dock')) {
-      d.body.appendChild(el(
-        '<nav class="re-dock" aria-label="Contact ROOF EXPRESS">' +
-        '<a class="re-dock__call" href="tel:' + TEL + '" data-re-track="dock">' + ico('phone') + '<span>Call 24/7</span><span class="re-dock__num">&nbsp;' + TEL_TXT + '</span></a>' +
-        '<a class="re-dock__text" href="sms:' + TEL + '" data-re-track="dock">' + ico('text') + '<span>Text</span></a>' +
-        '<a class="re-dock__quote" href="' + JOBBER + '" target="_blank" rel="noopener noreferrer" data-re-quote="dock">' + ico('doc') + '<span>Free quote</span></a>' +
-        '</nav>'));
-      de.classList.add('re-has-dock'); // desktop only; on phones the site's own CALL NOW / WHATSAPP / QUOTE bar stays
-    }
-    var on = false;
-    function onScroll() { var s = w.scrollY > 480; if (s !== on) { on = s; de.classList.toggle('re-scrolled', s); } }
-    w.addEventListener('scroll', onScroll, { passive: true }); onScroll();
-  }
-
   /* ---------- 3. quote dialog ---------- */
   var SERVICES = [
     ['leak', 'Active leak', 'Water coming in now', 1], ['repair', 'Roof repair', 'Damage or a past leak'],
@@ -500,7 +484,6 @@
   function boot() {
     var host = d.querySelector('[data-re-quote-inline]');
     if (host && !host.closest('#root')) { inlineHost = host; buildDialog(); show(0, false); openedAt = 0; }
-    mountChrome();
     afterHydration(function () { lazyElfsight(); speculation(); reveal(); foldHome(); });
   }
   if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', boot, { once: true }); else boot();
