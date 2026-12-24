@@ -1944,6 +1944,13 @@ async function fetchVideo(request, assets) {
   return new Response(bytes.slice(start, end + 1), { status: 206, headers });
 }
 
+// Old or cut-off Field Note addresses that Google still visits.
+var MOVED_FIELD_NOTES = Object.assign(Object.create(null), {
+  "what-is-el-nio-bay-area-rain-roof-guide": "/blog/field-notes/el-ni-o-in-san-francisco-the-bay-area",
+  "0-down-": "/blog/field-notes/0-down-roofing-in-the-bay-area",
+  "asphalt-": "/blog/field-notes"
+});
+
 var worker = {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -1970,6 +1977,8 @@ var worker = {
           const posts = (await readFieldNotesAsset(request, bindings.ASSETS, true)).posts;
           post = posts.find((item) => item.id === identifier || item.slug === identifier);
         }
+        const movedNote = MOVED_FIELD_NOTES[identifier];
+        if (!post && movedNote) return Response.redirect(new URL(movedNote, url).href, 301);
         if (!post) {
           return new Response('<!doctype html><html lang="en"><meta charset="utf-8"><meta name="robots" content="noindex"><title>Field Note not found | ROOF EXPRESS</title><h1>Field Note not found</h1><p><a href="/blog/field-notes">Browse published Field Notes</a></p></html>', {
             status: 404,
