@@ -2032,7 +2032,7 @@ function factsBlock(cities) {
     `- Phone: ${PUBLIC_SITE_CONFIG.phone}, the only number, also for emergencies; answered 24/7`,
     "- San Francisco office: 58 West Portal Avenue, San Francisco, CA 94127",
     "- Sacramento office: 2180 Harvard St, Suite 147, Sacramento, CA 95815",
-    "- Office hours: Monday–Friday, 8 AM–5 PM",
+    "- Office hours: Monday–Saturday, 8 AM–5 PM",
     "- Emergency response: crews on site within 2 hours in the Bay Area and within 6 hours in Sacramento & North Valley",
     "- Certifications: GAF Certified Plus, Owens Corning Preferred Contractor, CertainTeed ShingleMaster PRO, Diamond Certified (since July 2024), BBB Accredited, A+ (since February 2024)",
     "- Reviews: 4.9 stars on Google (December 2026); see https://roof-ex.com/reviews for links to the live profiles",
@@ -2271,7 +2271,7 @@ function ref(id) {
 function openingHours() {
   return [{
     "@type": "OpeningHoursSpecification",
-    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
     opens: "08:00",
     closes: "17:00"
   }];

@@ -95,7 +95,7 @@
   var STEP_NAMES = ['What do you need?', 'Where is the property?', 'How should we reach you?'];
   var CONSENT_A = 'I agree that ROOF EXPRESS® may contact me about this request by phone call, text message or email at the number and email I entered. Messages may be sent using automated technology. Msg frequency varies; msg & data rates may apply. Reply STOP to opt out, HELP for help.';
   var CONSENT_B = '(Optional) Also send me occasional roof-care tips and offers from ROOF EXPRESS® by text and email. Consent is not a condition of any purchase. Reply STOP or click unsubscribe anytime.';
-  var NEXT_STEPS = [['Submit your request', 'About 2 minutes.'], ['We call you back', 'Phones answered 24/7. Office Mon–Fri 8–5.'],
+  var NEXT_STEPS = [['Submit your request', 'About 2 minutes.'], ['We call you back', 'Phones answered 24/7. Office Mon–Sat 8–5.'],
     ['On-site inspection', 'Then you get a written estimate.'], ['Work starts', 'On the date we agree.']];
   var inlineHost = null, dlg, form, steps, cur = 0, openedAt = 0, sending = false, lastTrigger = null, tsWidget = null;
 
@@ -364,7 +364,7 @@
         ? '<p class="re-q__urgent">Water coming in now? Call now: <a href="tel:' + TEL + '">' + TEL_TXT + '</a> — ' + promise(data.region) + '.</p>' +
           '<p style="margin-top:.75rem"><a class="re-q__btn re-q__btn--pri" href="tel:' + TEL + '" data-re-track="success">' + ico('phone') + 'Call ' + TEL_TXT + '</a></p>'
         : '<p>We’ll ' + verb + ' you to set up your free inspection.</p>') +
-      '<h4 class="re-q__h4">What happens next</h4><ol><li>We contact you by ' + ({ call: 'phone', text: 'text message', email: 'email' }[data.contact_method] || 'phone') + ' — phones answered 24/7, office Mon–Fri 8–5.</li>' +
+      '<h4 class="re-q__h4">What happens next</h4><ol><li>We contact you by ' + ({ call: 'phone', text: 'text message', email: 'email' }[data.contact_method] || 'phone') + ' — phones answered 24/7, office Mon–Sat 8–5.</li>' +
       '<li>On-site inspection, then a written estimate.</li><li>Work starts on the date we agree.</li></ol>' +
       (data.service === 'leak' ? '' : '<p class="re-q__alt">Roof leaking right now? Call <a href="tel:' + TEL + '">' + TEL_TXT + '</a>, answered 24/7.</p>') +
       (inlineHost ? '' : '<div class="re-q__nav"><button type="button" class="re-q__btn re-q__btn--sec" data-re-close>Close</button></div>');
