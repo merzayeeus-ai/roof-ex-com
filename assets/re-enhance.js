@@ -83,30 +83,6 @@
     if (Object.keys(utm).length) sessionStorage.setItem('re_utm', JSON.stringify(utm));
   } catch (e) { /* storage blocked */ }
 
-  /* ---------- 1. top strip + 2. dock (siblings of #root: safe before hydration) ---------- */
-  function mountChrome() {
-    if (!$('.re-top')) {
-      d.body.insertBefore(el(
-        '<div class="re-top" role="region" aria-label="Emergency line and service regions">' +
-        '<span class="re-top__msg"><span class="re-top__dot" aria-hidden="true"></span><b>Roof leaking?</b><span class="re-top__lg">&nbsp;Call 24/7 — phones answered day and night</span></span>' +
-        '<a href="tel:' + TEL + '" data-re-track="top">' + TEL_TXT + '</a>' +
-        '<nav class="re-top__regions" aria-label="Service regions"><a href="/bay-area">Bay Area</a><span aria-hidden="true">·</span><a href="/sacramento">Sacramento</a></nav>' +
-        '</div>'), d.body.firstChild);
-    }
-    if (!$('.re-dock')) {
-      d.body.appendChild(el(
-        '<nav class="re-dock" aria-label="Contact ROOF EXPRESS">' +
-        '<a class="re-dock__call" href="tel:' + TEL + '" data-re-track="dock">' + ico('phone') + '<span>Call 24/7</span><span class="re-dock__num">&nbsp;' + TEL_TXT + '</span></a>' +
-        '<a class="re-dock__text" href="sms:' + TEL + '" data-re-track="dock">' + ico('text') + '<span>Text</span></a>' +
-        '<a class="re-dock__quote" href="' + JOBBER + '" target="_blank" rel="noopener noreferrer" data-re-quote="dock">' + ico('doc') + '<span>Free quote</span></a>' +
-        '</nav>'));
-      de.classList.add('re-has-dock'); // desktop only; on phones the site's own CALL NOW / WHATSAPP / QUOTE bar stays
-    }
-    var on = false;
-    function onScroll() { var s = w.scrollY > 480; if (s !== on) { on = s; de.classList.toggle('re-scrolled', s); } }
-    w.addEventListener('scroll', onScroll, { passive: true }); onScroll();
-  }
-
   /* ---------- 3. quote dialog ---------- */
   var SERVICES = [
     ['leak', 'Active leak', 'Water coming in now', 1], ['repair', 'Roof repair', 'Damage or a past leak'],
@@ -119,7 +95,7 @@
   var STEP_NAMES = ['What do you need?', 'Where is the property?', 'How should we reach you?'];
   var CONSENT_A = 'I agree that ROOF EXPRESS® may contact me about this request by phone call, text message or email at the number and email I entered. Messages may be sent using automated technology. Msg frequency varies; msg & data rates may apply. Reply STOP to opt out, HELP for help.';
   var CONSENT_B = '(Optional) Also send me occasional roof-care tips and offers from ROOF EXPRESS® by text and email. Consent is not a condition of any purchase. Reply STOP or click unsubscribe anytime.';
-  var NEXT_STEPS = [['Submit your request', 'About 2 minutes.'], ['We call you back', 'Phones answered 24/7. Office Mon–Fri 8–5.'],
+  var NEXT_STEPS = [['Submit your request', 'About 2 minutes.'], ['We call you back', 'Phones answered 24/7. Office Mon–Sat 8–5.'],
     ['On-site inspection', 'Then you get a written estimate.'], ['Work starts', 'On the date we agree.']];
   var inlineHost = null, dlg, form, steps, cur = 0, openedAt = 0, sending = false, lastTrigger = null, tsWidget = null;
 
@@ -388,7 +364,7 @@
         ? '<p class="re-q__urgent">Water coming in now? Call now: <a href="tel:' + TEL + '">' + TEL_TXT + '</a> — ' + promise(data.region) + '.</p>' +
           '<p style="margin-top:.75rem"><a class="re-q__btn re-q__btn--pri" href="tel:' + TEL + '" data-re-track="success">' + ico('phone') + 'Call ' + TEL_TXT + '</a></p>'
         : '<p>We’ll ' + verb + ' you to set up your free inspection.</p>') +
-      '<h4 class="re-q__h4">What happens next</h4><ol><li>We contact you by ' + ({ call: 'phone', text: 'text message', email: 'email' }[data.contact_method] || 'phone') + ' — phones answered 24/7, office Mon–Fri 8–5.</li>' +
+      '<h4 class="re-q__h4">What happens next</h4><ol><li>We contact you by ' + ({ call: 'phone', text: 'text message', email: 'email' }[data.contact_method] || 'phone') + ' — phones answered 24/7, office Mon–Sat 8–5.</li>' +
       '<li>On-site inspection, then a written estimate.</li><li>Work starts on the date we agree.</li></ol>' +
       (data.service === 'leak' ? '' : '<p class="re-q__alt">Roof leaking right now? Call <a href="tel:' + TEL + '">' + TEL_TXT + '</a>, answered 24/7.</p>') +
       (inlineHost ? '' : '<div class="re-q__nav"><button type="button" class="re-q__btn re-q__btn--sec" data-re-close>Close</button></div>');
@@ -487,12 +463,42 @@
     items.forEach(function (n) { n.classList.add('re-reveal'); io.observe(n); });
   }
 
+  /* ---------- 5. home on phones: long sections start folded; the text stays in the page ---------- */
+  var FOLD = ['section[data-testid="section-roof-decision"]', '#why-roof-matters', 'section[data-testid="section-service-areas-preview"]', 'section[data-testid="section-home-recent-projects"]', 'section[data-testid="section-blog-preview"]', '#process + section'];
+  // The home sections become live after the app shell. Adding a button earlier would make the app discard and redraw the page.
+  function live(node) { return !!node && Object.keys(node).some(function (k) { return k.indexOf('__reactFiber$') === 0; }); }
+  function homeLive() {
+    var all = $$('#root main > section');
+    return all.length > 0 && all.every(function (s) { return live(s) && live(s.lastElementChild) && (!s.querySelector('h2') || live(s.querySelector('h2'))); });
+  }
+  function foldHome() {
+    if (location.pathname !== '/' || !w.matchMedia('(max-width: 767px)').matches) return;
+    var n = 0;
+    (function wait() {
+      if (homeLive()) return setTimeout(function () { idle(function () { if (homeLive()) foldNow(); }); }, 700);
+      if (n++ < 150) setTimeout(wait, 200); // never ready: leave the page unfolded
+    })();
+  }
+  function foldNow() {
+    if (location.pathname !== '/') return;
+    FOLD.forEach(function (sel) {
+      var s = $('#root ' + sel); if (!s || s.querySelector('.re-more')) return; if (s.getBoundingClientRect().top < w.innerHeight) return; // already reached by the reader
+      var h = s.querySelector('h2'), name = h ? h.textContent.trim() : '';
+      var b = el('<div class="re-more"><button type="button">Show more</button></div>'), btn = b.firstChild;
+      btn.setAttribute('aria-label', 'Show more: ' + name);
+      function open() { s.classList.remove('re-fold'); b.remove(); }
+      btn.addEventListener('click', function () { open(); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); } });
+      s.addEventListener('focusin', function (e) { if (!b.contains(e.target) && s.classList.contains('re-fold') && e.target.getBoundingClientRect().bottom > b.getBoundingClientRect().top) open(); });
+      s.classList.add('re-fold'); s.appendChild(b);
+      if (location.hash && s.querySelector(':scope ' + '[id="' + location.hash.slice(1).replace(/[^\w-]/g, '') + '"]')) open();
+    });
+  }
+
   /* ---------- boot ---------- */
   function boot() {
     var host = d.querySelector('[data-re-quote-inline]');
     if (host && !host.closest('#root')) { inlineHost = host; buildDialog(); show(0, false); openedAt = 0; }
-    mountChrome();
-    afterHydration(function () { lazyElfsight(); speculation(); reveal(); });
+    afterHydration(function () { lazyElfsight(); speculation(); reveal(); foldHome(); });
   }
   if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', boot, { once: true }); else boot();
 })();
