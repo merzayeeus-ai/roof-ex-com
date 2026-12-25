@@ -15,18 +15,10 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>About Us — Diamond Certified Bay Area Roofer | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-about-us.webp</video:thumbnail_loc>
-      <video:title>About ROOF EXPRESS</video:title>
-      <video:description>Hello, and welcome. Here's a little about Roof Express. Since 2017: Founded and led by Abu, owner and contractor. Two offices: San Francisco and Sacramento. One trade: Roofs, skylights and gutters.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/about-us.mp4</video:content_loc>
-      <video:duration>27</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/story</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Our Story — Bay Area Roofing Since 2017 | ROOF EXPRESS®</image:caption>
@@ -39,14 +31,6 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Customer Reviews | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-why-roof-express.webp</video:thumbnail_loc>
-      <video:title>Why homeowners choose us</video:title>
-      <video:description>There are many roofers to choose from. Here's what you get with us. Checked by others: Diamond Certified since 2024. Trained on the product: GAF Certified Plus. Protected: Over $2 million in liability insurance.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/why-roof-express.mp4</video:content_loc>
-      <video:duration>26</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/contact</loc>
@@ -55,14 +39,6 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Contact Us — Free Roofing Estimate Bay Area | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-contact-us.webp</video:thumbnail_loc>
-      <video:title>How to reach us</video:title>
-      <video:description>Need to reach us? There are a few easy ways. Call: (650) 666-5554, day and night. Send a photo: Text or WhatsApp works well. Come by, or book online: Monday to Saturday, 8 to 5.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/contact-us.mp4</video:content_loc>
-      <video:duration>29</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/methodology</loc>
@@ -79,14 +55,6 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Bay Area Roof Financing — $0 Down | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-financing.webp</video:thumbnail_loc>
-      <video:title>How roof financing works</video:title>
-      <video:description>A new roof doesn't have to be paid for all at once. Here's how financing works. Check your options: A soft check. No effect on your score. Compare offers: Up to $65,000, over 3 to 60 months. We build your roof: You pay over time.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/financing.mp4</video:content_loc>
-      <video:duration>39</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/gallery</loc>
@@ -98,7 +66,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/faq</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofing FAQ — Costs, Timelines &amp; Materials | ROOF EXPRESS®</image:caption>
@@ -106,7 +74,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofing Blog — Bay Area Tips &amp; Cost Guides | ROOF EXPRESS®</image:caption>
@@ -114,7 +82,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofing Field Notes | ROOF EXPRESS®</image:caption>
@@ -135,14 +103,6 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>104 Cities We Serve: Bay Area &amp; Sacramento | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-where-we-work.webp</video:thumbnail_loc>
-      <video:title>Where we work</video:title>
-      <video:description>Do we work in your city? There's a good chance we do. Bay Area: 64 cities, from our San Francisco office. Sacramento, North Valley: 40 cities, from our Sacramento office. One number: For both offices, day and night.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/where-we-work.mp4</video:content_loc>
-      <video:duration>31</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/city-roofing-guides</loc>
@@ -175,14 +135,6 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>License &amp; Insurance — CSLB #1072766 | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-license-insurance.webp</video:thumbnail_loc>
-      <video:title>Our license and insurance</video:title>
-      <video:description>Letting someone work on your home takes trust. Here's how to check us. Our license: California license number 1072766. Our insurance: Over $2 million in liability cover. Our promise: Terms in writing before work starts.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/license-insurance.mp4</video:content_loc>
-      <video:duration>30</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/services</loc>
@@ -191,14 +143,6 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofing Services — Repair to Replacement | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-how-we-work.webp</video:thumbnail_loc>
-      <video:title>How we work, step by step</video:title>
-      <video:description>What happens after you call us? Here's the whole process. We look: We inspect the roof and take photos. We write it down: A free, itemized estimate. We do the work: Permit, roof, cleanup. We stand behind it: 25-year workmanship warranty on qualifying new roofs.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/how-we-work.mp4</video:content_loc>
-      <video:duration>35</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/residential</loc>
@@ -207,14 +151,6 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Residential Roofing — Shingle &amp; Tile Systems | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-how-we-work.webp</video:thumbnail_loc>
-      <video:title>How we work, step by step</video:title>
-      <video:description>What happens after you call us? Here's the whole process. We look: We inspect the roof and take photos. We write it down: A free, itemized estimate. We do the work: Permit, roof, cleanup. We stand behind it: 25-year workmanship warranty on qualifying new roofs.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/how-we-work.mp4</video:content_loc>
-      <video:duration>35</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/commercial</loc>
@@ -223,38 +159,14 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Commercial Roofing — TPO &amp; Flat Roof Systems | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-commercial.webp</video:thumbnail_loc>
-      <video:title>Roofs for businesses</video:title>
-      <video:description>A roof over a business has one extra job. The business has to stay open. Look first: We check drains, seams and edges. Plan the work: Around your hours and your people. Stand behind it: 25-year workmanship warranty.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/commercial.mp4</video:content_loc>
-      <video:duration>30</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/roof-inspection</loc>
     <lastmod>2026-12-24</lastmod>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-inspection-checklist.webp</video:thumbnail_loc>
-      <video:title>Check your roof from the ground</video:title>
-      <video:description>You don't need a ladder to check your roof. Here's what to look for. From the street: Missing, lifted or uneven shingles. Along the edges: Sagging gutters and stained wood. Inside: Ceilings, walls and the attic.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/inspection-checklist.mp4</video:content_loc>
-      <video:duration>30</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/modified-bitumen</loc>
     <lastmod>2026-12-24</lastmod>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-flat-roof-types.webp</video:thumbnail_loc>
-      <video:title>Two kinds of flat roof</video:title>
-      <video:description>Most flat roofs here are one of two kinds. Here's how they differ. TPO: A light sheet that reflects the sun. Modified bitumen: Tough. Good where people walk. Which one?: It depends how you use the roof.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/flat-roof-types.mp4</video:content_loc>
-      <video:duration>31</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/flat</loc>
@@ -263,14 +175,6 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Flat Roofing — TPO, Torch-Down &amp; Coatings | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-standing-water.webp</video:thumbnail_loc>
-      <video:title>Standing water on a flat roof</video:title>
-      <video:description>A puddle on a flat roof after rain is normal. A puddle two days later is not. The 48 hour rule: Still there after 2 days? Have it checked. Why it matters: Water is heavy, and it wears the roof. How it is fixed: Clear drains, or add slope.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/standing-water.mp4</video:content_loc>
-      <video:duration>30</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/roof-repair</loc>
@@ -295,14 +199,6 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roof Replacement | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-new-roof-day-by-day.webp</video:thumbnail_loc>
-      <video:title>A new roof, day by day</video:title>
-      <video:description>A new roof sounds like a big project. For most homes, it takes us two to three days. Before we start: Your permit. In San Francisco, within 24 hours. Day one: Old roof off, wood checked. Day two and three: New roof on, site cleaned.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/new-roof-day-by-day.mp4</video:content_loc>
-      <video:duration>34</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/gutters</loc>
@@ -311,14 +207,6 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Gutter Installation — Seamless &amp; Copper | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-gutter-cleaning.webp</video:thumbnail_loc>
-      <video:title>When to clean your gutters</video:title>
-      <video:description>Clean gutters protect more than the gutter. Here's a simple schedule. Twice a year: Late fall and spring. More with trees: Three or four times under big trees. Watch the rain: Water should leave by the downspout.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/gutter-cleaning.mp4</video:content_loc>
-      <video:duration>31</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/skylights</loc>
@@ -327,14 +215,6 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Skylight Installation &amp; Repair | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-skylight-replace.webp</video:thumbnail_loc>
-      <video:title>Skylight: repair or replace?</video:title>
-      <video:description>Should you repair an old skylight, or replace it? Age is a good place to start. Under 15 years: One small problem? Repair it. Over 20 years: Think about a new one. New roof coming?: Do both at the same time.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/skylight-replace.mp4</video:content_loc>
-      <video:duration>30</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/emergency</loc>
@@ -343,14 +223,6 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Emergency Roof Repair | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-emergency-help.webp</video:thumbnail_loc>
-      <video:title>Roof leaking right now?</video:title>
-      <video:description>Is water coming in right now? Take a breath. Here's what to do. Stay safe: Water near lights? Power off to that area. Catch the water: Bucket down, move what you can. Call us: 2 hours Bay Area. 6 hours Sacramento area.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/emergency-help.mp4</video:content_loc>
-      <video:duration>35</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/roofing-glossary</loc>
@@ -887,14 +759,6 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Roof Repair Vs Replacement | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-repair-or-replace.webp</video:thumbnail_loc>
-      <video:title>Repair or replace?</video:title>
-      <video:description>Repair it, or replace it? Three questions make the answer clearer. How old is it?: Under 15 years, repair often makes sense. How much is damaged?: One spot, or many areas? What does it cost?: Compare it with one third of a new roof.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/repair-or-replace.mp4</video:content_loc>
-      <video:duration>34</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/san-francisco-roofing-permits</loc>
@@ -911,14 +775,6 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Roof Inspection Checklist Bay Area | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-inspection-checklist.webp</video:thumbnail_loc>
-      <video:title>Check your roof from the ground</video:title>
-      <video:description>You don't need a ladder to check your roof. Here's what to look for. From the street: Missing, lifted or uneven shingles. Along the edges: Sagging gutters and stained wood. Inside: Ceilings, walls and the attic.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/inspection-checklist.mp4</video:content_loc>
-      <video:duration>30</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/signs-you-need-roof-replacement-bay-area</loc>
@@ -927,14 +783,6 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Signs You Need Roof Replacement Bay Area | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-signs-new-roof.webp</video:thumbnail_loc>
-      <video:title>Signs you may need a new roof</video:title>
-      <video:description>How do you know a roof is near the end? You can see most of the signs from the ground. Age: Many shingle roofs here last 20 to 30 years. Curling shingles: Edges that lift, crack or go missing. Leaks that return: One repair after another.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/signs-new-roof.mp4</video:content_loc>
-      <video:duration>34</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/roof-ventilation-guide-ridge-soffit</loc>
@@ -943,14 +791,6 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Roof Ventilation Guide Ridge Soffit | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-attic-ventilation.webp</video:thumbnail_loc>
-      <video:title>Why your attic needs air</video:title>
-      <video:description>A roof needs to breathe. Here's why air in the attic matters. Air comes in low: Through vents under the eaves. Warm air goes out high: Through vents near the ridge. Why it matters: Trapped heat ages shingles from below.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/attic-ventilation.mp4</video:content_loc>
-      <video:duration>27</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/ice-and-water-shield-california-guide</loc>
@@ -967,14 +807,6 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Chimney Flashing Repair Guide | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-chimney-leaks.webp</video:thumbnail_loc>
-      <video:title>Why chimneys leak</video:title>
-      <video:description>The chimney is one of the most common places for a roof to leak. Here's why. Two layers of metal: Step flashing and counter flashing. Small gaps: Metal lifts and sealant dries out. What you can see: Stains near the chimney, inside.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/chimney-leaks.mp4</video:content_loc>
-      <video:duration>34</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/valley-flashing-open-vs-closed</loc>
@@ -983,14 +815,6 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Valley Flashing Open Vs Closed | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-roof-valleys.webp</video:thumbnail_loc>
-      <video:title>Roof valleys, explained</video:title>
-      <video:description>Where two slopes of a roof meet, you get a valley. It carries more water than any other part. Open valley: Metal you can see. Drains well. Closed valley: Shingles cover the metal. Keep it clear: Leaves hold water in the valley.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/roof-valleys.mp4</video:content_loc>
-      <video:duration>34</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/attic-mold-roof-leak-ventilation</loc>
@@ -999,14 +823,6 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Attic Mold Roof Leak Ventilation | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-attic-mold.webp</video:thumbnail_loc>
-      <video:title>Mold in the attic: leak or damp air?</video:title>
-      <video:description>Mold in the attic usually has one of two causes. Where it grows gives you a clue. One spot: Near a pipe or chimney, think leak. Everywhere: Spread out, think damp air. Check the fans: Bath fans must vent outside.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/attic-mold.mp4</video:content_loc>
-      <video:duration>30</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/how-long-does-a-roof-last-california</loc>
@@ -1015,14 +831,6 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>How Long Does A Roof Last California | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-roof-lifespan.webp</video:thumbnail_loc>
-      <video:title>How long does a roof last?</video:title>
-      <video:description>How long should a roof last in California? It depends what it's made of. Shingles: Architectural shingles: about 25 to 30 years. Tile: 50 years or more. The layer below, less. Metal: About 40 to 60 years.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/roof-lifespan.mp4</video:content_loc>
-      <video:duration>31</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/best-time-of-year-roof-replacement-bay-area</loc>
@@ -1031,14 +839,6 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Best Time Of Year Roof Replacement Bay Area | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-best-season.webp</video:thumbnail_loc>
-      <video:title>The best time for a new roof</video:title>
-      <video:description>When is the best time to replace a roof in the Bay Area? May and June: Mild, dry, and less busy than summer. September, October: A second good window before the rain. Winter: Possible, between storms.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/best-season.mp4</video:content_loc>
-      <video:duration>30</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/emergency-roof-tarping-guide</loc>
@@ -1047,14 +847,6 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Emergency Roof Tarping Guide | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-storm-damage.webp</video:thumbnail_loc>
-      <video:title>After a storm: what to do first</video:title>
-      <video:description>A storm has damaged your roof. Here's what to do first. Stay off the roof: Wet and windy roofs are dangerous. Take photos: Before anything is moved or repaired. Get it covered: A tarp slows the water down.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/storm-damage.mp4</video:content_loc>
-      <video:duration>29</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/flat-roof-ponding-water-fix</loc>
@@ -1063,14 +855,6 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Flat Roof Ponding Water Fix | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-standing-water.webp</video:thumbnail_loc>
-      <video:title>Standing water on a flat roof</video:title>
-      <video:description>A puddle on a flat roof after rain is normal. A puddle two days later is not. The 48 hour rule: Still there after 2 days? Have it checked. Why it matters: Water is heavy, and it wears the roof. How it is fixed: Clear drains, or add slope.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/standing-water.mp4</video:content_loc>
-      <video:duration>30</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/flat-roof-drainage-scupper-vs-internal-drain</loc>
@@ -1087,14 +871,6 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Gutter Cleaning Schedule Bay Area | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-gutter-cleaning.webp</video:thumbnail_loc>
-      <video:title>When to clean your gutters</video:title>
-      <video:description>Clean gutters protect more than the gutter. Here's a simple schedule. Twice a year: Late fall and spring. More with trees: Three or four times under big trees. Watch the rain: Water should leave by the downspout.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/gutter-cleaning.mp4</video:content_loc>
-      <video:duration>31</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/skylight-condensation-fogging-fixes</loc>
@@ -1103,14 +879,6 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Skylight Condensation Fogging Fixes | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-foggy-skylight.webp</video:thumbnail_loc>
-      <video:title>Skylight foggy or dripping?</video:title>
-      <video:description>Water on a skylight isn't always a leak. Look closely at where it is. On the inside: Often damp air from the room. Between the panes: The seal has failed. Around the frame: That can be a real leak.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/foggy-skylight.mp4</video:content_loc>
-      <video:duration>33</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/skylight-installation-cost-factors</loc>
@@ -1127,14 +895,6 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Gutter Guards Pros Cons Bay Area | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-gutter-guards.webp</video:thumbnail_loc>
-      <video:title>Are gutter guards worth it?</video:title>
-      <video:description>Gutter guards can save a lot of cleaning. But they're not all the same. Fine metal mesh: Keeps out leaves and small debris. Skip the foam: It traps dirt and breaks down. Still check them: Guards need less care, not none.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/gutter-guards.mp4</video:content_loc>
-      <video:duration>31</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/downspout-drainage-solutions-bay-area</loc>
@@ -1143,14 +903,6 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Downspout Drainage Solutions Bay Area | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-downspouts.webp</video:thumbnail_loc>
-      <video:title>Where should roof water go?</video:title>
-      <video:description>Your roof sheds a lot of water. Where it lands matters. Away from the house: About 4 to 6 feet from the wall. Enough of them: About one for every 20 to 30 feet of gutter. Look after rain: Puddles by the wall are a warning.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/downspouts.mp4</video:content_loc>
-      <video:duration>31</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/skylight-repair-vs-replacement</loc>
@@ -1159,14 +911,6 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Skylight Repair Vs Replacement | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-skylight-replace.webp</video:thumbnail_loc>
-      <video:title>Skylight: repair or replace?</video:title>
-      <video:description>Should you repair an old skylight, or replace it? Age is a good place to start. Under 15 years: One small problem? Repair it. Over 20 years: Think about a new one. New roof coming?: Do both at the same time.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/skylight-replace.mp4</video:content_loc>
-      <video:duration>30</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/velux-skylight-flashing-kit-guide</loc>
@@ -1183,14 +927,6 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Flat Roof Tpo Vs Modified Bitumen | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-flat-roof-types.webp</video:thumbnail_loc>
-      <video:title>Two kinds of flat roof</video:title>
-      <video:description>Most flat roofs here are one of two kinds. Here's how they differ. TPO: A light sheet that reflects the sun. Modified bitumen: Tough. Good where people walk. Which one?: It depends how you use the roof.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/flat-roof-types.mp4</video:content_loc>
-      <video:duration>31</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/flat-roof-coatings-silicone-vs-acrylic</loc>
@@ -1199,14 +935,6 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Flat Roof Coatings Silicone Vs Acrylic | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-roof-coatings.webp</video:thumbnail_loc>
-      <video:title>Can a coating save a flat roof?</video:title>
-      <video:description>A coating can give a flat roof extra years. But only if the roof is still sound. Good roof first: A coating won't fix a failed one. Silicone: The choice where water stands. Acrylic: Costs less. Needs good drainage.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/roof-coatings.mp4</video:content_loc>
-      <video:duration>31</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/roof-flashing-guide</loc>
@@ -1215,14 +943,6 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Roof Flashing Guide | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-what-is-flashing.webp</video:thumbnail_loc>
-      <video:title>What is roof flashing?</video:title>
-      <video:description>You may hear your roofer say the word flashing. Here's what it means. Thin metal: It covers the joints in your roof. Where it goes: Walls, chimneys, skylights, valleys, edges. Why it matters: Most leaks start at a joint.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/what-is-flashing.mp4</video:content_loc>
-      <video:duration>29</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/how-to-find-roof-leak</loc>
@@ -1231,14 +951,6 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>How To Find Roof Leak | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-find-roof-leak.webp</video:thumbnail_loc>
-      <video:title>How to trace a roof leak</video:title>
-      <video:description>A stain on the ceiling rarely sits right under the leak. Here's how to trace it. Start at the stain: Note where it is and when it appeared. Think uphill: Water runs down before it drips. Check the joints: Chimneys, skylights, pipes and walls.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/find-roof-leak.mp4</video:content_loc>
-      <video:duration>37</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/roof-repair-in-rainy-season-bay-area</loc>
@@ -1247,14 +959,6 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Roof Repair In Rainy Season Bay Area | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-rainy-season-repair.webp</video:thumbnail_loc>
-      <video:title>Can a roof be repaired in winter?</video:title>
-      <video:description>Your roof leaks, and it's the rainy season. Do you have to wait for spring? Usually not: Many repairs fit between storms. A tarp buys time: It covers the leak until it dries out. Some work can wait: Coatings need dry, warm days.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/rainy-season-repair.mp4</video:content_loc>
-      <video:duration>31</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/gutter-sizing-slope-guide</loc>
@@ -1263,14 +967,6 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Gutter Sizing &amp; Slope Guide | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-gutter-size.webp</video:thumbnail_loc>
-      <video:title>What size gutters do you need?</video:title>
-      <video:description>There's no single gutter size that fits every house. Here's what decides it. The roof area: More roof means more water. The rainfall: Heavy local rain counts. The way out: Slope and downspouts carry it off.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/gutter-size.mp4</video:content_loc>
-      <video:duration>29</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/bay-area-roof-maintenance-checklist</loc>
@@ -1279,14 +975,6 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Bay Area Roof Maintenance Checklist | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-fall-checklist.webp</video:thumbnail_loc>
-      <video:title>Get your roof ready for rain</video:title>
-      <video:description>Before the first big rain, take ten minutes for your roof. You can do it from the ground. Gutters: Have them cleaned before the season. Trees: Keep branches about 10 feet away. Attic: Look for stains after a storm.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/fall-checklist.mp4</video:content_loc>
-      <video:duration>32</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/best-roofing-materials-coastal-cities</loc>
@@ -1295,14 +983,6 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Best Roofing Materials Coastal Cities | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-coastal-roofs.webp</video:thumbnail_loc>
-      <video:title>Roofs near the ocean</video:title>
-      <video:description>Fog, salt, and wind. A roof near the ocean has a harder life. Dark streaks: Algae likes damp, foggy places. Salt air: It wears metal parts faster. The layer below: Good underlayment is your backup.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/coastal-roofs.mp4</video:content_loc>
-      <video:duration>31</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/best-roofing-materials-bay-area</loc>
@@ -1311,14 +991,6 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Best Roofing Materials Bay Area | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-best-materials.webp</video:thumbnail_loc>
-      <video:title>Shingle, tile or metal?</video:title>
-      <video:description>Shingle, tile, or metal? Each one is right for somebody. Shingle: The best value up front. Tile: Lasts a long time. Heavy. Metal: Light, long lasting, costs more.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/best-materials.mp4</video:content_loc>
-      <video:duration>31</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/how-to-read-roofing-estimate</loc>
@@ -1327,14 +999,6 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>How To Read Roofing Estimate | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-read-estimate.webp</video:thumbnail_loc>
-      <video:title>How to read a roofing estimate</video:title>
-      <video:description>Two roofing estimates can look alike, and mean very different things. Here's what to compare. The materials: Brand, product and quantity. The work: Tear-off, flashing, permit, cleanup. The warranty: Who covers what, and for how long.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/read-estimate.mp4</video:content_loc>
-      <video:duration>29</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/insurance-roof-claim-guide</loc>
@@ -1343,14 +1007,6 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Insurance Roof Claim Guide | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-insurance-claim.webp</video:thumbnail_loc>
-      <video:title>Roof damage and your insurance</video:title>
-      <video:description>If a storm damages your roof, good records make a claim easier. Write it down: What happened, and on what date. Take many photos: Inside and out, near and far. Get an estimate: An itemized one helps you compare.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/insurance-claim.mp4</video:content_loc>
-      <video:duration>30</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/california-cool-roof-requirements</loc>
@@ -1359,14 +1015,6 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>California Cool Roof Requirements | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-cool-roofs.webp</video:thumbnail_loc>
-      <video:title>What is a cool roof?</video:title>
-      <video:description>In California, you may hear the words cool roof. Here's what they mean. It reflects the sun: So less heat gets into the house. It can be dark: Cool shingles come in dark colors. Rules may apply: It depends on your area and project.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/cool-roofs.mp4</video:content_loc>
-      <video:duration>31</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes-asphalt-shingles</loc>
@@ -1391,14 +1039,6 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Field Notes Roof Flashing | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-what-is-flashing.webp</video:thumbnail_loc>
-      <video:title>What is roof flashing?</video:title>
-      <video:description>You may hear your roofer say the word flashing. Here's what it means. Thin metal: It covers the joints in your roof. Where it goes: Walls, chimneys, skylights, valleys, edges. Why it matters: Most leaks start at a joint.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/what-is-flashing.mp4</video:content_loc>
-      <video:duration>29</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes-roof-ventilation</loc>
@@ -1407,14 +1047,6 @@
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Field Notes Roof Ventilation | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-attic-ventilation.webp</video:thumbnail_loc>
-      <video:title>Why your attic needs air</video:title>
-      <video:description>A roof needs to breathe. Here's why air in the attic matters. Air comes in low: Through vents under the eaves. Warm air goes out high: Through vents near the ridge. Why it matters: Trapped heat ages shingles from below.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/attic-ventilation.mp4</video:content_loc>
-      <video:duration>27</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes-roof-permits-bay-area</loc>
@@ -1447,14 +1079,6 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>How To Choose Roofing Contractor Bay Area | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-choose-roofer.webp</video:thumbnail_loc>
-      <video:title>How to choose a roofer</video:title>
-      <video:description>Choosing a roofer? Check these three things before you sign. And yes, check them for us too. The license: Look it up at the state license board. The insurance: Liability and workers' compensation. The contract: Written scope, price and warranty.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/choose-roofer.mp4</video:content_loc>
-      <video:duration>33</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/asphalt-vs-tile-vs-metal-bay-area</loc>
@@ -1463,14 +1087,6 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Asphalt Vs Tile Vs Metal Bay Area | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-best-materials.webp</video:thumbnail_loc>
-      <video:title>Shingle, tile or metal?</video:title>
-      <video:description>Shingle, tile, or metal? Each one is right for somebody. Shingle: The best value up front. Tile: Lasts a long time. Heavy. Metal: Light, long lasting, costs more.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/best-materials.mp4</video:content_loc>
-      <video:duration>31</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/gaf-vs-certainteed-vs-owens-corning</loc>
@@ -1487,14 +1103,6 @@
       <image:loc>https://roof-ex.com/images/hero.webp</image:loc>
       <image:caption>Spring 2026 Roof Inspection Checklist | ROOF EXPRESS®</image:caption>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://roof-ex.com/images/video-spring-checklist.webp</video:thumbnail_loc>
-      <video:title>After winter: a quick roof check</video:title>
-      <video:description>Winter is hard on a roof. When the weather clears, take a quick look. Look for movement: Shingles or metal that shifted in the wind. Look for debris: Branches and leaves left behind. Look for stains: New marks on ceilings and walls.</video:description>
-      <video:content_loc>https://roof-ex.com/videos/spring-checklist.mp4</video:content_loc>
-      <video:duration>30</video:duration>
-      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://roof-ex.com/blog/roof-replacement-cost-atherton</loc>
@@ -7122,7 +6730,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94002</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94002 (Belmont, CA) | ROOF EXPRESS®</image:caption>
@@ -7130,7 +6738,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94005</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94005 (Brisbane, CA) | ROOF EXPRESS®</image:caption>
@@ -7138,7 +6746,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94010</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94010 (Burlingame, CA) | ROOF EXPRESS®</image:caption>
@@ -7146,7 +6754,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94011</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94011 (Burlingame, CA) | ROOF EXPRESS®</image:caption>
@@ -7154,7 +6762,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94014</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94014 (Daly City, CA) | ROOF EXPRESS®</image:caption>
@@ -7162,7 +6770,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94015</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94015 (Daly City, CA) | ROOF EXPRESS®</image:caption>
@@ -7170,7 +6778,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94019</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94019 (Half Moon Bay, CA) | ROOF EXPRESS®</image:caption>
@@ -7178,7 +6786,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94022</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94022 (Los Altos, CA) | ROOF EXPRESS®</image:caption>
@@ -7186,7 +6794,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94024</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94024 (Los Altos, CA) | ROOF EXPRESS®</image:caption>
@@ -7194,7 +6802,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94025</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94025 (Menlo Park, CA) | ROOF EXPRESS®</image:caption>
@@ -7202,7 +6810,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94026</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94026 (Menlo Park, CA) | ROOF EXPRESS®</image:caption>
@@ -7210,7 +6818,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94027</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94027 (Atherton, CA) | ROOF EXPRESS®</image:caption>
@@ -7218,7 +6826,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94028</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94028 (Portola Valley, CA) | ROOF EXPRESS®</image:caption>
@@ -7226,7 +6834,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94030</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94030 (Millbrae, CA) | ROOF EXPRESS®</image:caption>
@@ -7234,7 +6842,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94040</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94040 (Mountain View, CA) | ROOF EXPRESS®</image:caption>
@@ -7242,7 +6850,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94041</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94041 (Mountain View, CA) | ROOF EXPRESS®</image:caption>
@@ -7250,7 +6858,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94043</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94043 (Mountain View, CA) | ROOF EXPRESS®</image:caption>
@@ -7258,7 +6866,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94044</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94044 (Pacifica, CA) | ROOF EXPRESS®</image:caption>
@@ -7266,7 +6874,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94060</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94060 (Pescadero, CA) | ROOF EXPRESS®</image:caption>
@@ -7274,7 +6882,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94061</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94061 (Redwood City, CA) | ROOF EXPRESS®</image:caption>
@@ -7282,7 +6890,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94062</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94062 (Redwood City, CA) | ROOF EXPRESS®</image:caption>
@@ -7290,7 +6898,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94063</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94063 (Redwood City, CA) | ROOF EXPRESS®</image:caption>
@@ -7298,7 +6906,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94065</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94065 (Redwood City, CA) | ROOF EXPRESS®</image:caption>
@@ -7306,7 +6914,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94066</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94066 (San Bruno, CA) | ROOF EXPRESS®</image:caption>
@@ -7314,7 +6922,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94070</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94070 (San Carlos, CA) | ROOF EXPRESS®</image:caption>
@@ -7322,7 +6930,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94080</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94080 (South San Francisco, CA) | ROOF EXPRESS®</image:caption>
@@ -7330,7 +6938,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94083</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94083 (South San Francisco, CA) | ROOF EXPRESS®</image:caption>
@@ -7338,7 +6946,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94085</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94085 (Sunnyvale, CA) | ROOF EXPRESS®</image:caption>
@@ -7346,7 +6954,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94086</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94086 (Sunnyvale, CA) | ROOF EXPRESS®</image:caption>
@@ -7354,7 +6962,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94087</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94087 (Sunnyvale, CA) | ROOF EXPRESS®</image:caption>
@@ -7362,7 +6970,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94089</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94089 (Sunnyvale, CA) | ROOF EXPRESS®</image:caption>
@@ -7370,7 +6978,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94102</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94102 (San Francisco, CA) | ROOF EXPRESS®</image:caption>
@@ -7378,7 +6986,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94103</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94103 (San Francisco, CA) | ROOF EXPRESS®</image:caption>
@@ -7386,7 +6994,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94104</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94104 (San Francisco, CA) | ROOF EXPRESS®</image:caption>
@@ -7394,7 +7002,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94105</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94105 (San Francisco, CA) | ROOF EXPRESS®</image:caption>
@@ -7402,7 +7010,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94107</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94107 (San Francisco, CA) | ROOF EXPRESS®</image:caption>
@@ -7410,7 +7018,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94108</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94108 (San Francisco, CA) | ROOF EXPRESS®</image:caption>
@@ -7418,7 +7026,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94109</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94109 (San Francisco, CA) | ROOF EXPRESS®</image:caption>
@@ -7426,7 +7034,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94110</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94110 (San Francisco, CA) | ROOF EXPRESS®</image:caption>
@@ -7434,7 +7042,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94111</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94111 (San Francisco, CA) | ROOF EXPRESS®</image:caption>
@@ -7442,7 +7050,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94112</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94112 (San Francisco, CA) | ROOF EXPRESS®</image:caption>
@@ -7450,7 +7058,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94114</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94114 (San Francisco, CA) | ROOF EXPRESS®</image:caption>
@@ -7458,7 +7066,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94115</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94115 (San Francisco, CA) | ROOF EXPRESS®</image:caption>
@@ -7466,7 +7074,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94116</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94116 (San Francisco, CA) | ROOF EXPRESS®</image:caption>
@@ -7474,7 +7082,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94117</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94117 (San Francisco, CA) | ROOF EXPRESS®</image:caption>
@@ -7482,7 +7090,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94118</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94118 (San Francisco, CA) | ROOF EXPRESS®</image:caption>
@@ -7490,7 +7098,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94121</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94121 (San Francisco, CA) | ROOF EXPRESS®</image:caption>
@@ -7498,7 +7106,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94122</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94122 (San Francisco, CA) | ROOF EXPRESS®</image:caption>
@@ -7506,7 +7114,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94123</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94123 (San Francisco, CA) | ROOF EXPRESS®</image:caption>
@@ -7514,7 +7122,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94124</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94124 (San Francisco, CA) | ROOF EXPRESS®</image:caption>
@@ -7522,7 +7130,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94127</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94127 (San Francisco, CA) | ROOF EXPRESS®</image:caption>
@@ -7530,7 +7138,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94129</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94129 (San Francisco, CA) | ROOF EXPRESS®</image:caption>
@@ -7538,7 +7146,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94130</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94130 (San Francisco, CA) | ROOF EXPRESS®</image:caption>
@@ -7546,7 +7154,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94131</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94131 (San Francisco, CA) | ROOF EXPRESS®</image:caption>
@@ -7554,7 +7162,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94132</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94132 (San Francisco, CA) | ROOF EXPRESS®</image:caption>
@@ -7562,7 +7170,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94133</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94133 (San Francisco, CA) | ROOF EXPRESS®</image:caption>
@@ -7570,7 +7178,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94134</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94134 (San Francisco, CA) | ROOF EXPRESS®</image:caption>
@@ -7578,7 +7186,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94158</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94158 (San Francisco, CA) | ROOF EXPRESS®</image:caption>
@@ -7586,7 +7194,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94301</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94301 (Palo Alto, CA) | ROOF EXPRESS®</image:caption>
@@ -7594,7 +7202,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94303</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94303 (Palo Alto, CA) | ROOF EXPRESS®</image:caption>
@@ -7602,7 +7210,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94304</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94304 (Palo Alto, CA) | ROOF EXPRESS®</image:caption>
@@ -7610,7 +7218,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94306</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94306 (Palo Alto, CA) | ROOF EXPRESS®</image:caption>
@@ -7618,7 +7226,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94401</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94401 (San Mateo, CA) | ROOF EXPRESS®</image:caption>
@@ -7626,7 +7234,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94402</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94402 (San Mateo, CA) | ROOF EXPRESS®</image:caption>
@@ -7634,7 +7242,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94403</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94403 (San Mateo, CA) | ROOF EXPRESS®</image:caption>
@@ -7642,7 +7250,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94404</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94404 (San Mateo, CA) | ROOF EXPRESS®</image:caption>
@@ -7650,7 +7258,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94501</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94501 (Alameda, CA) | ROOF EXPRESS®</image:caption>
@@ -7658,7 +7266,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94502</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94502 (Alameda, CA) | ROOF EXPRESS®</image:caption>
@@ -7666,7 +7274,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94506</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94506 (Danville, CA) | ROOF EXPRESS®</image:caption>
@@ -7674,7 +7282,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94518</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94518 (Concord, CA) | ROOF EXPRESS®</image:caption>
@@ -7682,7 +7290,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94519</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94519 (Concord, CA) | ROOF EXPRESS®</image:caption>
@@ -7690,7 +7298,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94520</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94520 (Concord, CA) | ROOF EXPRESS®</image:caption>
@@ -7698,7 +7306,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94521</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94521 (Concord, CA) | ROOF EXPRESS®</image:caption>
@@ -7706,7 +7314,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94526</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94526 (Danville, CA) | ROOF EXPRESS®</image:caption>
@@ -7714,7 +7322,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94536</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94536 (Fremont, CA) | ROOF EXPRESS®</image:caption>
@@ -7722,7 +7330,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94538</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94538 (Fremont, CA) | ROOF EXPRESS®</image:caption>
@@ -7730,7 +7338,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94539</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94539 (Fremont, CA) | ROOF EXPRESS®</image:caption>
@@ -7738,7 +7346,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94541</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94541 (Hayward, CA) | ROOF EXPRESS®</image:caption>
@@ -7746,7 +7354,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94542</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94542 (Hayward, CA) | ROOF EXPRESS®</image:caption>
@@ -7754,7 +7362,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94544</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94544 (Hayward, CA) | ROOF EXPRESS®</image:caption>
@@ -7762,7 +7370,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94545</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94545 (Hayward, CA) | ROOF EXPRESS®</image:caption>
@@ -7770,7 +7378,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94549</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94549 (Lafayette, CA) | ROOF EXPRESS®</image:caption>
@@ -7778,7 +7386,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94550</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94550 (Livermore, CA) | ROOF EXPRESS®</image:caption>
@@ -7786,7 +7394,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94551</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94551 (Livermore, CA) | ROOF EXPRESS®</image:caption>
@@ -7794,7 +7402,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94555</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94555 (Fremont, CA) | ROOF EXPRESS®</image:caption>
@@ -7802,7 +7410,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94560</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94560 (Newark, CA) | ROOF EXPRESS®</image:caption>
@@ -7810,7 +7418,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94563</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94563 (Orinda, CA) | ROOF EXPRESS®</image:caption>
@@ -7818,7 +7426,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94566</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94566 (Pleasanton, CA) | ROOF EXPRESS®</image:caption>
@@ -7826,7 +7434,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94568</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94568 (Pleasanton, CA) | ROOF EXPRESS®</image:caption>
@@ -7834,7 +7442,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94577</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94577 (San Leandro, CA) | ROOF EXPRESS®</image:caption>
@@ -7842,7 +7450,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94578</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94578 (San Leandro, CA) | ROOF EXPRESS®</image:caption>
@@ -7850,7 +7458,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94579</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94579 (San Leandro, CA) | ROOF EXPRESS®</image:caption>
@@ -7858,7 +7466,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94582</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94582 (San Ramon, CA) | ROOF EXPRESS®</image:caption>
@@ -7866,7 +7474,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94583</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94583 (San Ramon, CA) | ROOF EXPRESS®</image:caption>
@@ -7874,7 +7482,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94587</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94587 (Union City, CA) | ROOF EXPRESS®</image:caption>
@@ -7882,7 +7490,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94595</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94595 (Walnut Creek, CA) | ROOF EXPRESS®</image:caption>
@@ -7890,7 +7498,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94596</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94596 (Walnut Creek, CA) | ROOF EXPRESS®</image:caption>
@@ -7898,7 +7506,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94597</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94597 (Walnut Creek, CA) | ROOF EXPRESS®</image:caption>
@@ -7906,7 +7514,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94598</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94598 (Walnut Creek, CA) | ROOF EXPRESS®</image:caption>
@@ -7914,7 +7522,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94601</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94601 (Oakland, CA) | ROOF EXPRESS®</image:caption>
@@ -7922,7 +7530,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94602</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94602 (Oakland, CA) | ROOF EXPRESS®</image:caption>
@@ -7930,7 +7538,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94603</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94603 (Oakland, CA) | ROOF EXPRESS®</image:caption>
@@ -7938,7 +7546,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94605</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94605 (Oakland, CA) | ROOF EXPRESS®</image:caption>
@@ -7946,7 +7554,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94606</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94606 (Oakland, CA) | ROOF EXPRESS®</image:caption>
@@ -7954,7 +7562,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94607</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94607 (Oakland, CA) | ROOF EXPRESS®</image:caption>
@@ -7962,7 +7570,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94608</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94608 (Oakland, CA) | ROOF EXPRESS®</image:caption>
@@ -7970,7 +7578,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94609</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94609 (Oakland, CA) | ROOF EXPRESS®</image:caption>
@@ -7978,7 +7586,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94610</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94610 (Oakland, CA) | ROOF EXPRESS®</image:caption>
@@ -7986,7 +7594,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94611</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94611 (Oakland, CA) | ROOF EXPRESS®</image:caption>
@@ -7994,7 +7602,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94612</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94612 (Oakland, CA) | ROOF EXPRESS®</image:caption>
@@ -8002,7 +7610,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94613</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94613 (Oakland, CA) | ROOF EXPRESS®</image:caption>
@@ -8010,7 +7618,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94618</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94618 (Oakland, CA) | ROOF EXPRESS®</image:caption>
@@ -8018,7 +7626,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94619</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94619 (Oakland, CA) | ROOF EXPRESS®</image:caption>
@@ -8026,7 +7634,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94621</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94621 (Oakland, CA) | ROOF EXPRESS®</image:caption>
@@ -8034,7 +7642,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94701</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94701 (Berkeley, CA) | ROOF EXPRESS®</image:caption>
@@ -8042,7 +7650,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94702</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94702 (Berkeley, CA) | ROOF EXPRESS®</image:caption>
@@ -8050,7 +7658,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94703</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94703 (Berkeley, CA) | ROOF EXPRESS®</image:caption>
@@ -8058,7 +7666,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94704</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94704 (Berkeley, CA) | ROOF EXPRESS®</image:caption>
@@ -8066,7 +7674,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94705</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94705 (Berkeley, CA) | ROOF EXPRESS®</image:caption>
@@ -8074,7 +7682,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94706</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94706 (Berkeley, CA) | ROOF EXPRESS®</image:caption>
@@ -8082,7 +7690,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94707</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94707 (Berkeley, CA) | ROOF EXPRESS®</image:caption>
@@ -8090,7 +7698,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94708</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94708 (Berkeley, CA) | ROOF EXPRESS®</image:caption>
@@ -8098,7 +7706,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94709</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94709 (Berkeley, CA) | ROOF EXPRESS®</image:caption>
@@ -8106,7 +7714,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94710</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94710 (Berkeley, CA) | ROOF EXPRESS®</image:caption>
@@ -8114,7 +7722,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94801</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94801 (Richmond, CA) | ROOF EXPRESS®</image:caption>
@@ -8122,7 +7730,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94803</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94803 (Richmond, CA) | ROOF EXPRESS®</image:caption>
@@ -8130,7 +7738,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94804</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94804 (Richmond, CA) | ROOF EXPRESS®</image:caption>
@@ -8138,7 +7746,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94805</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94805 (Richmond, CA) | ROOF EXPRESS®</image:caption>
@@ -8146,7 +7754,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94806</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94806 (Richmond, CA) | ROOF EXPRESS®</image:caption>
@@ -8154,7 +7762,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94901</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94901 (San Rafael, CA) | ROOF EXPRESS®</image:caption>
@@ -8162,7 +7770,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94903</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94903 (San Rafael, CA) | ROOF EXPRESS®</image:caption>
@@ -8170,7 +7778,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94904</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94904 (Kentfield, CA) | ROOF EXPRESS®</image:caption>
@@ -8178,7 +7786,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94912</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94912 (San Rafael, CA) | ROOF EXPRESS®</image:caption>
@@ -8186,7 +7794,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94913</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94913 (San Rafael, CA) | ROOF EXPRESS®</image:caption>
@@ -8194,7 +7802,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94920</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94920 (Tiburon, CA) | ROOF EXPRESS®</image:caption>
@@ -8202,7 +7810,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94925</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94925 (Corte Madera, CA) | ROOF EXPRESS®</image:caption>
@@ -8210,7 +7818,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94930</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94930 (Fairfax, CA) | ROOF EXPRESS®</image:caption>
@@ -8218,7 +7826,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94939</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94939 (Larkspur, CA) | ROOF EXPRESS®</image:caption>
@@ -8226,7 +7834,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94941</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94941 (Mill Valley, CA) | ROOF EXPRESS®</image:caption>
@@ -8234,7 +7842,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94942</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94942 (Mill Valley, CA) | ROOF EXPRESS®</image:caption>
@@ -8242,7 +7850,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94945</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94945 (Novato, CA) | ROOF EXPRESS®</image:caption>
@@ -8250,7 +7858,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94947</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94947 (Novato, CA) | ROOF EXPRESS®</image:caption>
@@ -8258,7 +7866,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94949</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94949 (Novato, CA) | ROOF EXPRESS®</image:caption>
@@ -8266,7 +7874,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94960</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94960 (San Anselmo, CA) | ROOF EXPRESS®</image:caption>
@@ -8274,7 +7882,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/94965</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 94965 (Sausalito, CA) | ROOF EXPRESS®</image:caption>
@@ -8282,7 +7890,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95008</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95008 (Campbell, CA) | ROOF EXPRESS®</image:caption>
@@ -8290,7 +7898,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95009</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95009 (Campbell, CA) | ROOF EXPRESS®</image:caption>
@@ -8298,7 +7906,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95014</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95014 (Cupertino, CA) | ROOF EXPRESS®</image:caption>
@@ -8306,7 +7914,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95015</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95015 (Cupertino, CA) | ROOF EXPRESS®</image:caption>
@@ -8314,7 +7922,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95030</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95030 (Los Gatos, CA) | ROOF EXPRESS®</image:caption>
@@ -8322,7 +7930,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95032</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95032 (Los Gatos, CA) | ROOF EXPRESS®</image:caption>
@@ -8330,7 +7938,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95033</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95033 (Los Gatos, CA) | ROOF EXPRESS®</image:caption>
@@ -8338,7 +7946,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95035</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95035 (Milpitas, CA) | ROOF EXPRESS®</image:caption>
@@ -8346,7 +7954,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95050</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95050 (Santa Clara, CA) | ROOF EXPRESS®</image:caption>
@@ -8354,7 +7962,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95051</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95051 (Santa Clara, CA) | ROOF EXPRESS®</image:caption>
@@ -8362,7 +7970,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95054</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95054 (Santa Clara, CA) | ROOF EXPRESS®</image:caption>
@@ -8370,7 +7978,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95070</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95070 (Saratoga, CA) | ROOF EXPRESS®</image:caption>
@@ -8378,7 +7986,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95071</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95071 (Saratoga, CA) | ROOF EXPRESS®</image:caption>
@@ -8386,7 +7994,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95110</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95110 (San Jose, CA) | ROOF EXPRESS®</image:caption>
@@ -8394,7 +8002,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95111</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95111 (San Jose, CA) | ROOF EXPRESS®</image:caption>
@@ -8402,7 +8010,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95112</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95112 (San Jose, CA) | ROOF EXPRESS®</image:caption>
@@ -8410,7 +8018,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95113</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95113 (San Jose, CA) | ROOF EXPRESS®</image:caption>
@@ -8418,7 +8026,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95116</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95116 (San Jose, CA) | ROOF EXPRESS®</image:caption>
@@ -8426,7 +8034,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95117</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95117 (San Jose, CA) | ROOF EXPRESS®</image:caption>
@@ -8434,7 +8042,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95118</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95118 (San Jose, CA) | ROOF EXPRESS®</image:caption>
@@ -8442,7 +8050,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95119</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95119 (San Jose, CA) | ROOF EXPRESS®</image:caption>
@@ -8450,7 +8058,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95120</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95120 (San Jose, CA) | ROOF EXPRESS®</image:caption>
@@ -8458,7 +8066,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95121</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95121 (San Jose, CA) | ROOF EXPRESS®</image:caption>
@@ -8466,7 +8074,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95122</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95122 (San Jose, CA) | ROOF EXPRESS®</image:caption>
@@ -8474,7 +8082,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95123</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95123 (San Jose, CA) | ROOF EXPRESS®</image:caption>
@@ -8482,7 +8090,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95124</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95124 (San Jose, CA) | ROOF EXPRESS®</image:caption>
@@ -8490,7 +8098,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95125</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95125 (San Jose, CA) | ROOF EXPRESS®</image:caption>
@@ -8498,7 +8106,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95126</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95126 (San Jose, CA) | ROOF EXPRESS®</image:caption>
@@ -8506,7 +8114,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95127</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95127 (San Jose, CA) | ROOF EXPRESS®</image:caption>
@@ -8514,7 +8122,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95128</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95128 (San Jose, CA) | ROOF EXPRESS®</image:caption>
@@ -8522,7 +8130,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95129</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95129 (San Jose, CA) | ROOF EXPRESS®</image:caption>
@@ -8530,7 +8138,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95130</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95130 (San Jose, CA) | ROOF EXPRESS®</image:caption>
@@ -8538,7 +8146,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95131</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95131 (San Jose, CA) | ROOF EXPRESS®</image:caption>
@@ -8546,7 +8154,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95132</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95132 (San Jose, CA) | ROOF EXPRESS®</image:caption>
@@ -8554,7 +8162,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95133</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95133 (San Jose, CA) | ROOF EXPRESS®</image:caption>
@@ -8562,7 +8170,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95134</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95134 (San Jose, CA) | ROOF EXPRESS®</image:caption>
@@ -8570,7 +8178,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95135</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95135 (San Jose, CA) | ROOF EXPRESS®</image:caption>
@@ -8578,7 +8186,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95136</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95136 (San Jose, CA) | ROOF EXPRESS®</image:caption>
@@ -8586,7 +8194,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95138</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95138 (San Jose, CA) | ROOF EXPRESS®</image:caption>
@@ -8594,7 +8202,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95139</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95139 (San Jose, CA) | ROOF EXPRESS®</image:caption>
@@ -8602,7 +8210,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/zip/95148</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/opengraph.jpg</image:loc>
       <image:caption>Roofer Near 95148 (San Jose, CA) | ROOF EXPRESS®</image:caption>
@@ -8638,7 +8246,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/citrus-heights</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://roof-ex.com/rancho-cordova</loc>
@@ -8658,7 +8266,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/davis</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://roof-ex.com/woodland</loc>
@@ -8670,7 +8278,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/granite-bay</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://roof-ex.com/auburn</loc>
@@ -8706,7 +8314,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/vallejo</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://roof-ex.com/benicia</loc>
@@ -8758,7 +8366,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/windsor</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://roof-ex.com/healdsburg</loc>
@@ -8774,7 +8382,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/asphalt-shingle-roof-replacement-in-san-bruno-roof-express</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3150252770-58c241e0049c7f8a.webp</image:loc>
       <image:title>Roof replacement Field Note Image — San Bruno, CA</image:title>
@@ -8783,7 +8391,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/el-ni-o-in-san-francisco-the-bay-area</loc>
-    <lastmod>2026-09-24</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3596887844-d4c44ad7d745d800.webp</image:loc>
       <image:title>Roofing Field Note Image — San Francisco, CA</image:title>
@@ -8792,7 +8400,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/professional-roofing-services-in-belmont-california</loc>
-    <lastmod>2026-09-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3592578881-d71137637216da70.webp</image:loc>
       <image:title>Roofing Field Note Image — Belmont, CA</image:title>
@@ -8801,7 +8409,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/what-is-the-roof-express-process-for-repairing-or-replacing-a-roof</loc>
-    <lastmod>2026-09-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3584234618-696e8f3fffcf766e.webp</image:loc>
       <image:title>Roofing Field Note Image — San Francisco, CA</image:title>
@@ -8810,7 +8418,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/berkeley-roof-replacement</loc>
-    <lastmod>2026-09-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3560277053-d215f848fdffb0bd.webp</image:loc>
       <image:title>Roof replacement Field Note Image — Berkeley, CA</image:title>
@@ -8819,7 +8427,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/asphalt-shingle-reroofing-project-in-san-mateo-ca</loc>
-    <lastmod>2026-09-03</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3506074506-721504070c5848d0.webp</image:loc>
       <image:title>Residential roofing Field Note Image — San Mateo, CA</image:title>
@@ -8828,7 +8436,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/flat-roof-ready-for-solar-installation</loc>
-    <lastmod>2026-09-03</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3496059338-1cddcb6220b0bcc6.webp</image:loc>
       <image:title>Flat-roofing service Field Note Image — San Francisco, CA</image:title>
@@ -8837,7 +8445,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/flat-roof-replacement-in-san-franciscocomplete-homeowner-guide</loc>
-    <lastmod>2026-09-03</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3443236416-87f25fe960ea73c1.webp</image:loc>
       <image:title>Roof replacement Field Note Image — San Francisco, CA</image:title>
@@ -8846,7 +8454,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/roof-replacement-in-woodside</loc>
-    <lastmod>2026-09-03</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3466541248-9dba59965a4986f0.webp</image:loc>
       <image:title>Roof replacement Field Note Image — Woodside, CA</image:title>
@@ -8855,7 +8463,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/shingle-roof-replacement-in-san-jose-ca</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3459320542-2c5843b108a28c80.webp</image:loc>
       <image:title>Roof replacement Field Note Image — San Jose, CA</image:title>
@@ -8864,7 +8472,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/3-layer-torch-down-flat-roof-replacement</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3460805873-305e907a0267d55e.webp</image:loc>
       <image:title>Roof replacement Field Note Image — San Francisco, CA</image:title>
@@ -8873,7 +8481,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/roof-replacement-in-san-francisco-ca</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3450186447-d1e127048ba14657.webp</image:loc>
       <image:title>Roof replacement Field Note Image — San Francisco, CA</image:title>
@@ -8882,7 +8490,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/roof-replacement-in-san-jose</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3434434792-b902098bd49d5a84.webp</image:loc>
       <image:title>Roof replacement Field Note Image — San Jose, CA</image:title>
@@ -8891,7 +8499,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/what-is-el-ni-o</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3487001778-67d0bdbb41b1a7cc.webp</image:loc>
       <image:title>Roofing Field Note Image — San Francisco, CA</image:title>
@@ -8900,7 +8508,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/new-asphalt-shingle-roof-installation-in-santa-clara-ca</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3428756618-8e9219cf632247b7.webp</image:loc>
       <image:title>Residential roofing Field Note Image — Santa Clara, CA</image:title>
@@ -8909,7 +8517,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/new-roof-installation-completed-in-burlingame</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3406190998-e4e2283f16937ae2.webp</image:loc>
       <image:title>Roofing Field Note Image — Burlingame, CA</image:title>
@@ -8918,7 +8526,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/san-anselmo-roof-replacement</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3398364468-dbff0b69c88f860c.webp</image:loc>
       <image:title>Roof replacement Field Note Image — San Anselmo, CA</image:title>
@@ -8927,7 +8535,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/new-certainteed-presidential-tl-roof-installation-in-milpitas-ca</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3386031299-e72bddef2353a704.webp</image:loc>
       <image:title>Roofing Field Note Image — Milpitas, CA</image:title>
@@ -8936,7 +8544,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/protecting-san-francisco-roofs</loc>
-    <lastmod>2026-08-07</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3447706017-a2603421aee89437.webp</image:loc>
       <image:title>Roofing Field Note Image — San Francisco, CA</image:title>
@@ -8945,7 +8553,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/completing-a-beautiful-durable-shingle-roof-in-walnut-creek</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3376440563-5e9e29fd12dbc09c.webp</image:loc>
       <image:title>Roofing Field Note Image — Walnut Creek, CA</image:title>
@@ -8954,7 +8562,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/solar-ready-roof-installation-in-san-francisco-roof-express</loc>
-    <lastmod>2026-05-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3202801750-f201b3c62debcc47.webp</image:loc>
       <image:title>Roofing Field Note Image — San Francisco, CA</image:title>
@@ -8963,7 +8571,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/bay-area-roofing-done-right</loc>
-    <lastmod>2026-05-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3210957707-5d707ced9e02134e.webp</image:loc>
       <image:title>Roofing Field Note Image — San Francisco, CA</image:title>
@@ -8972,7 +8580,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/roof-replacement-in-milpitas-ca</loc>
-    <lastmod>2026-05-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3184064932-d342e7452bc74874.webp</image:loc>
       <image:title>Roof replacement Field Note Image — Milpitas, CA</image:title>
@@ -8981,7 +8589,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/0-down-roofing-in-the-bay-area</loc>
-    <lastmod>2026-05-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3199035795-9bfb3b735593d410.webp</image:loc>
       <image:title>Roofing Field Note Image — San Francisco, CA</image:title>
@@ -8990,7 +8598,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/certainteed-presidential-tl-roof-installation-in-milpitas-ca</loc>
-    <lastmod>2026-05-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3192743757-6c4f07844765fd05.webp</image:loc>
       <image:title>Roofing Field Note Image — Milpitas, CA</image:title>
@@ -8999,7 +8607,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/new-custom-skylight-installation-in-san-francisco-ca</loc>
-    <lastmod>2026-05-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3170948649-af779c995cac5ea6.webp</image:loc>
       <image:title>Skylight service Field Note Image — San Francisco, CA</image:title>
@@ -9008,7 +8616,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/asphalt-shingle-roof-installation-in-san-bruno-ca</loc>
-    <lastmod>2026-05-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3148878142-63729b2378d9e051.webp</image:loc>
       <image:title>Residential roofing Field Note Image — San Bruno, CA</image:title>
@@ -9017,7 +8625,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/flat-roof-installation-fremont-roof-expressprofessional-flat</loc>
-    <lastmod>2026-05-05</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3071353831-d575ae2b5e5753e3.webp</image:loc>
       <image:title>Flat-roofing service Field Note Image — Fremont, CA</image:title>
@@ -9026,7 +8634,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/white-gta-3-layer-modified-bitumen-flat-roof-installation</loc>
-    <lastmod>2026-04-30</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2975951029-0fc5857539a1b66a.webp</image:loc>
       <image:title>Flat-roofing service Field Note Image — San Mateo, CA</image:title>
@@ -9035,7 +8643,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/new-asphalt-shingle-roof-installation-in-belmont-roof-express</loc>
-    <lastmod>2026-04-30</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3136391714-f70dae1a82d79d7f.webp</image:loc>
       <image:title>Residential roofing Field Note Image — Belmont, CA</image:title>
@@ -9044,7 +8652,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/new-shingle-roof-installation-in-piedmont-ca-roof-express</loc>
-    <lastmod>2026-04-25</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3126732518-2187442daa2d1734.webp</image:loc>
       <image:title>Roofing Field Note Image — Piedmont, CA</image:title>
@@ -9053,7 +8661,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/why-choose-roof-express-for-bay-area</loc>
-    <lastmod>2026-04-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3119124309-a80ce718d239b0d7.webp</image:loc>
       <image:title>Roofing Field Note Image — Daly City, CA</image:title>
@@ -9062,7 +8670,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/new-shingle-roof-san-francisco-roof-expressexpert</loc>
-    <lastmod>2026-04-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3005315456-6d3a1cfdeacaa75a.webp</image:loc>
       <image:title>Roofing Field Note Image — San Francisco, CA</image:title>
@@ -9071,7 +8679,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/flat-roof-installation-san-francisco-roof-expressprofessional</loc>
-    <lastmod>2026-04-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2871914158-7284bf937acad8d0.webp</image:loc>
       <image:title>Flat-roofing service Field Note Image — San Francisco, CA</image:title>
@@ -9080,7 +8688,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/skylight-sun-tunnel-installation-san-francisco</loc>
-    <lastmod>2026-04-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3096880045-430d3373e2910875.webp</image:loc>
       <image:title>Skylight service Field Note Image — San Francisco, CA</image:title>
@@ -9089,7 +8697,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/new-shingle-roof-installation-walnut-creek-roof-express</loc>
-    <lastmod>2026-04-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3105970756-a6c044c6b7feb347.webp</image:loc>
       <image:title>Roofing Field Note Image — Walnut Creek, CA</image:title>
@@ -9098,7 +8706,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/new-shingle-roof-installation-in-oakland-roof-express</loc>
-    <lastmod>2026-04-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3079624962-33f72eca6b84c0c4.webp</image:loc>
       <image:title>Roofing Field Note Image — Oakland, CA</image:title>
@@ -9107,7 +8715,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/shingle-roof-replacement-in-sunnyvale</loc>
-    <lastmod>2026-03-30</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3044711731-7e2409887385bc16.webp</image:loc>
       <image:title>Roof replacement Field Note Image — Sunnyvale, CA</image:title>
@@ -9116,7 +8724,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/3-ply-torch-down-roof-replacement-in-san-francisco</loc>
-    <lastmod>2026-03-28</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3043726300-be943d1f1ec315d3.webp</image:loc>
       <image:title>Roof replacement Field Note Image — San Francisco, CA</image:title>
@@ -9125,7 +8733,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/roof-replacement-in-the-bay-area-by-certified-experts-roof-express</loc>
-    <lastmod>2026-03-25</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3031719117-95e4dd89af7e0968.webp</image:loc>
       <image:title>Roof replacement Field Note Image — San Carlos, CA</image:title>
@@ -9134,7 +8742,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/multi-unit-for-hoa-communities-in-san-francisco</loc>
-    <lastmod>2026-03-18</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3010974386-33c22f6f803d7f30.webp</image:loc>
       <image:title>Roofing Field Note Image — San Francisco, CA</image:title>
@@ -9143,7 +8751,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/how-to-maintain-a-newly-installed-roof-in-san-francisco</loc>
-    <lastmod>2026-03-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/3003619187-bd8a9d52e2ec2cee.webp</image:loc>
       <image:title>Roofing Field Note Image — San Francisco, CA</image:title>
@@ -9152,7 +8760,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/common-flat-roof-drain-problems-in-san-francisco-and-how-to-fix-them</loc>
-    <lastmod>2026-03-13</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2971251057-3c1cda094950b537.webp</image:loc>
       <image:title>Flat-roofing service Field Note Image — San Francisco, CA</image:title>
@@ -9161,7 +8769,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/a-new-asphalt-shingle-roof-completed-in-san-francisco</loc>
-    <lastmod>2026-03-13</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2998924489-5609262a683cb439.webp</image:loc>
       <image:title>Residential roofing Field Note Image — San Francisco, CA</image:title>
@@ -9170,7 +8778,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/vent-pipe-waterproofing-prevents-roof-leaks</loc>
-    <lastmod>2026-03-11</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2994469402-67c7eb1e269be306.webp</image:loc>
       <image:title>Roofing Field Note Image — San Francisco, CA</image:title>
@@ -9179,7 +8787,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/shingle-roof-leak-repair-in-sunnyvale</loc>
-    <lastmod>2026-03-11</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2991641742-983135ce429673f4.webp</image:loc>
       <image:title>Roof repair Field Note Image — Sunnyvale, CA</image:title>
@@ -9188,7 +8796,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/asphalt-shingle-roof-replacement-in-san-francisco</loc>
-    <lastmod>2026-03-10</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2988028879-d214f57e0c91cdb6.webp</image:loc>
       <image:title>Roof replacement Field Note Image — San Francisco, CA</image:title>
@@ -9197,7 +8805,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/how-to-protect-your-roof-and-choose-the-right-roofing-contractor</loc>
-    <lastmod>2026-03-10</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2988020565-fadbde4eed9b5f0f.webp</image:loc>
       <image:title>Roofing Field Note Image — San Bruno, CA</image:title>
@@ -9206,7 +8814,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/how-to-choose-the-best-roofing-company-in-south-san-francisco</loc>
-    <lastmod>2026-03-09</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2983975027-88a85f6b1f2657db.webp</image:loc>
       <image:title>Roofing Field Note Image — South San Francisco, CA</image:title>
@@ -9215,7 +8823,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/san-francisco-roofing-guide-for-homeowners-protecting</loc>
-    <lastmod>2026-03-08</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2983561994-2db7d325df6982d5.webp</image:loc>
       <image:title>Roofing Field Note Image — San Francisco, CA</image:title>
@@ -9224,7 +8832,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/fighting-the-fog-the-best-roofing-materials-for-daly-city-coastal-homes</loc>
-    <lastmod>2026-03-08</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2983560087-28009aeed4783945.webp</image:loc>
       <image:title>Roofing Field Note Image — Daly City, CA</image:title>
@@ -9233,7 +8841,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/guide-to-finding-the-best-roofing-company-in-daly-city-ca</loc>
-    <lastmod>2026-03-08</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2983556749-0db95da74ba37367.webp</image:loc>
       <image:title>Roofing Field Note Image — Daly City, CA</image:title>
@@ -9242,7 +8850,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/two-day-flat-roof-replacement-in-san-francisco-permit-approved</loc>
-    <lastmod>2026-03-07</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2982766130-45a77deace15712f.webp</image:loc>
       <image:title>Roof replacement Field Note Image — San Francisco, CA</image:title>
@@ -9251,7 +8859,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/roof-replacement-in-millbrae-the-bay-area</loc>
-    <lastmod>2026-03-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2776030933-f98b32555a887d20.webp</image:loc>
       <image:title>Roof replacement Field Note Image — Millbrae, CA</image:title>
@@ -9260,7 +8868,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/new-flat-roof-installation-in-pescadero-ca</loc>
-    <lastmod>2026-03-03</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2653249310-b6c3b938fe1b269b.webp</image:loc>
       <image:title>Flat-roofing service Field Note Image — Pescadero, CA</image:title>
@@ -9269,7 +8877,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/hillsborough-roof-inspection-process-with-roof-express</loc>
-    <lastmod>2026-03-03</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2705954695-094fa42f925d2d9b.webp</image:loc>
       <image:title>Roofing Field Note Image — Hillsborough, CA</image:title>
@@ -9278,7 +8886,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/gravel-and-tar-roof-removal-in-san-francisco</loc>
-    <lastmod>2026-03-03</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2966791161-384b6c7e3983efa7.webp</image:loc>
       <image:title>Roofing Field Note Image — San Francisco, CA</image:title>
@@ -9287,7 +8895,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/torch-down-roof-installation-in-san-mateo-a-durable</loc>
-    <lastmod>2026-03-03</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2968387101-9188ebfbd523a384.webp</image:loc>
       <image:title>Roofing Field Note Image — San Mateo, CA</image:title>
@@ -9296,7 +8904,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/south-san-francisco-chimney-leak-repair</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2965285748-9b348231f732561e.webp</image:loc>
       <image:title>Roof repair Field Note Image — South San Francisco, CA</image:title>
@@ -9305,7 +8913,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/tear-off-shingle-roof-replacement-in-san-mateo-2026-guide</loc>
-    <lastmod>2026-03-01</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2438487601-d17a90d366ce3b89.webp</image:loc>
       <image:title>Roof replacement Field Note Image — San Mateo, CA</image:title>
@@ -9314,7 +8922,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/new-shingle-roof-installation-in-san-mateo-2026-guide</loc>
-    <lastmod>2026-03-01</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2442254846-b1c06afd82bec2d7.webp</image:loc>
       <image:title>Roofing Field Note Image — San Mateo, CA</image:title>
@@ -9323,7 +8931,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/new-flat-roof-installation-in-san-mateo-2026-guide</loc>
-    <lastmod>2026-03-01</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2785194426-3edcffe0c5b2bce1.webp</image:loc>
       <image:title>Flat-roofing service Field Note Image — San Mateo, CA</image:title>
@@ -9332,7 +8940,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/torch-down-roofing-in-san-mateo-2026-guide</loc>
-    <lastmod>2026-03-01</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2785174292-79352b776c4940ed.webp</image:loc>
       <image:title>Roofing Field Note Image — San Mateo, CA</image:title>
@@ -9341,7 +8949,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/roof-decking-in-san-bruno-2026-guide</loc>
-    <lastmod>2026-03-01</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2846455258-ca750e8352d41153.webp</image:loc>
       <image:title>Roofing Field Note Image — San Bruno, CA</image:title>
@@ -9350,7 +8958,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/chimney-leak-repair-in-daly-city-2026-guide</loc>
-    <lastmod>2026-03-01</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2905118187-f1b416f23e0cd2f7.webp</image:loc>
       <image:title>Roof repair Field Note Image — Daly City, CA</image:title>
@@ -9359,7 +8967,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/new-shingle-roof-installation-in-daly-city-2026-guide</loc>
-    <lastmod>2026-03-01</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2922011357-77663081c6a72d11.webp</image:loc>
       <image:title>Roofing Field Note Image — Daly City, CA</image:title>
@@ -9368,7 +8976,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/emergency-roof-repair-in-san-carlos-2026-guide</loc>
-    <lastmod>2026-03-01</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2876316924-56b464cdd68277e8.webp</image:loc>
       <image:title>Roof repair Field Note Image — San Bruno, CA</image:title>
@@ -9377,7 +8985,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/roof-insulation-guide-2026</loc>
-    <lastmod>2026-03-01</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2681862991-fd351b01760b0f55.webp</image:loc>
       <image:title>Roofing Field Note Image — South San Francisco, CA</image:title>
@@ -9386,7 +8994,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/roof-decking-plywood-the-foundation-of-a</loc>
-    <lastmod>2026-03-01</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2685480196-94435caecda1292d.webp</image:loc>
       <image:title>Roofing Field Note Image — South San Francisco, CA</image:title>
@@ -9395,7 +9003,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/diamonddeck-certainteed-ice-barrier-layers-complete-roofing</loc>
-    <lastmod>2026-03-01</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2687226759-483417004299e86e.webp</image:loc>
       <image:title>Roofing Field Note Image — South San Francisco, CA</image:title>
@@ -9404,7 +9012,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/roof-leak-detection-in-south-san-francisco-2026-guide</loc>
-    <lastmod>2026-03-01</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2695563124-c20f537c6d395920.webp</image:loc>
       <image:title>Roofing Field Note Image — South San Francisco, CA</image:title>
@@ -9413,7 +9021,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/roof-replacement-vs</loc>
-    <lastmod>2026-02-28</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/1701945845-be31c9d09cd9f8ce.webp</image:loc>
       <image:title>Roof replacement Field Note Image — San Bruno, CA</image:title>
@@ -9422,7 +9030,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/flat-roof-project-completed-in-san-francisco-torch-down</loc>
-    <lastmod>2026-02-28</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2964188134-76796a70f7374e83.webp</image:loc>
       <image:title>Flat-roofing service Field Note Image — San Francisco, CA</image:title>
@@ -9431,7 +9039,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/ponding-water-near-roof-drains</loc>
-    <lastmod>2026-02-28</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2956800462-960338497a8cd9ca.webp</image:loc>
       <image:title>Roofing Field Note Image — San Francisco, CA</image:title>
@@ -9440,7 +9048,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/roof-maintenance-in-san-francisco-the-bay-area</loc>
-    <lastmod>2026-02-28</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2964926030-ff5f5d4ae9b8fcec.webp</image:loc>
       <image:title>Roofing Field Note Image — San Francisco, CA</image:title>
@@ -9449,7 +9057,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/roof-replacement-in-san-francisco-the-bay-area</loc>
-    <lastmod>2026-02-28</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2749076180-d6e44774f8212259.webp</image:loc>
       <image:title>Roof replacement Field Note Image — San Francisco, CA</image:title>
@@ -9458,7 +9066,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/leak-detection-services-in-san-francisco-the-bay-area</loc>
-    <lastmod>2026-02-28</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2959388409-cbd1e37a96aaeb51.webp</image:loc>
       <image:title>Roofing Field Note Image — San Jose, CA</image:title>
@@ -9467,7 +9075,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/the-complete-guide-to-roof-replacement-in-the-bay-area-2026-homeowner-guide</loc>
-    <lastmod>2026-02-27</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2732003790-1ffcf8f40f8c6c04.webp</image:loc>
       <image:title>Roof replacement Field Note Image — Berkeley, CA</image:title>
@@ -9476,7 +9084,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/the-ultimate-roof-maintenance-calendar-what-to-check</loc>
-    <lastmod>2026-02-27</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2949877820-11884407cbb07059.webp</image:loc>
       <image:title>Roofing Field Note Image — San Bruno, CA</image:title>
@@ -9485,7 +9093,7 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/flat-roof-repair-9-warning-signs-best-fixes</loc>
-    <lastmod>2026-02-27</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/2912486811-da7ae757dce8938f.webp</image:loc>
       <image:title>Roof repair Field Note Image — Oakland, CA</image:title>
@@ -9494,11 +9102,495 @@
   </url>
   <url>
     <loc>https://roof-ex.com/blog/field-notes/how-to-choose-the-right-roof-and-avoid-costly-mistakes</loc>
-    <lastmod>2026-02-27</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://roof-ex.com/images/field-notes/1715961736-715f4b0a8a19a7fa.webp</image:loc>
       <image:title>Roofing Field Note Image — Mountain View, CA</image:title>
       <image:caption>Image for a ROOF EXPRESS Field Note about roofing for Mountain View, California.</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/about-us</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-about-us.webp</video:thumbnail_loc>
+      <video:title>About ROOF EXPRESS</video:title>
+      <video:description>Hello, and welcome. Here's a little about Roof Express. Since 2017: Founded and led by Abu, owner and contractor. Two offices: San Francisco and Sacramento. One trade: Roofs, skylights and gutters.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/about-us.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/attic-mold</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-attic-mold.webp</video:thumbnail_loc>
+      <video:title>Mold in the attic: leak or damp air?</video:title>
+      <video:description>Mold in the attic usually has one of two causes. Where it grows gives you a clue. One spot: Near a pipe or chimney, think leak. Everywhere: Spread out, think damp air. Check the fans: Bath fans must vent outside.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/attic-mold.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/attic-ventilation</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-attic-ventilation.webp</video:thumbnail_loc>
+      <video:title>Why your attic needs air</video:title>
+      <video:description>A roof needs to breathe. Here's why air in the attic matters. Air comes in low: Through vents under the eaves. Warm air goes out high: Through vents near the ridge. Why it matters: Trapped heat ages shingles from below.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/attic-ventilation.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/best-materials</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-best-materials.webp</video:thumbnail_loc>
+      <video:title>Shingle, tile or metal?</video:title>
+      <video:description>Shingle, tile, or metal? Each one is right for somebody. Shingle: The best value up front. Tile: Lasts a long time. Heavy. Metal: Light, long lasting, costs more.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/best-materials.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/best-season</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-best-season.webp</video:thumbnail_loc>
+      <video:title>The best time for a new roof</video:title>
+      <video:description>When is the best time to replace a roof in the Bay Area? May and June: Mild, dry, and less busy than summer. September, October: A second good window before the rain. Winter: Possible, between storms.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/best-season.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/chimney-leaks</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-chimney-leaks.webp</video:thumbnail_loc>
+      <video:title>Why chimneys leak</video:title>
+      <video:description>The chimney is one of the most common places for a roof to leak. Here's why. Two layers of metal: Step flashing and counter flashing. Small gaps: Metal lifts and sealant dries out. What you can see: Stains near the chimney, inside.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/chimney-leaks.mp4</video:content_loc>
+      <video:duration>34</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/choose-roofer</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-choose-roofer.webp</video:thumbnail_loc>
+      <video:title>How to choose a roofer</video:title>
+      <video:description>Choosing a roofer? Check these three things before you sign. And yes, check them for us too. The license: Look it up at the state license board. The insurance: Liability and workers' compensation. The contract: Written scope, price and warranty.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/choose-roofer.mp4</video:content_loc>
+      <video:duration>33</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/coastal-roofs</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-coastal-roofs.webp</video:thumbnail_loc>
+      <video:title>Roofs near the ocean</video:title>
+      <video:description>Fog, salt, and wind. A roof near the ocean has a harder life. Dark streaks: Algae likes damp, foggy places. Salt air: It wears metal parts faster. The layer below: Good underlayment is your backup.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/coastal-roofs.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/commercial</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-commercial.webp</video:thumbnail_loc>
+      <video:title>Roofs for businesses</video:title>
+      <video:description>A roof over a business has one extra job. The business has to stay open. Look first: We check drains, seams and edges. Plan the work: Around your hours and your people. Stand behind it: 25-year workmanship warranty.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/commercial.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/contact-us</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-contact-us.webp</video:thumbnail_loc>
+      <video:title>How to reach us</video:title>
+      <video:description>Need to reach us? There are a few easy ways. Call: (650) 666-5554, day and night. Send a photo: Text or WhatsApp works well. Come by, or book online: Monday to Saturday, 8 to 5.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/contact-us.mp4</video:content_loc>
+      <video:duration>29</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/cool-roofs</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-cool-roofs.webp</video:thumbnail_loc>
+      <video:title>What is a cool roof?</video:title>
+      <video:description>In California, you may hear the words cool roof. Here's what they mean. It reflects the sun: So less heat gets into the house. It can be dark: Cool shingles come in dark colors. Rules may apply: It depends on your area and project.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/cool-roofs.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/downspouts</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-downspouts.webp</video:thumbnail_loc>
+      <video:title>Where should roof water go?</video:title>
+      <video:description>Your roof sheds a lot of water. Where it lands matters. Away from the house: About 4 to 6 feet from the wall. Enough of them: About one for every 20 to 30 feet of gutter. Look after rain: Puddles by the wall are a warning.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/downspouts.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/emergency-help</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-emergency-help.webp</video:thumbnail_loc>
+      <video:title>Roof leaking right now?</video:title>
+      <video:description>Is water coming in right now? Take a breath. Here's what to do. Stay safe: Water near lights? Power off to that area. Catch the water: Bucket down, move what you can. Call us: 2 hours Bay Area. 6 hours Sacramento area.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/emergency-help.mp4</video:content_loc>
+      <video:duration>35</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/fall-checklist</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-fall-checklist.webp</video:thumbnail_loc>
+      <video:title>Get your roof ready for rain</video:title>
+      <video:description>Before the first big rain, take ten minutes for your roof. You can do it from the ground. Gutters: Have them cleaned before the season. Trees: Keep branches about 10 feet away. Attic: Look for stains after a storm.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/fall-checklist.mp4</video:content_loc>
+      <video:duration>32</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/financing</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-financing.webp</video:thumbnail_loc>
+      <video:title>How roof financing works</video:title>
+      <video:description>A new roof doesn't have to be paid for all at once. Here's how financing works. Check your options: A soft check. No effect on your score. Compare offers: Up to $65,000, over 3 to 60 months. We build your roof: You pay over time.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/financing.mp4</video:content_loc>
+      <video:duration>39</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/find-roof-leak</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-find-roof-leak.webp</video:thumbnail_loc>
+      <video:title>How to trace a roof leak</video:title>
+      <video:description>A stain on the ceiling rarely sits right under the leak. Here's how to trace it. Start at the stain: Note where it is and when it appeared. Think uphill: Water runs down before it drips. Check the joints: Chimneys, skylights, pipes and walls.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/find-roof-leak.mp4</video:content_loc>
+      <video:duration>37</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/flat-roof-types</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-flat-roof-types.webp</video:thumbnail_loc>
+      <video:title>Two kinds of flat roof</video:title>
+      <video:description>Most flat roofs here are one of two kinds. Here's how they differ. TPO: A light sheet that reflects the sun. Modified bitumen: Tough. Good where people walk. Which one?: It depends how you use the roof.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/flat-roof-types.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/foggy-skylight</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-foggy-skylight.webp</video:thumbnail_loc>
+      <video:title>Skylight foggy or dripping?</video:title>
+      <video:description>Water on a skylight isn't always a leak. Look closely at where it is. On the inside: Often damp air from the room. Between the panes: The seal has failed. Around the frame: That can be a real leak.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/foggy-skylight.mp4</video:content_loc>
+      <video:duration>33</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/gutter-cleaning</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-gutter-cleaning.webp</video:thumbnail_loc>
+      <video:title>When to clean your gutters</video:title>
+      <video:description>Clean gutters protect more than the gutter. Here's a simple schedule. Twice a year: Late fall and spring. More with trees: Three or four times under big trees. Watch the rain: Water should leave by the downspout.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/gutter-cleaning.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/gutter-guards</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-gutter-guards.webp</video:thumbnail_loc>
+      <video:title>Are gutter guards worth it?</video:title>
+      <video:description>Gutter guards can save a lot of cleaning. But they're not all the same. Fine metal mesh: Keeps out leaves and small debris. Skip the foam: It traps dirt and breaks down. Still check them: Guards need less care, not none.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/gutter-guards.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/gutter-size</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-gutter-size.webp</video:thumbnail_loc>
+      <video:title>What size gutters do you need?</video:title>
+      <video:description>There's no single gutter size that fits every house. Here's what decides it. The roof area: More roof means more water. The rainfall: Heavy local rain counts. The way out: Slope and downspouts carry it off.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/gutter-size.mp4</video:content_loc>
+      <video:duration>29</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/how-we-work</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-how-we-work.webp</video:thumbnail_loc>
+      <video:title>How we work, step by step</video:title>
+      <video:description>What happens after you call us? Here's the whole process. We look: We inspect the roof and take photos. We write it down: A free, itemized estimate. We do the work: Permit, roof, cleanup. We stand behind it: 25-year workmanship warranty on qualifying new roofs.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/how-we-work.mp4</video:content_loc>
+      <video:duration>35</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/inspection-checklist</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-inspection-checklist.webp</video:thumbnail_loc>
+      <video:title>Check your roof from the ground</video:title>
+      <video:description>You don't need a ladder to check your roof. Here's what to look for. From the street: Missing, lifted or uneven shingles. Along the edges: Sagging gutters and stained wood. Inside: Ceilings, walls and the attic.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/inspection-checklist.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/insurance-claim</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-insurance-claim.webp</video:thumbnail_loc>
+      <video:title>Roof damage and your insurance</video:title>
+      <video:description>If a storm damages your roof, good records make a claim easier. Write it down: What happened, and on what date. Take many photos: Inside and out, near and far. Get an estimate: An itemized one helps you compare.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/insurance-claim.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/license-insurance</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-license-insurance.webp</video:thumbnail_loc>
+      <video:title>Our license and insurance</video:title>
+      <video:description>Letting someone work on your home takes trust. Here's how to check us. Our license: California license number 1072766. Our insurance: Over $2 million in liability coverage. Our promise: Terms in writing before work starts.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/license-insurance.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/new-roof-day-by-day</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-new-roof-day-by-day.webp</video:thumbnail_loc>
+      <video:title>A new roof, day by day</video:title>
+      <video:description>A new roof sounds like a big project. For most homes, it takes us two to three days. Before we start: Your permit. In San Francisco, within 24 hours. Day one: Old roof off, wood checked. Day two and three: New roof on, site cleaned.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/new-roof-day-by-day.mp4</video:content_loc>
+      <video:duration>34</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/rainy-season-repair</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-rainy-season-repair.webp</video:thumbnail_loc>
+      <video:title>Can a roof be repaired in winter?</video:title>
+      <video:description>Your roof leaks, and it's the rainy season. Do you have to wait for spring? Usually not: Many repairs fit between storms. A tarp buys time: It covers the leak until it dries out. Some work can wait: Coatings need dry, warm days.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/rainy-season-repair.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/read-estimate</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-read-estimate.webp</video:thumbnail_loc>
+      <video:title>How to read a roofing estimate</video:title>
+      <video:description>Two roofing estimates can look alike, and mean very different things. Here's what to compare. The materials: Brand, product and quantity. The work: Tear-off, flashing, permit, cleanup. The warranty: Who covers what, and for how long.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/read-estimate.mp4</video:content_loc>
+      <video:duration>29</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/repair-or-replace</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-repair-or-replace.webp</video:thumbnail_loc>
+      <video:title>Repair or replace?</video:title>
+      <video:description>Repair it, or replace it? Three questions make the answer clearer. How old is it?: Under 15 years, repair often makes sense. How much is damaged?: One spot, or many areas? What does it cost?: Compare it with one third of a new roof.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/repair-or-replace.mp4</video:content_loc>
+      <video:duration>34</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/roof-coatings</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-roof-coatings.webp</video:thumbnail_loc>
+      <video:title>Can a coating save a flat roof?</video:title>
+      <video:description>A coating can give a flat roof extra years. But only if the roof is still sound. Good roof first: A coating won't fix a failed one. Silicone: The choice where water stands. Acrylic: Costs less. Needs good drainage.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/roof-coatings.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/roof-lifespan</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-roof-lifespan.webp</video:thumbnail_loc>
+      <video:title>How long does a roof last?</video:title>
+      <video:description>How long should a roof last in California? It depends what it's made of. Shingles: Architectural shingles: about 25 to 30 years. Tile: 50 years or more. The layer below, less. Metal: About 40 to 60 years.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/roof-lifespan.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/roof-valleys</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-roof-valleys.webp</video:thumbnail_loc>
+      <video:title>Roof valleys, explained</video:title>
+      <video:description>Where two slopes of a roof meet, you get a valley. It carries more water than any other part. Open valley: Metal you can see. Drains well. Closed valley: Shingles cover the metal. Keep it clear: Leaves hold water in the valley.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/roof-valleys.mp4</video:content_loc>
+      <video:duration>34</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/signs-new-roof</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-signs-new-roof.webp</video:thumbnail_loc>
+      <video:title>Signs you may need a new roof</video:title>
+      <video:description>How do you know a roof is near the end? You can see most of the signs from the ground. Age: Many shingle roofs here last 20 to 30 years. Curling shingles: Edges that lift, crack or go missing. Leaks that return: One repair after another.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/signs-new-roof.mp4</video:content_loc>
+      <video:duration>34</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/skylight-replace</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-skylight-replace.webp</video:thumbnail_loc>
+      <video:title>Skylight: repair or replace?</video:title>
+      <video:description>Should you repair an old skylight, or replace it? Age is a good place to start. Under 15 years: One small problem? Repair it. Over 20 years: Think about a new one. New roof coming?: Do both at the same time.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/skylight-replace.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/spring-checklist</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-spring-checklist.webp</video:thumbnail_loc>
+      <video:title>After winter: a quick roof check</video:title>
+      <video:description>Winter is hard on a roof. When the weather clears, take a quick look. Look for movement: Shingles or metal that shifted in the wind. Look for debris: Branches and leaves left behind. Look for stains: New marks on ceilings and walls.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/spring-checklist.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/standing-water</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-standing-water.webp</video:thumbnail_loc>
+      <video:title>Standing water on a flat roof</video:title>
+      <video:description>A puddle on a flat roof after rain is normal. A puddle two days later is not. The 48 hour rule: Still there after 2 days? Have it checked. Why it matters: Water is heavy, and it wears the roof. How it is fixed: Clear drains, or add slope.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/standing-water.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/storm-damage</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-storm-damage.webp</video:thumbnail_loc>
+      <video:title>After a storm: what to do first</video:title>
+      <video:description>A storm has damaged your roof. Here's what to do first. Stay off the roof: Wet and windy roofs are dangerous. Take photos: Before anything is moved or repaired. Get it covered: A tarp slows the water down.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/storm-damage.mp4</video:content_loc>
+      <video:duration>29</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/what-is-flashing</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-what-is-flashing.webp</video:thumbnail_loc>
+      <video:title>What is roof flashing?</video:title>
+      <video:description>You may hear your roofer say the word flashing. Here's what it means. Thin metal: It covers the joints in your roof. Where it goes: Walls, chimneys, skylights, valleys, edges. Why it matters: Most leaks start at a joint.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/what-is-flashing.mp4</video:content_loc>
+      <video:duration>29</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/where-we-work</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-where-we-work.webp</video:thumbnail_loc>
+      <video:title>Where we work</video:title>
+      <video:description>Do we work in your city? There's a good chance we do. Bay Area: 64 cities, from our San Francisco office. Sacramento, North Valley: 40 cities, from our Sacramento office. One number: For both offices, day and night.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/where-we-work.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://roof-ex.com/roofing-videos/why-roof-express</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://roof-ex.com/images/video-why-roof-express.webp</video:thumbnail_loc>
+      <video:title>Why homeowners choose us</video:title>
+      <video:description>There are many roofers to choose from. Here's what you get with us. Checked by others: Diamond Certified since 2024. Trained on the product: GAF Certified Plus. Protected: Over $2 million in liability insurance.</video:description>
+      <video:content_loc>https://roof-ex.com/videos/why-roof-express.mp4</video:content_loc>
+      <video:duration>26</video:duration>
+      <video:publication_date>2026-12-24T08:00:00-08:00</video:publication_date>
+    </video:video>
   </url>
 </urlset>
