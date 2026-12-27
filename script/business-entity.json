@@ -1,0 +1,21 @@
+{
+  "_note": "Single list of confirmed ROOF EXPRESS facts. null = not yet confirmed by the owner. Checked by script/check-entity.mjs.",
+  "name": "ROOF EXPRESS",
+  "license": "CSLB #1072766",
+  "phone": {"display": ["(650) 666-5554", "650-666-5554"], "tel": "tel:+16506665554"},
+  "offices": [
+    {"label": "San Francisco", "address": "58 West Portal Ave, San Francisco, CA 94127", "staffed": true},
+    {"label": "Sacramento", "address": "2180 Harvard St, Suite 147, Sacramento, CA 95815", "staffed": null}
+  ],
+  "notAnOffice": ["3790 El Camino Real, Palo Alto"],
+  "hours": {"office": "Monday-Saturday, 8am-5pm", "sunday": null, "phonesAnswered247": null},
+  "founded": 2017,
+  "roofsInstalled": "2,000 roofs since 2017",
+  "certifications": ["Diamond Certified", "GAF Certified Plus", "CertainTeed ShingleMaster PRO", "Owens Corning Preferred"],
+  "ratingsAndReviewCounts": "none shown",
+  "financing": {"provider": "Wisetack", "cap": "$65,000"},
+  "emergency": {"bayArea": "2 hours", "sacramentoNorthValley": "6 hours"},
+  "prices": {"replacementBayArea": "$12,000-$35,000", "replacementSacramento": "$12,000-$30,000", "flatRoof": "$8,000-$30,000", "tarp": "$500-$1,000", "repair": null},
+  "cities": {"total": 104, "bayArea": 64, "sacramentoNorthValley": 40},
+  "forbidden": ["Master Elite", "Golden Pledge", "Platinum Preferred", "SELECT ShingleMaster", "VELUX Certified", "3790 El Camino", "Palo Alto Office", "Roof Express", "4.9 on Google", "from 120 reviews", "4.6 on Diamond Certified", "5.0 stars", "out of 5 stars", "tel:6506665554", "$14k–$48k", "thousands of residential and commercial roofing projects", "Top Rated", "By Appointment"]
+}
