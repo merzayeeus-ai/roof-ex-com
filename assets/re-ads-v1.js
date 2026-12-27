@@ -14,10 +14,21 @@
   // Private queue: the site's own analytics code keeps working as before.
   w.reAdsLayer = w.reAdsLayer || [];
   function tag() { w.reAdsLayer.push(arguments); }
-  // Google's tag is linked to old Analytics properties. Visits are already counted by the site, so keep these off here.
-  ['G-QQFVGDE5PD', 'G-KY2L7HGTGN', 'G-Z3HR361NG6', 'G-WJCTTYKQMF'].forEach(function (g) { w['ga-disable-' + g] = true; });
+  // Exclude legacy and quote-only destinations. Respect existing opt-outs for the active property.
+  var GA = 'G-QQFVGDE5PD';
+  ['G-KY2L7HGTGN', 'G-Z3HR361NG6', 'G-WJCTTYKQMF'].forEach(function (g) { w['ga-disable-' + g] = true; });
   tag('js', new Date());
   tag('config', ID, { allow_ad_personalization_signals: false, allow_enhanced_conversions: false, send_page_view: false });
+  // Only supply a paid page view when no site analytics queue owns it.
+  // Leave consent management and existing tracking to the site's tag if present.
+  if (!w['ga-disable-' + GA] && !w.gtag && !w.dataLayer &&
+      location.hostname === 'roof-ex.com') {
+    tag('config', GA, {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false,
+      send_page_view: true
+    });
+  }
   var s = d.createElement('script');
   s.async = true;
   s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID + '&l=reAdsLayer';
