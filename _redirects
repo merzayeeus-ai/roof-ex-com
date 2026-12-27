@@ -17,6 +17,8 @@
 /flat-roof  /flat  301
 /flat-roofing  /flat  301
 /repair  /roof-repair  301
+/repair/  /roof-repair  301
+/flat-roofing/  /flat  301
 /skylight  /skylights  301
 /skylight-installation  /skylights  301
 /asphalt-shingle  /residential  301
