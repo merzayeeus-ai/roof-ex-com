@@ -968,7 +968,7 @@ function designSwitch(request) {
 }
 // ETags of rewritten HTML carry the worker version and design, so a cached A page is never revalidated as B.
 function etagSuffix(design) {
-  return `-reattr2${RE_ASSET_VERSION}${design === "refined" ? "b" : "a"}`;
+  return `-reattr3${RE_ASSET_VERSION}${design === "refined" ? "b" : "a"}`;
 }
 function suffixEtag(etag, suffix) {
   if (!etag) return etag;
@@ -1002,7 +1002,7 @@ function injectHead(design, env) {
     html += `<meta name="re-turnstile-sitekey" content="${env.TURNSTILE_SITE_KEY}">`;
   }
   html += '<script src="/assets/re-jobber-attribution-v1.js" defer></script>';
-  html += '<script src="/assets/re-ads-v1.js" defer></script>';
+  html += '<script src="/assets/re-ads-v1.js?v=20261227" defer></script>';
   html += `<script src="/assets/re-enhance.js?v=${RE_ASSET_V.enhance}" defer></script>`;
   return html;
 }
