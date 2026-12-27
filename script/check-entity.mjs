@@ -1,8 +1,8 @@
-// Fails if any page, current script, or llms file contains a value that contradicts data/business-entity.json.
+// Fails if any page, current script, or llms file contains a value that contradicts script/business-entity.json.
 // Usage: node script/check-entity.mjs [siteDir]
 import fs from 'fs'; import path from 'path';
 const R = path.resolve(process.argv[2] || '.');
-const E = JSON.parse(fs.readFileSync(path.join(R, 'data/business-entity.json'), 'utf8'));
+const E = JSON.parse(fs.readFileSync(path.join(R, 'script/business-entity.json'), 'utf8'));
 const files = [];
 const walk = d => { for (const e of fs.readdirSync(path.join(R, d), { withFileTypes: true })) {
   const p = d ? d + '/' + e.name : e.name;
