@@ -15,7 +15,7 @@
   "ratingsAndReviewCounts": "none shown",
   "financing": {"provider": "Wisetack", "cap": "$65,000"},
   "emergency": {"bayArea": "2 hours", "sacramentoNorthValley": "6 hours"},
-  "prices": {"replacementBayArea": "$12,000-$35,000", "replacementSacramento": "$12,000-$30,000", "flatRoof": "$8,000-$30,000", "tarp": "$500-$1,000", "repair": null},
+  "prices": {"replacementBayArea": "$12,000-$35,000", "replacementSacramento": "$12,000-$30,000", "flatRoof": "$8,000-$30,000", "tarp": "$500-$1,000", "repair": "$1,200-$4,898"},
   "cities": {"total": 104, "bayArea": 64, "sacramentoNorthValley": 40},
-  "forbidden": ["Master Elite", "Golden Pledge", "Platinum Preferred", "SELECT ShingleMaster", "VELUX Certified", "3790 El Camino", "Palo Alto Office", "Roof Express", "4.9 on Google", "from 120 reviews", "4.6 on Diamond Certified", "5.0 stars", "out of 5 stars", "tel:6506665554", "$14k–$48k", "thousands of residential and commercial roofing projects", "Top Rated", "By Appointment"]
+  "forbidden": ["Master Elite", "Golden Pledge", "Platinum Preferred", "SELECT ShingleMaster", "VELUX Certified", "3790 El Camino", "Palo Alto Office", "Roof Express", "4.9 on Google", "from 120 reviews", "4.6 on Diamond Certified", "5.0 stars", "out of 5 stars", "tel:6506665554", "$14k–$48k", "thousands of residential and commercial roofing projects", "Top Rated", "By Appointment", "$350–$1,200", "$1,500–$5,000+", "$250–$750", "$750–$2,500", "$500 to $3,000", "$500-$3,000"]
 }
